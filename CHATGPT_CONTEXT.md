@@ -65,9 +65,35 @@ fidelidade suficiente nesses trechos específicos. Janelas recomendadas
 para audição: 50–54s, 124–128s, 68–95s, 140–169s (prioridade alta) e
 249–265s (prioridade alta).
 
+## Auditoria facial de Filipe Marques (REI-CH-001) — referência estrutural
+
+Auditoria concluída sobre 5 fotos de referência e as 3 versões de sketch já
+reprovadas por Silas (V01–V03). Detalhe completo em
+`docs/AUDITORIA_FACIAL_FILIPE.md` e `docs/GUIA_ESTRUTURAL_FILIPE.md`.
+
+- **Referência frontal principal recomendada: a foto frontal com olhar
+  direto e iluminação uniforme** (não a que o pacote original sugeria como
+  prioritária) — pela própria condição de qualidade/perspectiva do pacote,
+  a foto em ângulo 3/4 com luz lateral forte ficou como referência
+  complementar, não principal.
+- Traço mais distintivo identificado: bigode cheio, escuro, estilo
+  clássico — presente nas 3 versões reprovadas de forma mais fina/estilizada
+  do que o real, o que é provavelmente o desvio mais crítico para
+  reconhecimento.
+- Outros desvios identificados nas versões reprovadas: excesso de textura
+  fotorrealista, nariz/mandíbula idealizados, olhar mais suave que o
+  observado, cabelo com brilho de renderização 3D.
+- `docs/PROMPT_FILIPE_SKETCH_V04.md` contém o prompt pronto para gerar o
+  próximo sketch (frontal único, preto e branco, cabeça e pescoço) — **a
+  imagem V04 ainda não foi gerada.**
+- Nenhuma identificação biométrica ou reconhecimento facial automatizado foi
+  usado; as únicas ferramentas foram OpenCV com Haar cascades já incluídas
+  no ambiente (sem instalação adicional).
+
 ## O que ainda NÃO existe (não assumir como pronto)
 
-- Nenhum personagem foi desenhado ou definido visualmente.
+- Nenhum personagem foi desenhado ou definido visualmente (a auditoria
+  estrutural acima prepara o terreno, mas não produz a imagem).
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -90,3 +116,6 @@ para audição: 50–54s, 124–128s, 68–95s, 140–169s (prioridade alta) e
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
+6. Avaliar o prompt de geração do sketch V04 em
+   `docs/PROMPT_FILIPE_SKETCH_V04.md` e decidir se a imagem deve ser gerada
+   (gerar o V04 não foi autorizado nesta tarefa).

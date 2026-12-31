@@ -1,0 +1,72 @@
+# Guia Estrutural — Filipe Marques (REI-CH-001)
+
+Guia objetivo derivado de `docs/AUDITORIA_FACIAL_FILIPE.md`, para orientar o
+prompt de geração do sketch V04 e, depois, a estilização definitiva do
+personagem. Não contém imagens nem coordenadas faciais.
+
+## 1. Hierarquia das referências
+
+1. **ref_02 — referência frontal principal.** Frontal genuína, olhar direto,
+   iluminação uniforme, ambos os olhos visíveis e simétricos.
+2. **ref_05 — referência complementar de ângulo e cabelo.** 3/4, útil para
+   têmporas, volume de cabelo e leitura de mandíbula de outro ângulo; não
+   usar isolada como base frontal (iluminação lateral, corte circular).
+3. **ref_01, ref_03, ref_04 — apoio de expressão e ambientação.** Cabeça
+   inclinada/contemplativa (ref_01), canto intenso de boca aberta (ref_03),
+   sorriso aberto (ref_04). Não usar como base estrutural neutra isolada.
+4. **sketch_v01 / v02 / v03 — referências negativas.** Usar apenas para
+   identificar o que evitar (ver seção 4); nunca como base positiva de
+   estilo, traço ou proporção.
+
+## 2. Características prioritárias (fixas entre cenas)
+
+- **Bigode cheio e escuro, estilo clássico/"ferradura".** É o traço isolado
+  mais distintivo da pessoa real — não pode ser afinado, estreitado nem
+  estilizado a ponto de mudar sua densidade ou formato.
+- Sobrancelhas grossas, retas a levemente arqueadas, escuras.
+- Cabelo escuro, denso, penteado para trás, com leve volume/onda e leve
+  recuo temporal.
+- Olhos castanho-escuros, formato amendoado.
+- Tom de pele moreno médio.
+- Mandíbula moderada, não excessivamente definida nem angular.
+
+## 3. Proporções qualitativas/relativas
+
+(Leituras relativas, não medidas absolutas — ver limitações na auditoria.)
+
+- Formato do rosto: oval alongado.
+- Testa: largura média.
+- Distância interocular: moderada (nem larga nem estreita) — estimativa
+  auxiliar ≈0,36 da largura do rosto na única foto frontal mensurável.
+- Nariz: reto, comprimento médio.
+- Filtro (nariz–boca): curto a médio.
+- Queixo: moderado, levemente arredondado.
+
+## 4. O que pode ser simplificado no anime
+
+- Textura de pele: reduzir para sombreamento plano/cel-shading, sem poros,
+  sem textura fotorrealista.
+- Rugas finas de expressão: podem virar linhas de sombreamento estilizadas
+  simples.
+- Barba por fazer (stubble): pode virar uma sombra leve e uniforme no
+  queixo/mandíbula, sem textura individual de pelos.
+- Reflexos de cabelo: simplificar para blocos de luz/sombra típicos de
+  anime, não brilho de render 3D.
+
+## 5. Erros a evitar (com base na comparação com V01–V03)
+
+1. Não afinar nem estilizar o bigode — manter cheio e denso.
+2. Não idealizar o nariz nem esculpir a mandíbula além do observado.
+3. Não aplicar sombreamento ou textura fotorrealista/editorial.
+4. Não suavizar o olhar a ponto de perder a seriedade observada em
+   ref_02/ref_05.
+5. Não usar reflexos de cabelo com aspecto de renderização 3D.
+6. Não incluir múltiplos ângulos, expressões ou figurino completo nesta
+   etapa — o V04 é um único sketch frontal, cabeça e pescoço, preto e
+   branco.
+
+## 6. Nota final
+
+A validação final de semelhança e aprovação de qualquer traço é de Silas.
+Este guia organiza observações já feitas na auditoria; não introduz
+critérios novos de aprovação.

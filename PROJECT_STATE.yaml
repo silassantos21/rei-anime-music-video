@@ -26,6 +26,8 @@ tarefas_etapa_01:
   H_correcao_documental: "concluida"
   I_mapa_musical_estruturado_json: "concluida"
   J_planejamento_prova_de_conceito: "registrado_nao_iniciado"
+  K_auditoria_facial_filipe: "concluida"
+  L_prompt_sketch_v04: "concluida_imagem_nao_gerada"
 
 arquivos_originais:
   video:
@@ -59,6 +61,17 @@ documentos_analise:
   - "docs/INVENTARIO_VISUAL.md"
   - "docs/RELATORIO_ETAPA_01_CHATGPT.md"
   - "docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md"
+  - "docs/AUDITORIA_FACIAL_FILIPE.md"
+  - "docs/GUIA_ESTRUTURAL_FILIPE.md"
+  - "docs/PROMPT_FILIPE_SKETCH_V04.md"
+
+referencias_locais_nao_versionadas:
+  - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
+    status: "integridade verificada via SHA-256 contra MANIFESTO_SHA256.txt (8/8 conferem)"
+  - caminho: "references/original/filipe/rejected/sketch_v01.png a sketch_v03.png"
+    status: "reprovados por Silas; usados apenas como referencia negativa"
+  - caminho: "references/original/filipe/analysis/"
+    status: "overlays e medidas auxiliares (OpenCV Haar cascade); ignorado pelo Git"
 
 scripts:
   - "scripts/analise_audio.py"
@@ -84,6 +97,9 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
+  - "Avaliação do prompt de geração do sketch V04
+     (docs/PROMPT_FILIPE_SKETCH_V04.md) e decisão sobre gerar a imagem —
+     geração não autorizada nesta tarefa."
 
 pendencias_resolvidas_nesta_complementacao:
   - "Uso do filtro whisper do FFmpeg — autorizado e executado."
@@ -103,4 +119,10 @@ commits:
     branch: "main"
   - hash: "38d2c3d"
     mensagem: "Complementa Etapa 01: transcricao Whisper, mapa musical estruturado e correcao documental"
+    branch: "main"
+  - hash: "6d886be"
+    mensagem: "Registra hash do commit da complementacao no PROJECT_STATE"
+    branch: "main"
+  - hash: "PENDENTE_PREENCHER_APOS_COMMIT"
+    mensagem: "Auditoria estrutural facial de Filipe Marques (REI-CH-001) e prompt do sketch V04"
     branch: "main"

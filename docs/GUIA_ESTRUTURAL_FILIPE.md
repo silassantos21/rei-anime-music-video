@@ -70,3 +70,8 @@ personagem. Não contém imagens nem coordenadas faciais.
 A validação final de semelhança e aprovação de qualquer traço é de Silas.
 Este guia organiza observações já feitas na auditoria; não introduz
 critérios novos de aprovação.
+
+
+## 7. Atualização da direção artística — 31/12/2026
+
+A V04 em grafite foi aprovada como referência facial oficial (REI-D-011) e prevalece sobre descrições genéricas anteriores. A interpretação de bigode estilo ferradura e a recomendação de aumentar densidade não devem orientar a geração; preservar o contorno da V04 e das fotos. ANIME-V02, com marcas de expressão suavizadas, foi aprovada como base para cor (REI-D-012). COR-V01 foi gerada a partir dela e das referências fotográficas ref_02/ref_05, aguardando aprovação, sem validar ainda mobilidade ou proporções em outros ângulos. Consulte CHATGPT_CONTEXT.md e PROJECT_STATE.yaml para o estado vigente.

@@ -56,3 +56,8 @@ não foi gerada nesta tarefa.**
   estritamente local.
 - Este prompt é o entregável da Tarefa 5. A geração da imagem V04 **não foi
   realizada** e aguarda autorização separada, conforme o escopo aprovado.
+
+
+## Atualização 31/12/2026 — registro histórico
+
+A V04 foi gerada e aprovada após revisão do prompt pelo ChatGPT. A direção artística corrigiu a instrução de bigode estilo ferradura: o contorno natural nas fotos e na V04 deve prevalecer, sem acrescentar densidade. Este documento não é um novo pedido de geração de V04. Consulte REI-D-011 a REI-D-013 e CHATGPT_CONTEXT.md para a evolução do personagem.

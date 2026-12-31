@@ -1,10 +1,9 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento resume o que foi tecnicamente estabelecido na Etapa 01, para
-que a direção artística possa prosseguir sem repetir a auditoria técnica.
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a colorização frontal de Filipe (31/12/2026).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`
 (relatório completo) e `DECISIONS.md` (decisões aprovadas REI-D-001 a
-REI-D-009).
+REI-D-013).
 
 ## O que já está decidido (não reabrir sem aprovação de Silas)
 
@@ -20,7 +19,7 @@ REI-D-009).
 - Cenário: versão animada do próprio ambiente do clipe original, sem
   substituição por paisagens fantasiosas (REI-D-006).
 - Identidade dos músicos deve ser preservada e reconhecível (REI-D-004) —
-  estudos de personagem ainda não produzidos.
+  Filipe em desenvolvimento, demais músicos pendentes.
 
 ## Dados técnicos confirmados do vídeo original
 
@@ -76,24 +75,28 @@ reprovadas por Silas (V01–V03). Detalhe completo em
   prioritária) — pela própria condição de qualidade/perspectiva do pacote,
   a foto em ângulo 3/4 com luz lateral forte ficou como referência
   complementar, não principal.
-- Traço mais distintivo identificado: bigode cheio, escuro, estilo
-  clássico — presente nas 3 versões reprovadas de forma mais fina/estilizada
-  do que o real, o que é provavelmente o desvio mais crítico para
-  reconhecimento.
+- Refinamento posterior do ChatGPT: preservar o contorno natural específico do bigode, sem classificá-lo como ferradura nem aumentar densidade. Usar as fotos e não a descrição textual como prioridade.
 - Outros desvios identificados nas versões reprovadas: excesso de textura
   fotorrealista, nariz/mandíbula idealizados, olhar mais suave que o
   observado, cabelo com brilho de renderização 3D.
-- `docs/PROMPT_FILIPE_SKETCH_V04.md` contém o prompt pronto para gerar o
-  próximo sketch (frontal único, preto e branco, cabeça e pescoço) — **a
-  imagem V04 ainda não foi gerada.**
+- `docs/PROMPT_FILIPE_SKETCH_V04.md` é o registro histórico do prompt auxiliar da auditoria; a V04 foi gerada e aprovada com os ajustes da direção artística.
 - Nenhuma identificação biométrica ou reconhecimento facial automatizado foi
   usado; as únicas ferramentas foram OpenCV com Haar cascades já incluídas
   no ambiente (sem instalação adicional).
 
+## Design do personagem Filipe — estado atual (31/12/2026)
+
+- SK-V01, SK-V02 e SK-V03: reprovados, somente referência negativa.
+- **REI-CH-001-SK-V04:** retrato estrutural frontal em grafite, criado a partir das fotos reais e aprovado expressamente por Silas; referência facial principal e permanente (REI-D-011).
+- ANIME-V01: estilização monocromática direta da V04. Silas gostou, mas solicitou suavizar linhas que envelheciam o rosto.
+- **REI-CH-001-ANIME-V02:** refinamento monocromático com redução das linhas de testa, olhos e bochechas. Aprovado expressamente por Silas como base de colorização (REI-D-012).
+- REI-CH-001-COR-V01: gerado por edição direta da ANIME-V02, com V04 como referência estrutural e ref_02/ref_05 para cores. Pele morena de tom quente, cabelo/bigode/sobrancelhas castanho muito escuro, íris castanhas e lábios discretos; **paleta ainda não aprovada**. A aparência sob luz do cenário ainda será testada. Não usar versões anteriores reprovadas como referência.
+- As imagens estão na produção privada do ChatGPT; exportação para a cópia local do projeto ainda pendente. Nenhuma imagem foi enviada ao GitHub público. Preservar referências e imagens derivadas no diretório protegido por .gitignore.
+- Próxima atividade: avaliação de COR-V01 por Silas. Após aprovação, desenvolver figura de corpo inteiro e figurino, model sheet, expressões e teste de mobilidade. Não confundir retrato aprovado com rig ou model sheet validado.
+
 ## O que ainda NÃO existe (não assumir como pronto)
 
-- Nenhum personagem foi desenhado ou definido visualmente (a auditoria
-  estrutural acima prepara o terreno, mas não produz a imagem).
+- Corpo inteiro, model sheet, animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -116,6 +119,4 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
-6. Avaliar o prompt de geração do sketch V04 em
-   `docs/PROMPT_FILIPE_SKETCH_V04.md` e decidir se a imagem deve ser gerada
-   (gerar o V04 não foi autorizado nesta tarefa).
+6. Aguardar aprovação da colorização COR-V01; manter V04 e ANIME-V02 como referências oficiais. Não avançar para as entregas seguintes sem aprovação.

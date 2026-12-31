@@ -4,16 +4,15 @@ branch_principal: "main"
 atualizado_em: "2026-12-31"
 
 etapa_atual:
-  numero: 1
-  nome: "Inicialização do repositório e auditoria técnica (complementada)"
-  status: "complementada_aguardando_aprovacao"
+  numero: 3
+  nome: "Design de personagens — Filipe Marques"
+  status: "colorizacao_frontal_aguardando_aprovacao"
   observacao: >
-    Primeira passagem concluída e complementada conforme solicitação do
-    ChatGPT (transcrição Whisper, refinamento da análise musical, correção
-    documental, mapa musical estruturado, planejamento de prova de
-    conceito). NÃO avançar para design de personagens, storyboard,
-    animação ou prova de conceito sem aprovação expressa de Silas e nova
-    avaliação do ChatGPT.
+    Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
+    sincronização preservadas para validação antes do storyboard definitivo e animatic.
+    Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
+    colorização preliminar gerada sob autorização de Silas. Não iniciar produção integral
+    ou prova de conceito sem autorização específica.
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
@@ -27,7 +26,7 @@ tarefas_etapa_01:
   I_mapa_musical_estruturado_json: "concluida"
   J_planejamento_prova_de_conceito: "registrado_nao_iniciado"
   K_auditoria_facial_filipe: "concluida"
-  L_prompt_sketch_v04: "concluida_imagem_nao_gerada"
+  L_prompt_sketch_v04: "concluida_sketch_aprovado"
 
 arquivos_originais:
   video:
@@ -97,9 +96,8 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Avaliação do prompt de geração do sketch V04
-     (docs/PROMPT_FILIPE_SKETCH_V04.md) e decisão sobre gerar a imagem —
-     geração não autorizada nesta tarefa."
+  - "Avaliação e aprovação da colorização REI-CH-001-COR-V01 por Silas."
+  - "Exportação organizada dos assets aprovados para ambiente local (não publicar imagens no GitHub público)."
 
 pendencias_resolvidas_nesta_complementacao:
   - "Uso do filtro whisper do FFmpeg — autorizado e executado."
@@ -107,6 +105,23 @@ pendencias_resolvidas_nesta_complementacao:
   - "Inconsistência entre PROJECT_STATE.yaml e
      docs/RELATORIO_ETAPA_01_CHATGPT.md sobre o estado do commit —
      corrigida."
+
+personagens:
+  REI-CH-001:
+    nome: "Filipe Marques"
+    referencia_facial: "REI-CH-001-SK-V04"
+    status_referencia_facial: "aprovada"
+    sketches_reprovados: ["SK-V01", "SK-V02", "SK-V03"]
+    anime_v01: "substituida_por_refinamento_de_linhas_de_expressao"
+    anime_v02: "aprovada_monocromatica"
+    cor_v01: "gerada_aguardando_aprovacao"
+    referencias_fotograficas_prioritarias: ["ref_02.webp", "ref_05.webp"]
+    assets: "gerados no ChatGPT; exportacao local pendente; nao versionados"
+    corpo_inteiro: "nao_iniciado"
+    model_sheet: "nao_iniciado"
+    animation_sheet: "nao_iniciado"
+    teste_mobilidade: "nao_iniciado"
+  demais_musicos: "pendentes"
 
 bloqueios: []
 

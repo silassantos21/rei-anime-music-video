@@ -23,8 +23,7 @@ pontualmente, quando fizerem sentido musical e narrativo. Evitar exageros.
 ## REI-D-004 — Identidade dos músicos
 Personagens devem ser reconhecíveis e fiéis às pessoas representadas. Estudos
 individuais de aparência/figurino/expressões serão produzidos posteriormente.
-**Status:** aprovada. **Execução:** não iniciada (aguardando etapa de design
-de personagens).
+**Status:** aprovada. **Execução:** em andamento (referência facial e traço monocromático de Filipe aprovados; demais músicos pendentes).
 
 ## REI-D-005 — Conceito narrativo aprovado
 "O invisível se torna visível." A realidade física reage discretamente à
@@ -65,6 +64,18 @@ necessidade de investimento. Não reduzir antecipadamente a qualidade
 artística por causa das limitações da GPU local.
 **Status:** planejamento registrado e aprovado. **Execução não iniciada —
 não iniciar sem nova autorização expressa.**
+
+## REI-D-011 — Referência facial oficial de Filipe (REI-CH-001)
+A V04 em grafite foi aprovada por Silas em 31/12/2026 como referência facial principal. V01–V03 de sketch foram reprovadas e não devem servir de base positiva. Fotos reais complementam identidade e cores; ref_02 e ref_05 são prioritárias. Não reinventar proporções entre cenas.
+**Status:** aprovada.
+
+## REI-D-012 — Estilização anime monocromática de Filipe
+ANIME-V01 foi bem recebida, mas exigiu suavização das linhas de expressão. ANIME-V02, com linhas da testa e região dos olhos suavizadas, foi aprovada por Silas em 31/12/2026 como base para colorização. V04 continua sendo a referência facial estrutural. Mobilidade ainda precisa ser validada em teste futuro (REI-D-007/010).
+**Status:** aprovada.
+
+## REI-D-013 — Colorização autorizada
+Em 31/12/2026, Silas autorizou colorir a ANIME-V02 aprovada, utilizando diretamente o traço aprovado e as fotografias reais para as cores. Não alterar estrutura facial. Esta autorização não constitui aprovação da paleta resultante.
+**Status:** execução autorizada; aprovação visual da cor pendente.
 
 ---
 

@@ -6,12 +6,12 @@ atualizado_em: "2026-12-31"
 etapa_atual:
   numero: 3
   nome: "Design de personagens — Filipe Marques"
-  status: "colorizacao_frontal_aguardando_aprovacao"
+  status: "corpo_inteiro_v01_aguardando_aprovacao"
   observacao: >
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização preliminar gerada sob autorização de Silas. Não iniciar produção integral
+    colorização frontal aprovada por Silas; estudo frontal de corpo inteiro gerado, aguardando aprovação. Não iniciar produção integral
     ou prova de conceito sem autorização específica.
 
 tarefas_etapa_01:
@@ -96,7 +96,7 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Avaliação e aprovação da colorização REI-CH-001-COR-V01 por Silas."
+  - "Avaliação e aprovação do estudo REI-CH-001-BODY-V01 por Silas."
   - "Exportação organizada dos assets aprovados para ambiente local (não publicar imagens no GitHub público)."
 
 pendencias_resolvidas_nesta_complementacao:
@@ -114,10 +114,10 @@ personagens:
     sketches_reprovados: ["SK-V01", "SK-V02", "SK-V03"]
     anime_v01: "substituida_por_refinamento_de_linhas_de_expressao"
     anime_v02: "aprovada_monocromatica"
-    cor_v01: "gerada_aguardando_aprovacao"
+    cor_v01: "aprovada"
     referencias_fotograficas_prioritarias: ["ref_02.webp", "ref_05.webp"]
     assets: "gerados no ChatGPT; exportacao local pendente; nao versionados"
-    corpo_inteiro: "nao_iniciado"
+    corpo_inteiro: "BODY-V01_gerada_aguardando_aprovacao"
     model_sheet: "nao_iniciado"
     animation_sheet: "nao_iniciado"
     teste_mobilidade: "nao_iniciado"

@@ -74,4 +74,6 @@ critérios novos de aprovação.
 
 ## 7. Atualização da direção artística — 31/12/2026
 
-A V04 em grafite foi aprovada como referência facial oficial (REI-D-011) e prevalece sobre descrições genéricas anteriores. A interpretação de bigode estilo ferradura e a recomendação de aumentar densidade não devem orientar a geração; preservar o contorno da V04 e das fotos. ANIME-V02, com marcas de expressão suavizadas, foi aprovada como base para cor (REI-D-012). COR-V01 foi gerada a partir dela e das referências fotográficas ref_02/ref_05, aguardando aprovação, sem validar ainda mobilidade ou proporções em outros ângulos. Consulte CHATGPT_CONTEXT.md e PROJECT_STATE.yaml para o estado vigente.
+A V04 em grafite foi aprovada como referência facial oficial (REI-D-011) e prevalece sobre descrições genéricas anteriores. A interpretação de bigode estilo ferradura e a recomendação de aumentar densidade não devem orientar a geração; preservar o contorno da V04 e das fotos. ANIME-V02, com marcas de expressão suavizadas, foi aprovada como base para cor (REI-D-012). COR-V01 foi gerada a partir dela e das referências fotográficas ref_02/ref_05, aprovada por Silas (REI-D-014), sem validar ainda mobilidade ou proporções em outros ângulos. Consulte CHATGPT_CONTEXT.md e PROJECT_STATE.yaml para o estado vigente.
+
+O estudo de corpo inteiro BODY-V01 utiliza COR-V01 diretamente como base facial e quadros do clipe apenas para figurino e proporção corporal. Não acrescentar adornos nem redefinir o rosto. A aprovação de BODY-V01 permanece pendente.

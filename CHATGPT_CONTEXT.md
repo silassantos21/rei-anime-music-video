@@ -1,6 +1,6 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a colorização frontal de Filipe (31/12/2026).
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até o primeiro estudo de corpo inteiro de Filipe (31/12/2026).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`
 (relatório completo) e `DECISIONS.md` (decisões aprovadas REI-D-001 a
 REI-D-013).
@@ -90,13 +90,13 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 - **REI-CH-001-SK-V04:** retrato estrutural frontal em grafite, criado a partir das fotos reais e aprovado expressamente por Silas; referência facial principal e permanente (REI-D-011).
 - ANIME-V01: estilização monocromática direta da V04. Silas gostou, mas solicitou suavizar linhas que envelheciam o rosto.
 - **REI-CH-001-ANIME-V02:** refinamento monocromático com redução das linhas de testa, olhos e bochechas. Aprovado expressamente por Silas como base de colorização (REI-D-012).
-- REI-CH-001-COR-V01: gerado por edição direta da ANIME-V02, com V04 como referência estrutural e ref_02/ref_05 para cores. Pele morena de tom quente, cabelo/bigode/sobrancelhas castanho muito escuro, íris castanhas e lábios discretos; **paleta ainda não aprovada**. A aparência sob luz do cenário ainda será testada. Não usar versões anteriores reprovadas como referência.
+- REI-CH-001-COR-V01: gerado por edição direta da ANIME-V02, com V04 como referência estrutural e ref_02/ref_05 para cores. Pele morena de tom quente, cabelo/bigode/sobrancelhas castanho muito escuro, íris castanhas e lábios discretos; **paleta aprovada por Silas (REI-D-014)**. A aparência sob luz do cenário ainda será testada. Não usar versões anteriores reprovadas como referência.
 - As imagens estão na produção privada do ChatGPT; exportação para a cópia local do projeto ainda pendente. Nenhuma imagem foi enviada ao GitHub público. Preservar referências e imagens derivadas no diretório protegido por .gitignore.
-- Próxima atividade: avaliação de COR-V01 por Silas. Após aprovação, desenvolver figura de corpo inteiro e figurino, model sheet, expressões e teste de mobilidade. Não confundir retrato aprovado com rig ou model sheet validado.
+- **REI-CH-001-BODY-V01:** primeira figura frontal de corpo inteiro, gerada usando COR-V01 como referência direta de identidade e quadros do clipe (~18s e ~185s) como referência de figurino: jaqueta clara aberta, camisa preta, calça escura, botas pretas, colares discretos. Pose neutra; proporções corporais e fidelidade do figurino ainda aguardam aprovação de Silas (REI-D-014).
 
 ## O que ainda NÃO existe (não assumir como pronto)
 
-- Corpo inteiro, model sheet, animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes.
+- Model sheet, animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. BODY-V01 gerada, não aprovada.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -119,4 +119,4 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
-6. Aguardar aprovação da colorização COR-V01; manter V04 e ANIME-V02 como referências oficiais. Não avançar para as entregas seguintes sem aprovação.
+6. Aguardar aprovação de BODY-V01; manter V04, ANIME-V02 e COR-V01 como referências oficiais. Não avançar para as entregas seguintes sem aprovação.

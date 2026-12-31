@@ -75,7 +75,11 @@ ANIME-V01 foi bem recebida, mas exigiu suavização das linhas de expressão. AN
 
 ## REI-D-013 — Colorização autorizada
 Em 31/12/2026, Silas autorizou colorir a ANIME-V02 aprovada, utilizando diretamente o traço aprovado e as fotografias reais para as cores. Não alterar estrutura facial. Esta autorização não constitui aprovação da paleta resultante.
-**Status:** execução autorizada; aprovação visual da cor pendente.
+**Status:** execução concluída; aprovação visual registrada em REI-D-014.
+
+## REI-D-014 — Colorização aprovada e corpo inteiro autorizado
+Em 31/12/2026, Silas aprovou COR-V01 e autorizou o desenho de corpo inteiro com o figurino original do clipe, preservando a identidade facial e evitando detalhes adicionais. BODY-V01 foi gerada com COR-V01 como base e quadros do clipe como referência de vestuário, em pose neutra frontal. Aprovação de corpo, figurino e consistência facial de BODY-V01 ainda pendente; não iniciar model sheet ou rig antes da aprovação.
+**Status:** colorização aprovada; corpo inteiro gerado, aguardando aprovação.
 
 ---
 

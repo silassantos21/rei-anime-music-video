@@ -62,5 +62,12 @@ pendencias:
 bloqueios: []
 
 commit:
-  realizado: false
-  observacao: "Aguardando confirmação do usuário antes de qualquer commit/push."
+  realizado: true
+  hash: "c1f4387"
+  mensagem: "Inicializa estrutura do projeto e auditoria tecnica da Etapa 01"
+  branch: "main"
+  observacao: >
+    Commit e push realizados conforme autorização explícita do escopo
+    desta etapa (apenas documentação, estrutura de diretórios e script de
+    análise — sem materiais originais, derivados pesados ou dados
+    sensíveis).

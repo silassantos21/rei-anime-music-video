@@ -127,3 +127,31 @@ reprovadas por Silas (V01–V03). Detalhe completo em
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
 6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como referências oficiais. VIS-V02 aprovada. Plano de mobilidade aprovado; realizar auditoria prévia com Claude após Silas extrair o ZIP privado. A execução depende de aprovação específica. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.
+
+## Auditoria técnica prévia de mobilidade facial — concluída (31/12/2026)
+
+Relatório completo em `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`.
+Resumo para decisão:
+
+- **Divergência de caminho a resolver:** o pacote privado foi extraído em
+  `references/original/filipe/` (protegido pelo `.gitignore`), não em
+  `references/private/filipe/` como os próprios documentos do pacote
+  descrevem. Sem exposição, mas pendente de decisão: mover a pasta ou
+  atualizar os documentos do pacote.
+- Integridade confirmada: 21/21 itens do manifesto conferem (SHA-256,
+  dimensões e decodificação), sem ausências ou divergências.
+- Ambiente real medido: Intel i7-1355U (10 núcleos/12 threads), 15,7 GB RAM,
+  GPU NVIDIA MX550 2 GB VRAM confirmada, `opencv-python` sem módulos contrib
+  (sem TPS nativo). Nenhuma instalação nova feita.
+- Rota técnica avaliada como viável sem novas instalações: campo de
+  deformação por RBF em numpy + `cv2.remap`/`cv2.seamlessClone`, usando
+  COR-V01 como única base de textura e os painéis de expressão/visema
+  apenas como referência geométrica (não como textura direta, por terem
+  resolução por célula bem menor que COR-V01).
+- `scipy` identificado como possível necessidade futura (gratuito, leve) só
+  se a deformação manual for insuficiente — **não instalado**.
+- Trecho de 6–8s para o Teste C ainda é hipótese (bloco L-ABERTURA,
+  ~11,9–19s) — Claude não tem capacidade de ouvir áudio; aguarda validação
+  humana de Silas/ChatGPT antes de confirmar.
+- Nenhum rig, máscara, deformação ou quadro foi gerado. Execução do Teste A
+  aguarda avaliação do ChatGPT e autorização expressa de Silas.

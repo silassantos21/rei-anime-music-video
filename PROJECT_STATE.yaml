@@ -6,13 +6,13 @@ atualizado_em: "2026-12-31"
 etapa_atual:
   numero: 3
   nome: "Design de personagens — Filipe Marques"
-  status: "planejamento_mobilidade_aprovado_auditoria_pendente"
+  status: "planejamento_mobilidade_aprovado_auditoria_tecnica_concluida"
   observacao: >
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria prévia autorizada, sem executar animação. Não iniciar produção integral
-    ou prova de conceito sem autorização específica.
+    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md), sem executar animação, rig ou instalação. Não iniciar produção integral,
+    prova de conceito ou Teste A sem autorização específica de Silas.
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
@@ -46,6 +46,20 @@ ferramentas_adicionadas_nesta_complementacao:
     localizacao: "audio/_whisper_model_ggml_base.bin (nao versionado)"
     uso: "transcricao auxiliar para apoiar validacao da letra"
 
+ambiente_tecnico_verificado_31_12_2026:
+  cpu: "Intel Core i7-1355U (10 nucleos / 12 threads)"
+  ram_gb: 15.7
+  gpu_dedicada: "NVIDIA GeForce MX550, 2 GB VRAM (confirmado)"
+  gpu_integrada: "Intel Iris Xe Graphics"
+  disco_livre_gb_aprox: 363
+  python: "3.11.9"
+  numpy: "2.1.3"
+  opencv_python: "4.10.0 (build core, sem modulos contrib: sem ximgproc/TPS nativo)"
+  pillow: "11.0.0"
+  ffmpeg: "9.1 full build (NVENC/CUDA disponivel apenas para codificacao final)"
+  blender: "nao instalado"
+  scipy: "nao instalado; candidato a necessidade futura, nao autorizado"
+
 documentos_governanca:
   - "README.md"
   - "CLAUDE.md"
@@ -66,6 +80,7 @@ documentos_analise:
   - "docs/GUIA_VISEMAS_FILIPE.md"
   - "docs/MAPA_INTERPRETACAO_EMOCIONAL.md"
   - "docs/PLANO_TESTE_MOBILIDADE_FACIAL.md"
+  - "docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md"
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
@@ -74,6 +89,14 @@ referencias_locais_nao_versionadas:
     status: "reprovados por Silas; usados apenas como referencia negativa"
   - caminho: "references/original/filipe/analysis/"
     status: "overlays e medidas auxiliares (OpenCV Haar cascade); ignorado pelo Git"
+  - caminho: "references/original/filipe/approved/ (10 PNGs), source_photos/ (5), source_frames/ (3), INDICE_ASSETS.json, LEIA_ME.md, PROMPT_CLAUDE_AUDITORIA.md, MANIFESTO_SHA256.txt"
+    status: >
+      Pacote privado extraido; 21/21 itens do manifesto conferidos (SHA-256,
+      dimensoes e decodificacao). ATENCAO: extraido em references/original/filipe/
+      e nao em references/private/filipe/ como os documentos do pacote descrevem.
+      Protegido pelo .gitignore em ambos os casos (regra /references/original/);
+      decisao pendente sobre mover a pasta ou corrigir os documentos do pacote.
+      Ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md secao 0.
 
 mapa_interpretacao_emocional:
   metodologia: "aprovada_REI-D-023"
@@ -104,8 +127,11 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Claude deve conferir transferência privada e realizar auditoria técnica prévia; execução não autorizada."
-  - "ZIP privado criado e verificado; aguardar extração no ambiente local e validação do manifesto pelo Claude."
+  - "Decidir divergencia de caminho: mover references/original/filipe/ (approved/source_photos/source_frames) para references/private/filipe/ conforme documentado no pacote, ou atualizar os documentos do pacote para o caminho real."
+  - "Avaliar e autorizar (ou nao) a rota de pipeline tecnico recomendada em docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md antes do Teste A."
+  - "Instalacao de scipy (gratuita) seria considerada somente se o Teste A mostrar necessidade apos a rota sem scipy ser insuficiente — nao instalada."
+  - "Confirmar ou substituir, apos audicao humana, o trecho hipotetico proposto para o Teste C (bloco L-ABERTURA, ~11,9-19s)."
+  - "Autorizacao expressa de Silas para iniciar o Teste A, apos avaliacao do ChatGPT."
 
 pendencias_resolvidas_nesta_complementacao:
   - "Uso do filtro whisper do FFmpeg — autorizado e executado."
@@ -124,14 +150,14 @@ personagens:
     anime_v02: "aprovada_monocromatica"
     cor_v01: "aprovada"
     referencias_fotograficas_prioritarias: ["ref_02.webp", "ref_05.webp"]
-    assets: "ZIP privado preparado e verificado; importacao local pendente; nao versionados"
+    assets: "pacote privado extraido e integridade 21/21 confirmada (ver referencias_locais_nao_versionadas); nao versionados"
     corpo_inteiro: "BODY-V01_aprovada"
     model_sheet: "MODEL-V01_aprovada"
     prancha_facial: "FACE-V01_aprovada"
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
     animation_sheet: "nao_iniciado"
-    teste_mobilidade: "planejamento_aprovado_auditoria_pendente_execucao_nao_autorizada"
+    teste_mobilidade: "planejamento_aprovado_auditoria_tecnica_concluida_execucao_nao_autorizada"
   demais_musicos: "pendentes"
 
 bloqueios: []
@@ -151,4 +177,40 @@ commits:
     branch: "main"
   - hash: "3643c78"
     mensagem: "Auditoria estrutural facial de Filipe Marques (REI-CH-001) e prompt do sketch V04"
+    branch: "main"
+  - hash: "8106b33"
+    mensagem: "Registra hash do commit da auditoria facial no PROJECT_STATE"
+    branch: "main"
+  - hash: "a3021c9"
+    mensagem: "Registra aprovacoes de Filipe V04 e ANIME-V02 e colorizacao preliminar"
+    branch: "main"
+  - hash: "ce68943"
+    mensagem: "Registra colorizacao aprovada e estudo frontal de corpo inteiro"
+    branch: "main"
+  - hash: "23cb0ab"
+    mensagem: "Registra corpo inteiro aprovado e model sheet de Filipe V01"
+    branch: "main"
+  - hash: "db7e191"
+    mensagem: "Registra model sheet aprovado e prancha facial multiangulo V01"
+    branch: "main"
+  - hash: "5e2eb60"
+    mensagem: "Registra prancha facial aprovada e pausa na geracao de expressoes"
+    branch: "main"
+  - hash: "b405bac"
+    mensagem: "Registra retomada e prancha de expressoes faciais V01"
+    branch: "main"
+  - hash: "a6bf315"
+    mensagem: "Registra ajustes pontuais da prancha de expressoes V02"
+    branch: "main"
+  - hash: "921eb38"
+    mensagem: "Registra expressoes aprovadas e primeira prancha de visemas pt-BR"
+    branch: "main"
+  - hash: "87e0804"
+    mensagem: "Registra revisao pontual da prancha de visemas V02"
+    branch: "main"
+  - hash: "e6ae7f1"
+    mensagem: "Registra visemas e mapa emocional aprovados; planeja mobilidade facial"
+    branch: "main"
+  - hash: "fde976f"
+    mensagem: "Registra planejamento aprovado e transferencia privada das referencias"
     branch: "main"

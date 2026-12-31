@@ -133,11 +133,15 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 Relatório completo em `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`.
 Resumo para decisão:
 
-- **Divergência de caminho a resolver:** o pacote privado foi extraído em
-  `references/original/filipe/` (protegido pelo `.gitignore`), não em
-  `references/private/filipe/` como os próprios documentos do pacote
-  descrevem. Sem exposição, mas pendente de decisão: mover a pasta ou
-  atualizar os documentos do pacote.
+- ~~Divergência de caminho~~ — **resolvida:** o pacote privado foi movido
+  para `references/private/filipe/` (caminho documentado pelo próprio
+  pacote), protegido pela regra `/references/private/` do `.gitignore`.
+  Integridade reconferida após a mudança (21/21 hashes corretos).
+  `references/original/filipe/` voltou a conter só o material original
+  (fotos-fonte, sketches reprovados, análise auxiliar). Achado à parte: o
+  prompt e o manifesto da auditoria V04 original parecem ter sido
+  sobrescritos pela extração do ZIP privado (mesmo nome de arquivo), antes
+  desta sessão; as imagens daquela auditoria continuam intactas.
 - Integridade confirmada: 21/21 itens do manifesto conferem (SHA-256,
   dimensões e decodificação), sem ausências ou divergências.
 - Ambiente real medido: Intel i7-1355U (10 núcleos/12 threads), 15,7 GB RAM,

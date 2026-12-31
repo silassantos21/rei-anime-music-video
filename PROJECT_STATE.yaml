@@ -89,14 +89,17 @@ referencias_locais_nao_versionadas:
     status: "reprovados por Silas; usados apenas como referencia negativa"
   - caminho: "references/original/filipe/analysis/"
     status: "overlays e medidas auxiliares (OpenCV Haar cascade); ignorado pelo Git"
-  - caminho: "references/original/filipe/approved/ (10 PNGs), source_photos/ (5), source_frames/ (3), INDICE_ASSETS.json, LEIA_ME.md, PROMPT_CLAUDE_AUDITORIA.md, MANIFESTO_SHA256.txt"
+  - caminho: "references/private/filipe/approved/ (10 PNGs), source_photos/ (5), source_frames/ (3), INDICE_ASSETS.json, LEIA_ME.md, PROMPT_CLAUDE_AUDITORIA.md, MANIFESTO_SHA256.txt"
     status: >
-      Pacote privado extraido; 21/21 itens do manifesto conferidos (SHA-256,
-      dimensoes e decodificacao). ATENCAO: extraido em references/original/filipe/
-      e nao em references/private/filipe/ como os documentos do pacote descrevem.
-      Protegido pelo .gitignore em ambos os casos (regra /references/original/);
-      decisao pendente sobre mover a pasta ou corrigir os documentos do pacote.
-      Ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md secao 0.
+      Pacote privado movido para references/private/filipe/ (caminho correto,
+      conforme documentado no proprio pacote); estava antes em
+      references/original/filipe/. Integridade reconferida apos a mudanca:
+      21/21 itens do manifesto conferem (SHA-256, dimensoes e decodificacao).
+      Protegido pelo .gitignore (regra /references/private/). Achado: o
+      prompt e o manifesto da auditoria V04 original parecem ter sido
+      sobrescritos pela extracao do ZIP privado (mesmo nome de arquivo),
+      antes desta sessao; as imagens daquela auditoria continuam intactas em
+      references/original/filipe/photos/ e rejected/.
 
 mapa_interpretacao_emocional:
   metodologia: "aprovada_REI-D-023"
@@ -127,7 +130,6 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Decidir divergencia de caminho: mover references/original/filipe/ (approved/source_photos/source_frames) para references/private/filipe/ conforme documentado no pacote, ou atualizar os documentos do pacote para o caminho real."
   - "Avaliar e autorizar (ou nao) a rota de pipeline tecnico recomendada em docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md antes do Teste A."
   - "Instalacao de scipy (gratuita) seria considerada somente se o Teste A mostrar necessidade apos a rota sem scipy ser insuficiente — nao instalada."
   - "Confirmar ou substituir, apos audicao humana, o trecho hipotetico proposto para o Teste C (bloco L-ABERTURA, ~11,9-19s)."
@@ -139,6 +141,9 @@ pendencias_resolvidas_nesta_complementacao:
   - "Inconsistência entre PROJECT_STATE.yaml e
      docs/RELATORIO_ETAPA_01_CHATGPT.md sobre o estado do commit —
      corrigida."
+  - "Divergencia de caminho do pacote privado de Filipe — corrigida: movido
+     de references/original/filipe/ para references/private/filipe/;
+     integridade reconferida (21/21)."
 
 personagens:
   REI-CH-001:

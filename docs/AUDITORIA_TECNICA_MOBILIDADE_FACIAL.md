@@ -6,32 +6,34 @@ antes do Teste A do plano aprovado em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`
 instalação ou download.** Documento somente texto, sem imagens, coordenadas
 ou conteúdo privado reproduzido.
 
-## 0. Atenção — divergência de caminho a decidir
+## 0. Divergência de caminho — resolvida (atualização posterior)
 
-O pacote privado foi extraído em **`references/original/filipe/`**, mesclado
-com o material de auditoria facial anterior (fotos, sketches reprovados,
-análise auxiliar). Os próprios documentos do pacote (`LEIA_ME.md`,
-`INDICE_ASSETS.json`, `PROMPT_CLAUDE_AUDITORIA.md`, `MANIFESTO_SHA256.txt`)
-e a mensagem de Silas referem-se ao caminho **`references/private/filipe/`**,
-que não existe no ambiente local.
+O pacote privado havia sido extraído em `references/original/filipe/`,
+mesclado com o material de auditoria facial anterior. A pedido de Silas, os
+sete itens do pacote (`approved/`, `source_photos/`, `source_frames/`,
+`INDICE_ASSETS.json`, `LEIA_ME.md`, `PROMPT_CLAUDE_AUDITORIA.md`,
+`MANIFESTO_SHA256.txt`) foram movidos para **`references/private/filipe/`**,
+o caminho que os próprios documentos do pacote descrevem. `references/original/filipe/`
+voltou a conter apenas o material original (fotos-fonte, sketches
+reprovados V01–V03, análise auxiliar), não o pacote privado.
 
-- **Isso não é uma falha de proteção:** `references/original/` já está
-  ignorado pelo Git (regra existente), e `git ls-files` confirma que nada
-  ali está rastreado. Não há exposição.
-- **É, porém, uma divergência em relação às instruções escritas** no próprio
-  pacote ("não extraia dentro de references/ outra vez") e na tarefa enviada.
-  Scripts ou validações futuras que assumam `references/private/filipe/`
-  vão falhar até a estrutura ser corrigida.
-- **Nenhum arquivo foi movido nesta auditoria** — mover diretórios é uma
-  mudança estrutural que ultrapassa o escopo de "auditoria, sem recortes ou
-  edições". Fica como decisão pendente: mover a pasta para
-  `references/private/filipe/` (conforme documentado) ou atualizar os
-  documentos do pacote para refletir `references/original/filipe/` (caminho
-  real). Recomendo a primeira opção, para manter a separação conceitual
-  entre material original protegido por direitos autorais e assets privados
-  de produção do personagem.
-
-Toda a auditoria abaixo foi feita nos arquivos no caminho real em que estão.
+- Integridade reconferida após a mudança: **21/21 hashes do manifesto
+  continuam corretos** no novo caminho (nenhuma corrupção pela movimentação).
+- `git check-ignore` confirma que `references/private/filipe/` está protegida
+  pela regra `/references/private/` já existente no `.gitignore`; `git
+  ls-files` continua vazio para ambos os caminhos.
+- `git status --short` não registrou nenhuma mudança — a movimentação
+  ocorreu inteiramente entre diretórios já ignorados pelo Git.
+- **Achado à parte, sem ação tomada:** ao conferir o conteúdo remanescente
+  de `references/original/filipe/`, notei que o prompt da auditoria
+  original (`PROMPT_AUDITORIA_ESTRUTURAL_V04.md`) e o manifesto de 8 itens
+  daquela primeira auditoria não estão mais presentes — provavelmente
+  sobrescritos pela extração do ZIP privado, antes desta sessão (o nome
+  `MANIFESTO_SHA256.txt` colidia entre os dois pacotes). As imagens
+  auditadas na ocasião (fotos e sketches reprovados) continuam intactas e
+  já foram verificadas e documentadas em `docs/AUDITORIA_FACIAL_FILIPE.md`;
+  apenas os dois arquivos de texto do pacote antigo se perderam. Não recriei
+  esses arquivos por não terem sido solicitados.
 
 ## 1. Sincronização e estado do Git
 
@@ -241,9 +243,8 @@ auditoria não propõe novos critérios.
 
 ## 11. Decisões pendentes e ponto de parada recomendado
 
-1. **Divergência de caminho (seção 0):** decidir se a pasta deve ser movida
-   para `references/private/filipe/` ou se os documentos do pacote devem
-   ser atualizados para `references/original/filipe/`.
+1. ~~Divergência de caminho (seção 0)~~ — **resolvida:** pacote movido para
+   `references/private/filipe/`.
 2. Confirmar se a rota de pipeline recomendada (seção 6) é aceitável antes
    de qualquer implementação.
 3. Decidir, apenas se o Teste A mostrar necessidade, se `scipy` pode ser

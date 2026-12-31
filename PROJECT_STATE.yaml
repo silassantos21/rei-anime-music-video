@@ -84,7 +84,13 @@ documentos_analise:
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
-    status: "integridade verificada via SHA-256 contra MANIFESTO_SHA256.txt (8/8 conferem)"
+    status: >
+      integridade verificada via SHA-256 em 31/12/2026 (8/8 conferiram
+      contra o manifesto da auditoria V04 original). Esse manifesto de 8
+      itens e o prompt PROMPT_AUDITORIA_ESTRUTURAL_V04.md nao estao mais
+      presentes no diretorio (provavelmente sobrescritos pela extracao do
+      ZIP privado, mesmo nome de arquivo MANIFESTO_SHA256.txt); as imagens
+      permanecem intactas.
   - caminho: "references/original/filipe/rejected/sketch_v01.png a sketch_v03.png"
     status: "reprovados por Silas; usados apenas como referencia negativa"
   - caminho: "references/original/filipe/analysis/"
@@ -218,4 +224,10 @@ commits:
     branch: "main"
   - hash: "fde976f"
     mensagem: "Registra planejamento aprovado e transferencia privada das referencias"
+    branch: "main"
+  - hash: "078a3ec"
+    mensagem: "Conclui auditoria tecnica previa de mobilidade facial (Filipe Marques)"
+    branch: "main"
+  - hash: "936d070"
+    mensagem: "Corrige caminho do pacote privado de Filipe para references/private/filipe"
     branch: "main"

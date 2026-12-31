@@ -22,7 +22,7 @@ Ver [CLAUDE.md](CLAUDE.md) para instruções permanentes de trabalho e
 
 ## Estado do projeto
 
-Projeto em **Etapa 03 — Design de personagens e planejamento de mobilidade facial**. As referências estáticas de Filipe foram aprovadas até VIS-V02; demais personagens, storyboard, rig e animação ainda não produzidos. Mapa de interpretação emocional aprovado como método, ainda não preenchido. Ver [PROJECT_STATE.yaml](PROJECT_STATE.yaml)
+Projeto em **Etapa 03 — Design de personagens e planejamento de mobilidade facial**. As referências estáticas de Filipe foram aprovadas até VIS-V02 e o plano de mobilidade foi aprovado; auditoria técnica prévia autorizada, execução não iniciada; demais personagens, storyboard, rig e animação ainda não produzidos. Mapa de interpretação emocional aprovado como método, ainda não preenchido. Ver [PROJECT_STATE.yaml](PROJECT_STATE.yaml)
 para o estado detalhado e [docs/RELATORIO_ETAPA_01_CHATGPT.md](docs/RELATORIO_ETAPA_01_CHATGPT.md)
 para o relatório histórico da auditoria. Ver [plano de mobilidade facial](docs/PLANO_TESTE_MOBILIDADE_FACIAL.md) e [mapa de interpretação emocional](docs/MAPA_INTERPRETACAO_EMOCIONAL.md).
 

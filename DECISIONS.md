@@ -119,7 +119,11 @@ Silas aprovou cruzar letra, voz, instrumentação e observações do videoclipe 
 
 ## REI-D-024 — Planejamento do teste de mobilidade facial autorizado
 Silas solicitou planejar o teste após aprovar VIS-V02 e o mapa emocional. O plano A/B/C consta em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`. Orçamento adicional R$ 0, testar rota CPU/2D com ferramentas existentes, sem baixar modelos ou instalar ferramentas sem autorização. O plano é proposta técnica a avaliar, não autorização para executar animação, rig ou prova de conceito completa (REI-D-010).
-**Status:** planejamento registrado; execução não autorizada.
+**Status:** planejamento aprovado (REI-D-025); execução não autorizada.
+
+## REI-D-025 — Planejamento de mobilidade aprovado e transferência privada
+Silas aprovou o plano de mobilidade facial A/B/C e solicitou o ZIP de referências. Pacote privado criado com 18 imagens (10 PNGs de estudos e fontes de painéis, cinco fotos originais e três quadros do vídeo fornecido), índice, instruções, prompt de auditoria e manifesto SHA-256. Os 21 itens do manifesto e a integridade do ZIP foram conferidos localmente. Importação e auditoria no PC de Silas ainda pendentes. Claude deve analisar a viabilidade, sem executar animação/rig/render, sem instalação ou custo sem autorização. Preservação da identidade é critério obrigatório; ratificar execução do Teste A após auditoria. Não publicar imagens, ZIP ou áudio no GitHub.
+**Status:** planejamento aprovado; pacote preparado; auditoria prévia autorizada; execução não autorizada.
 
 ---
 

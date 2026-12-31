@@ -6,12 +6,12 @@ atualizado_em: "2026-12-31"
 etapa_atual:
   numero: 3
   nome: "Design de personagens — Filipe Marques"
-  status: "planejamento_teste_mobilidade_facial"
+  status: "planejamento_mobilidade_aprovado_auditoria_pendente"
   observacao: >
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; teste de mobilidade facial em planejamento. Não iniciar produção integral
+    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria prévia autorizada, sem executar animação. Não iniciar produção integral
     ou prova de conceito sem autorização específica.
 
 tarefas_etapa_01:
@@ -104,8 +104,8 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Validar e aprovar o planejamento do teste de mobilidade facial; transferir assets privadamente; execução não autorizada."
-  - "Exportação organizada dos assets aprovados para ambiente local (não publicar imagens no GitHub público)."
+  - "Claude deve conferir transferência privada e realizar auditoria técnica prévia; execução não autorizada."
+  - "ZIP privado criado e verificado; aguardar extração no ambiente local e validação do manifesto pelo Claude."
 
 pendencias_resolvidas_nesta_complementacao:
   - "Uso do filtro whisper do FFmpeg — autorizado e executado."
@@ -124,14 +124,14 @@ personagens:
     anime_v02: "aprovada_monocromatica"
     cor_v01: "aprovada"
     referencias_fotograficas_prioritarias: ["ref_02.webp", "ref_05.webp"]
-    assets: "gerados no ChatGPT; exportacao local pendente; nao versionados"
+    assets: "ZIP privado preparado e verificado; importacao local pendente; nao versionados"
     corpo_inteiro: "BODY-V01_aprovada"
     model_sheet: "MODEL-V01_aprovada"
     prancha_facial: "FACE-V01_aprovada"
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
     animation_sheet: "nao_iniciado"
-    teste_mobilidade: "planejamento_registrado_execucao_nao_autorizada"
+    teste_mobilidade: "planejamento_aprovado_auditoria_pendente_execucao_nao_autorizada"
   demais_musicos: "pendentes"
 
 bloqueios: []

@@ -82,8 +82,12 @@ Em 31/12/2026, Silas aprovou COR-V01 e autorizou o desenho de corpo inteiro com 
 **Status:** colorização e corpo inteiro aprovados (REI-D-015).
 
 ## REI-D-015 — Corpo inteiro aprovado e model sheet autorizado
-Em 31/12/2026, Silas aprovou BODY-V01 e autorizou produzir a prancha de quatro vistas, mantendo a identidade facial de COR-V01 e o figurino de BODY-V01. Usar a referência facial isolada como prioridade em caso de perda de detalhe no corpo inteiro. MODEL-V01 gerada com apoio de quadros do clipe em perfil e três quartos; a parte traseira da jaqueta foi interpretada de forma discreta. Aprovação da prancha pendente; rig e teste de mobilidade não autorizados nesta etapa.
-**Status:** BODY-V01 aprovada; MODEL-V01 gerada, aguardando aprovação.
+Em 31/12/2026, Silas aprovou BODY-V01 e autorizou produzir a prancha de quatro vistas, mantendo a identidade facial de COR-V01 e o figurino de BODY-V01. Usar a referência facial isolada como prioridade em caso de perda de detalhe no corpo inteiro. MODEL-V01 gerada com apoio de quadros do clipe em perfil e três quartos; a parte traseira da jaqueta foi interpretada de forma discreta. Aprovação da prancha registrada em REI-D-016; rig e teste de mobilidade não autorizados nesta etapa.
+**Status:** BODY-V01 e MODEL-V01 aprovadas.
+
+## REI-D-016 — Model sheet aprovado e prancha facial autorizada
+Em 31/12/2026, Silas aprovou MODEL-V01 e autorizou criar a prancha facial em ângulos diferentes, ressaltando que a identidade das feições é essencial à animação e solicitando atenção específica à geometria do queixo. FACE-V01 gerada em cinco vistas, com COR-V01 como matriz visual e SK-V04 como apoio estrutural, mais foto e quadros do clipe de ambos os lados. Não adotar queixo exageradamente anguloso nem redefinir a identidade entre ângulos. A imagem aguarda aprovação, e a próxima etapa (expressões, visemas e mobilidade) permanece pendente.
+**Status:** MODEL-V01 aprovada; FACE-V01 gerada, aguardando aprovação.
 
 ---
 

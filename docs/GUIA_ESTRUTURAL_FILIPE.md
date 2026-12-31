@@ -78,4 +78,6 @@ A V04 em grafite foi aprovada como referência facial oficial (REI-D-011) e prev
 
 O estudo de corpo inteiro BODY-V01 utiliza COR-V01 diretamente como base facial e quadros do clipe apenas para figurino e proporção corporal. Não acrescentar adornos nem redefinir o rosto. BODY-V01 foi aprovada por Silas (REI-D-015).
 
-MODEL-V01 é a primeira prancha de quatro vistas, com COR-V01 como referência facial direta e BODY-V01 como referência de corpo e vestuário. Quadros do clipe apoiam a leitura dos ângulos. A traseira do figurino é uma interpretação conservadora. A prancha aguarda aprovação; nenhuma das imagens deve ser publicada no repositório público.
+MODEL-V01 é a primeira prancha de quatro vistas, com COR-V01 como referência facial direta e BODY-V01 como referência de corpo e vestuário. Quadros do clipe apoiam a leitura dos ângulos. A traseira do figurino é uma interpretação conservadora. A prancha foi aprovada por Silas (REI-D-016); nenhuma das imagens deve ser publicada no repositório público.
+
+FACE-V01: prancha dedicada de cabeça e pescoço (frontal, três-quartos e perfil dos dois lados), baseada diretamente em COR-V01 e SK-V04. A geometria do queixo deve permanecer moderada e arredondada, sem prolongamento ou angulação excessiva; preservar nariz, bigode, olhos, cabelos e idade. Os quadros do clipe (~61,5s e ~148,5s) orientam os perfis. A aprovação de FACE-V01 está pendente. Para closes, o retrato COR-V01 continua sendo referência principal.

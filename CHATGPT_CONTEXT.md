@@ -1,6 +1,6 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até o primeiro model sheet de Filipe (31/12/2026).
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a primeira prancha facial multiângulo de Filipe (31/12/2026).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`
 (relatório completo) e `DECISIONS.md` (decisões aprovadas REI-D-001 a
 REI-D-013).
@@ -93,11 +93,12 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 - REI-CH-001-COR-V01: gerado por edição direta da ANIME-V02, com V04 como referência estrutural e ref_02/ref_05 para cores. Pele morena de tom quente, cabelo/bigode/sobrancelhas castanho muito escuro, íris castanhas e lábios discretos; **paleta aprovada por Silas (REI-D-014)**. A aparência sob luz do cenário ainda será testada. Não usar versões anteriores reprovadas como referência.
 - As imagens estão na produção privada do ChatGPT; exportação para a cópia local do projeto ainda pendente. Nenhuma imagem foi enviada ao GitHub público. Preservar referências e imagens derivadas no diretório protegido por .gitignore.
 - **REI-CH-001-BODY-V01:** primeira figura frontal de corpo inteiro, gerada usando COR-V01 como referência direta de identidade e quadros do clipe (~18s e ~185s) como referência de figurino: jaqueta clara aberta, camisa preta, calça escura, botas pretas, colares discretos. Pose neutra; aprovada expressamente por Silas como referência de corpo e figurino (REI-D-015).
-- **REI-CH-001-MODEL-V01:** prancha de quatro vistas (frontal, três quartos, perfil e traseira), com COR-V01 como referência facial principal, BODY-V01 como referência de corpo/figurino e quadros do clipe como apoio de ângulo. A parte traseira do figurino é uma interpretação conservadora devido à ausência de quadro traseiro claro. Aprovação visual pendente; não usar como referência definitiva antes da validação de Silas.
+- **REI-CH-001-MODEL-V01:** prancha de quatro vistas (frontal, três quartos, perfil e traseira), com COR-V01 como referência facial principal, BODY-V01 como referência de corpo/figurino e quadros do clipe como apoio de ângulo. A parte traseira do figurino é uma interpretação conservadora devido à ausência de quadro traseiro claro. Aprovada por Silas (REI-D-016); o perfil facial deve ser refinado na prancha dedicada para evitar queixo excessivamente anguloso.
+- **REI-CH-001-FACE-V01:** prancha dedicada de cabeça/pescoço em cinco vistas (frontal, dois três-quartos e dois perfis), baseada diretamente em COR-V01 e SK-V04, foto real e quadros do clipe (~61,5s e ~148,5s). Priorizar o queixo moderado e arredondado, contorno do bigode, olhos e geometria da referência aprovada. Aprovação visual pendente. Revisar em especial a projeção do queixo nos perfis e o volume capilar; a prancha não substitui COR-V01.
 
 ## O que ainda NÃO existe (não assumir como pronto)
 
-- Animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 gerada, aguardando aprovação.
+- Animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 aprovada; FACE-V01 gerada, aguardando aprovação.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -120,4 +121,4 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
-6. Aguardar aprovação de MODEL-V01; manter V04, ANIME-V02, COR-V01 e BODY-V01 como referências oficiais. Não avançar para as entregas seguintes sem aprovação.
+6. Aguardar aprovação de FACE-V01; manter V04, ANIME-V02, COR-V01, BODY-V01 e MODEL-V01 como referências oficiais. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.

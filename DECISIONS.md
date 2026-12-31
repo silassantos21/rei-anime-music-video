@@ -103,7 +103,11 @@ Silas autorizou gerar EXPR-V02, com ajustes discretos e exclusivos para naturali
 
 ## REI-D-020 — Expressões V02 aprovadas e prancha de visemas autorizada
 Silas aprovou EXPR-V02 e autorizou desenvolver uma prancha de visemas considerando os fonemas do português brasileiro e preservando a identidade do Filipe. VIS-V01 é um conjunto inicial de 12 configurações visuais de boca, baseado em COR-V01, FACE-V01, EXPR-V02 e quadros reais; deve ser validado antes da prova de sincronização. A prancha não contém temporização nem rig funcional. Não gerar música nem alterar a gravação original.
-**Status:** EXPR-V02 aprovada; VIS-V01 gerada, aguardando aprovação.
+**Status:** EXPR-V02 aprovada; VIS-V01 encaminhada para revisão pontual em REI-D-021.
+
+## REI-D-021 — Revisão localizada da prancha de visemas
+Silas autorizou gerar VIS-V02 ajustando exclusivamente M/B/P (fechamento labial mais evidente) e L/T/D/N (ponta da língua elevada dentro da boca, representativa de L). Preservar as dez outras células e a identidade facial aprovada. Usar VIS-V01 como base e COR-V01, FACE-V01 e EXPR-V02 como referências. A prancha revisada aguarda aprovação; não iniciar teste de mobilidade ou sincronização sem decisão específica.
+**Status:** VIS-V02 gerada, aguardando aprovação.
 
 ---
 

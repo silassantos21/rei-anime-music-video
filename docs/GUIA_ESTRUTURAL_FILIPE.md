@@ -91,3 +91,5 @@ EXPR-V02: rever apenas os dentes do sorriso aberto (manter boca, bigode e contor
 A edição generativa não manteve igualdade pixel a pixel nos painéis não solicitados; manter os quatro painéis correspondentes da EXPR-V01 como fonte original no caso de uso técnico que exija preservação literal, até validação de Silas.
 
 VIS-V01: preservar nariz, contorno de lábios, bigode, dentes, mandíbula e queixo da identidade aprovada. As formas de boca são referências técnicas e devem ser combinadas com as expressões sem deformar o rosto. Ver `docs/GUIA_VISEMAS_FILIPE.md`.
+
+VIS-V02 (REI-D-021): revisar apenas o contato dos lábios em M/B/P e a elevação da ponta da língua para L no grupo L/T/D/N, sem alterar identidade ou os dez outros visemas. A prancha revisada aguarda aprovação.

@@ -78,8 +78,12 @@ Em 31/12/2026, Silas autorizou colorir a ANIME-V02 aprovada, utilizando diretame
 **Status:** execução concluída; aprovação visual registrada em REI-D-014.
 
 ## REI-D-014 — Colorização aprovada e corpo inteiro autorizado
-Em 31/12/2026, Silas aprovou COR-V01 e autorizou o desenho de corpo inteiro com o figurino original do clipe, preservando a identidade facial e evitando detalhes adicionais. BODY-V01 foi gerada com COR-V01 como base e quadros do clipe como referência de vestuário, em pose neutra frontal. Aprovação de corpo, figurino e consistência facial de BODY-V01 ainda pendente; não iniciar model sheet ou rig antes da aprovação.
-**Status:** colorização aprovada; corpo inteiro gerado, aguardando aprovação.
+Em 31/12/2026, Silas aprovou COR-V01 e autorizou o desenho de corpo inteiro com o figurino original do clipe, preservando a identidade facial e evitando detalhes adicionais. BODY-V01 foi gerada com COR-V01 como base e quadros do clipe como referência de vestuário, em pose neutra frontal. Aprovação visual de BODY-V01 registrada em REI-D-015.
+**Status:** colorização e corpo inteiro aprovados (REI-D-015).
+
+## REI-D-015 — Corpo inteiro aprovado e model sheet autorizado
+Em 31/12/2026, Silas aprovou BODY-V01 e autorizou produzir a prancha de quatro vistas, mantendo a identidade facial de COR-V01 e o figurino de BODY-V01. Usar a referência facial isolada como prioridade em caso de perda de detalhe no corpo inteiro. MODEL-V01 gerada com apoio de quadros do clipe em perfil e três quartos; a parte traseira da jaqueta foi interpretada de forma discreta. Aprovação da prancha pendente; rig e teste de mobilidade não autorizados nesta etapa.
+**Status:** BODY-V01 aprovada; MODEL-V01 gerada, aguardando aprovação.
 
 ---
 

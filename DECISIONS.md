@@ -98,8 +98,12 @@ Silas autorizou retomar a geração, reforçando que o sorriso é uma caracterí
 **Status:** geração retomada; EXPR-V01 encaminhada para revisão pontual (REI-D-019).
 
 ## REI-D-019 — Revisão localizada da prancha de expressões
-Silas autorizou gerar EXPR-V02, com ajustes discretos e exclusivos para naturalizar o alinhamento dos dentes no sorriso aberto e suavizar a contração das sobrancelhas no canto intenso, sem alterar as outras expressões nem redefinir a identidade. Usar EXPR-V01 como base, COR-V01 e fotografias/quadros originais como apoio. A revisão visual aguarda aprovação antes da produção dos visemas.
-**Status:** EXPR-V02 gerada, aguardando aprovação.
+Silas autorizou gerar EXPR-V02, com ajustes discretos e exclusivos para naturalizar o alinhamento dos dentes no sorriso aberto e suavizar a contração das sobrancelhas no canto intenso, sem alterar as outras expressões nem redefinir a identidade. Usar EXPR-V01 como base, COR-V01 e fotografias/quadros originais como apoio. A revisão visual foi aprovada em REI-D-020.
+**Status:** EXPR-V02 aprovada (REI-D-020).
+
+## REI-D-020 — Expressões V02 aprovadas e prancha de visemas autorizada
+Silas aprovou EXPR-V02 e autorizou desenvolver uma prancha de visemas considerando os fonemas do português brasileiro e preservando a identidade do Filipe. VIS-V01 é um conjunto inicial de 12 configurações visuais de boca, baseado em COR-V01, FACE-V01, EXPR-V02 e quadros reais; deve ser validado antes da prova de sincronização. A prancha não contém temporização nem rig funcional. Não gerar música nem alterar a gravação original.
+**Status:** EXPR-V02 aprovada; VIS-V01 gerada, aguardando aprovação.
 
 ---
 

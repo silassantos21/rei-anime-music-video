@@ -1,6 +1,6 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a primeira prancha de expressões faciais de Filipe (31/12/2026).
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a primeira prancha de visemas de Filipe (31/12/2026).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`
 (relatório completo) e `DECISIONS.md` (decisões aprovadas REI-D-001 a
 REI-D-013).
@@ -99,8 +99,9 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 ## O que ainda NÃO existe (não assumir como pronto)
 
 - **REI-CH-001-EXPR-V01:** primeira prancha de seis expressões frontais: neutra, sorriso discreto, sorriso aberto, contemplação, canto suave e canto intenso. Referências diretas COR-V01 e FACE-V01; foto real sorrindo e quadros do clipe como apoio expressivo (close do sorriso ~22,5s). Preservar o sorriso próprio do Filipe, especialmente elevação das bochechas, olhos, contorno do bigode e boca/dentes naturais. Gerada após retomada autorizada (REI-D-018); revisão pontual autorizada em REI-D-019.
-- **REI-CH-001-EXPR-V02:** revisão localizada solicitada para naturalizar discretamente os dentes do sorriso aberto e suavizar a contração interna das sobrancelhas no canto intenso, usando EXPR-V01 como base, COR-V01 e fotografias/quadros reais como apoio. Preservar as demais expressões e a identidade; aguarda aprovação visual. A comparação quantitativa de pixels e visual indicou pequenas diferenças de renderização também nos quatro painéis não editados; se necessária preservação literal, os quatro originais permanecem na EXPR-V01, sem substituição.
-- Animation sheet, prancha de visemas, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 e FACE-V01 aprovadas.
+- **REI-CH-001-EXPR-V02:** revisão localizada solicitada para naturalizar discretamente os dentes do sorriso aberto e suavizar a contração interna das sobrancelhas no canto intenso, usando EXPR-V01 como base, COR-V01 e fotografias/quadros reais como apoio. Preservar as demais expressões e a identidade; aprovada por Silas em REI-D-020. A comparação quantitativa de pixels e visual indicou pequenas diferenças de renderização também nos quatro painéis não editados; se necessária preservação literal, os quatro originais permanecem na EXPR-V01, sem substituição.
+- **REI-CH-001-VIS-V01:** primeira prancha técnica de 12 formas visuais de boca para canto em português brasileiro, com COR-V01, FACE-V01 e EXPR-V02 como referências e apoio de quadros reais. Enquadramento do nariz ao queixo para permitir leitura de lábios, dentes, língua, mandíbula e bigode. Agrupamento visual inicial, não é um mapeamento fonético completo ou padrão universal. Ver `docs/GUIA_VISEMAS_FILIPE.md`. Aguarda aprovação visual. O painel L/T/D/N não evidencia bem a ponta da língua elevada e deve ser refinado/validado antes do uso técnico; M/B/P e repouso também devem ser distinguidos no rig por contato labial e tensão.
+- Animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 e FACE-V01 aprovadas.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -123,4 +124,4 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
-6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como referências oficiais. Aguardar aprovação de EXPR-V02 antes de gerar os visemas. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.
+6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como referências oficiais. Aguardar aprovação de VIS-V01 antes do teste de mobilidade ou sincronização labial. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.

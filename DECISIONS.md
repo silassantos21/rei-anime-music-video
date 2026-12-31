@@ -95,7 +95,11 @@ Silas aprovou FACE-V01 e indicou a prancha de expressões como próximo passo, m
 
 ## REI-D-018 — Retomada e prancha de expressões faciais
 Silas autorizou retomar a geração, reforçando que o sorriso é uma característica marcante de Filipe e deve ser preservado. EXPR-V01 foi gerada com seis expressões frontais usando COR-V01 e FACE-V01, fotografia real sorrindo e close do clipe (~22,5s), além de referência de canto intenso. Não modificar identidade, idade ou volume facial para representar emoções. A geração dos visemas e os testes de mobilidade permanecem pendentes.
-**Status:** geração retomada; EXPR-V01 aguardando aprovação.
+**Status:** geração retomada; EXPR-V01 encaminhada para revisão pontual (REI-D-019).
+
+## REI-D-019 — Revisão localizada da prancha de expressões
+Silas autorizou gerar EXPR-V02, com ajustes discretos e exclusivos para naturalizar o alinhamento dos dentes no sorriso aberto e suavizar a contração das sobrancelhas no canto intenso, sem alterar as outras expressões nem redefinir a identidade. Usar EXPR-V01 como base, COR-V01 e fotografias/quadros originais como apoio. A revisão visual aguarda aprovação antes da produção dos visemas.
+**Status:** EXPR-V02 gerada, aguardando aprovação.
 
 ---
 

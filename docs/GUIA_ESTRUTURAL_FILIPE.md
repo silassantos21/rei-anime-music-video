@@ -92,4 +92,4 @@ A edição generativa não manteve igualdade pixel a pixel nos painéis não sol
 
 VIS-V01: preservar nariz, contorno de lábios, bigode, dentes, mandíbula e queixo da identidade aprovada. As formas de boca são referências técnicas e devem ser combinadas com as expressões sem deformar o rosto. Ver `docs/GUIA_VISEMAS_FILIPE.md`.
 
-VIS-V02 (REI-D-021): revisar apenas o contato dos lábios em M/B/P e a elevação da ponta da língua para L no grupo L/T/D/N, sem alterar identidade ou os dez outros visemas. A prancha revisada aguarda aprovação.
+VIS-V02 (REI-D-021): revisar apenas o contato dos lábios em M/B/P e a elevação da ponta da língua para L no grupo L/T/D/N, sem alterar identidade ou os dez outros visemas. A prancha revisada foi aprovada por Silas (REI-D-022).

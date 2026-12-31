@@ -106,8 +106,20 @@ Silas aprovou EXPR-V02 e autorizou desenvolver uma prancha de visemas consideran
 **Status:** EXPR-V02 aprovada; VIS-V01 encaminhada para revisão pontual em REI-D-021.
 
 ## REI-D-021 — Revisão localizada da prancha de visemas
-Silas autorizou gerar VIS-V02 ajustando exclusivamente M/B/P (fechamento labial mais evidente) e L/T/D/N (ponta da língua elevada dentro da boca, representativa de L). Preservar as dez outras células e a identidade facial aprovada. Usar VIS-V01 como base e COR-V01, FACE-V01 e EXPR-V02 como referências. A prancha revisada aguarda aprovação; não iniciar teste de mobilidade ou sincronização sem decisão específica.
-**Status:** VIS-V02 gerada, aguardando aprovação.
+Silas autorizou gerar VIS-V02 ajustando exclusivamente M/B/P (fechamento labial mais evidente) e L/T/D/N (ponta da língua elevada dentro da boca, representativa de L). Preservar as dez outras células e a identidade facial aprovada. Usar VIS-V01 como base e COR-V01, FACE-V01 e EXPR-V02 como referências. A prancha revisada foi aprovada em REI-D-022; execução de teste requer decisão específica.
+**Status:** VIS-V02 aprovada (REI-D-022).
+
+## REI-D-022 — Visemas V02 aprovados
+Silas aprovou VIS-V02. Para preservar literalmente as configurações não revisadas, a base técnica recomendada é usar dez painéis de VIS-V01 e os dois corrigidos de VIS-V02. A aprovação é visual, não valida sincronização, rig ou transições.
+**Status:** aprovada.
+
+## REI-D-023 — Metodologia do mapa de interpretação emocional aprovada
+Silas aprovou cruzar letra, voz, instrumentação e observações do videoclipe para definir emoção, intensidade independente em cinco níveis, movimentos faciais/corporais, enquadramento e simbolismo. O mapa será preenchido na elaboração do storyboard, após validação do áudio. Não há timecodes emocionais ratificados. Ver `docs/MAPA_INTERPRETACAO_EMOCIONAL.md`.
+**Status:** metodologia aprovada; mapa ainda não preenchido.
+
+## REI-D-024 — Planejamento do teste de mobilidade facial autorizado
+Silas solicitou planejar o teste após aprovar VIS-V02 e o mapa emocional. O plano A/B/C consta em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`. Orçamento adicional R$ 0, testar rota CPU/2D com ferramentas existentes, sem baixar modelos ou instalar ferramentas sem autorização. O plano é proposta técnica a avaliar, não autorização para executar animação, rig ou prova de conceito completa (REI-D-010).
+**Status:** planejamento registrado; execução não autorizada.
 
 ---
 

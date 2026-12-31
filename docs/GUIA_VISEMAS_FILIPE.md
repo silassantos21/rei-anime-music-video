@@ -1,6 +1,6 @@
 # Guia inicial de visemas — Filipe Marques (REI-CH-001-VIS-V01)
 
-**Estado: VIS-V02 gerada, aprovação visual pendente.** A prancha é um conjunto customizado inicial para animação 2D, não uma correspondência exaustiva de fonemas. Não exige serviço externo. Fonte visual privada: COR-V01, FACE-V01, EXPR-V02 e quadros fornecidos do clipe; não publicar os assets.
+**Estado: VIS-V02 aprovada (REI-D-022), validação de movimento pendente.** A prancha é um conjunto customizado inicial para animação 2D, não uma correspondência exaustiva de fonemas. Não exige serviço externo. Fonte visual privada: COR-V01, FACE-V01, EXPR-V02 e quadros fornecidos do clipe; não publicar os assets.
 
 ## Mapeamento proposto
 | ID | Grupo | Forma base |
@@ -31,4 +31,4 @@ A prancha tem 12 células e rótulos corretos. O painel L/T/D/N não evidencia c
 ## Revisão VIS-V02 (REI-D-021)
 Silas autorizou ajustes pontuais em M/B/P (fechamento dos lábios mais evidente) e L/T/D/N (elevação natural da ponta da língua, exemplar de L, não protrusão). Os outros dez visemas devem manter o desenho de VIS-V01. A revisão não valida ainda transições, tempos ou rig.
 
-Revisão final de VIS-V02: após duas passagens de edição, M/B/P apresenta fechamento mais nítido e o exemplar L apresenta língua elevada. Há variações leves de renderização nas demais células, verificadas por comparação de pixels; manter os dez painéis originais de VIS-V01 como fonte técnica e os dois corrigidos de VIS-V02, se aprovada por Silas, para preservar identidade literal. Apenas L usa essa elevação explícita; ajustar T/D/N conforme contexto na animação.
+Revisão final de VIS-V02: após duas passagens de edição, M/B/P apresenta fechamento mais nítido e o exemplar L apresenta língua elevada. Há variações leves de renderização nas demais células, verificadas por comparação de pixels; manter os dez painéis originais de VIS-V01 como fonte técnica e os dois corrigidos de VIS-V02, aprovada por Silas, para preservar identidade literal. Apenas L usa essa elevação explícita; ajustar T/D/N conforme contexto na animação.

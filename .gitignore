@@ -3,6 +3,8 @@
 # Nunca commitar o video/audio/letra originais fornecidos pelo usuario.
 # ============================================================
 /references/original/
+# Referencias de personagem aprovadas e outros assets privados de trabalho
+/references/private/
 
 # ============================================================
 # Copias de trabalho e derivados de audio/video que reproduzem

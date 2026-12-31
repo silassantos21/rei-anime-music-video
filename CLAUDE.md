@@ -59,12 +59,11 @@ gratuitas.
 `docs/RELATORIO_ETAPA_01_CHATGPT.md`)
 
 - FFmpeg/FFprobe (build completo, com aceleração NVENC/CUDA e filtro
-  `whisper` para transcrição local — requer download de modelo, ainda não
-  realizado).
+  `whisper` para transcrição local — modelo ggml-base utilizado na auditoria complementar).
 - Python 3.11 com `numpy`, `opencv-python`, `pillow`.
 - Node.js / npm (ainda não utilizado no projeto).
 - GPU dedicada local (NVIDIA GeForce MX550, 2 GB VRAM) é **insuficiente** para
   a maioria dos modelos de geração de imagem/vídeo por IA em resolução
   prática — não presumir compatibilidade sem verificar os requisitos mínimos
   de cada ferramenta antes de recomendá-la.
-- Blender não está instalado.
+- Blender não está instalado; não instalar sem autorização. Ver planejamento em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`. As referências estáticas aprovadas do Filipe e quaisquer derivados devem permanecer em diretórios locais ignorados; a transferência privada ainda está pendente.

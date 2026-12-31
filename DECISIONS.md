@@ -91,7 +91,11 @@ Em 31/12/2026, Silas aprovou MODEL-V01 e autorizou criar a prancha facial em ân
 
 ## REI-D-017 — Prancha facial aprovada; geração de expressões pausada
 Silas aprovou FACE-V01 e indicou a prancha de expressões como próximo passo, mas solicitou explicitamente não criar novas referências ainda. Retomar somente após novo pedido. A identidade aprovada deve permanecer fixa, enquanto acabamento e técnica de movimento poderão ser experimentados no teste de estilo, sem alterar as feições. Nenhuma prancha nova criada nesta atualização.
-**Status:** FACE-V01 aprovada; próxima geração pausada.
+**Status:** FACE-V01 aprovada; pausa encerrada por REI-D-018.
+
+## REI-D-018 — Retomada e prancha de expressões faciais
+Silas autorizou retomar a geração, reforçando que o sorriso é uma característica marcante de Filipe e deve ser preservado. EXPR-V01 foi gerada com seis expressões frontais usando COR-V01 e FACE-V01, fotografia real sorrindo e close do clipe (~22,5s), além de referência de canto intenso. Não modificar identidade, idade ou volume facial para representar emoções. A geração dos visemas e os testes de mobilidade permanecem pendentes.
+**Status:** geração retomada; EXPR-V01 aguardando aprovação.
 
 ---
 

@@ -6,12 +6,12 @@ atualizado_em: "2026-12-31"
 etapa_atual:
   numero: 3
   nome: "Design de personagens — Filipe Marques"
-  status: "prancha_facial_aprovada_expressoes_pausadas"
+  status: "prancha_expressoes_v01_aguardando_aprovacao"
   observacao: >
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões pausada a pedido de Silas. Não iniciar produção integral
+    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V01 aguardando aprovação. Não iniciar produção integral
     ou prova de conceito sem autorização específica.
 
 tarefas_etapa_01:
@@ -96,7 +96,7 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Aguardar retomada explícita para gerar prancha de expressões faciais; preservar identidade aprovada, especialmente queixo e maxilar."
+  - "Aguardar aprovação de EXPR-V01, especialmente identidade no sorriso aberto e canto, antes dos visemas."
   - "Exportação organizada dos assets aprovados para ambiente local (não publicar imagens no GitHub público)."
 
 pendencias_resolvidas_nesta_complementacao:
@@ -120,7 +120,7 @@ personagens:
     corpo_inteiro: "BODY-V01_aprovada"
     model_sheet: "MODEL-V01_aprovada"
     prancha_facial: "FACE-V01_aprovada"
-    prancha_expressoes: "planejada_geracao_pausada"
+    prancha_expressoes: "EXPR-V01_gerada_aguardando_aprovacao"
     animation_sheet: "nao_iniciado"
     teste_mobilidade: "nao_iniciado"
   demais_musicos: "pendentes"

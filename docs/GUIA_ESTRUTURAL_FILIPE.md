@@ -82,4 +82,6 @@ MODEL-V01 é a primeira prancha de quatro vistas, com COR-V01 como referência f
 
 FACE-V01: prancha dedicada de cabeça e pescoço (frontal, três-quartos e perfil dos dois lados), baseada diretamente em COR-V01 e SK-V04. A geometria do queixo deve permanecer moderada e arredondada, sem prolongamento ou angulação excessiva; preservar nariz, bigode, olhos, cabelos e idade. Os quadros do clipe (~61,5s e ~148,5s) orientam os perfis. FACE-V01 foi aprovada por Silas (REI-D-017). Para closes, o retrato COR-V01 continua sendo referência principal.
 
-Prancha de expressões: planejada, mas não gerar antes de nova autorização expressa. Mudanças expressivas devem preservar geometria facial e idade aparente. Traço, sombreamento e iluminação podem ser ajustados em futura validação de estilo sem redefinir a identidade.
+Prancha de expressões: retomada autorizada em REI-D-018. EXPR-V01 gerada, aguarda aprovação. Mudanças expressivas devem preservar geometria facial e idade aparente. Traço, sombreamento e iluminação podem ser ajustados em futura validação de estilo sem redefinir a identidade.
+
+Sorriso: característica prioritária reforçada por Silas. Usar foto real sorrindo e quadro ~22,5s do clipe como referência para o levantar das bochechas, estreitamento natural dos olhos, cantos da boca, dentes e movimento do bigode. Evitar sorriso genérico, exagero de dentes ou alterações do maxilar e idade. COR-V01 prevalece na geometria facial.

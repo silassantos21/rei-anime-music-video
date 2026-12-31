@@ -5,20 +5,27 @@ atualizado_em: "2026-12-31"
 
 etapa_atual:
   numero: 1
-  nome: "Inicialização do repositório e auditoria técnica"
-  status: "concluida_aguardando_aprovacao"
+  nome: "Inicialização do repositório e auditoria técnica (complementada)"
+  status: "complementada_aguardando_aprovacao"
   observacao: >
-    Execução concluída conforme escopo autorizado. NÃO avançar para design
-    de personagens, storyboard ou animação sem aprovação expressa de Silas
-    e avaliação do ChatGPT.
+    Primeira passagem concluída e complementada conforme solicitação do
+    ChatGPT (transcrição Whisper, refinamento da análise musical, correção
+    documental, mapa musical estruturado, planejamento de prova de
+    conceito). NÃO avançar para design de personagens, storyboard,
+    animação ou prova de conceito sem aprovação expressa de Silas e nova
+    avaliação do ChatGPT.
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
   B_auditoria_ambiente: "concluida"
   C_analise_tecnica_video: "concluida_parcial"
-  D_analise_musical: "concluida_parcial"
-  E_mapa_musical_preliminar: "concluida_com_pendencias"
+  D_analise_musical: "concluida_complementada"
+  E_mapa_musical_preliminar: "concluida_complementada"
   F_referencias_visuais: "concluida_com_pendencias"
+  G_transcricao_whisper: "concluida"
+  H_correcao_documental: "concluida"
+  I_mapa_musical_estruturado_json: "concluida"
+  J_planejamento_prova_de_conceito: "registrado_nao_iniciado"
 
 arquivos_originais:
   video:
@@ -27,8 +34,16 @@ arquivos_originais:
     versionado_no_git: false
   letra:
     caminho: "references/original/Ele é Rei.txt"
-    status: "lida_integralmente"
+    status: "lida_integralmente_preservada_intacta"
     versionado_no_git: false
+
+ferramentas_adicionadas_nesta_complementacao:
+  - nome: "Whisper (whisper.cpp via filtro ffmpeg)"
+    modelo: "ggml-base (multilíngue, ~148MB)"
+    custo: "gratuito"
+    processamento: "CPU (GPU local insuficiente, 2GB VRAM)"
+    localizacao: "audio/_whisper_model_ggml_base.bin (nao versionado)"
+    uso: "transcricao auxiliar para apoiar validacao da letra"
 
 documentos_governanca:
   - "README.md"
@@ -39,35 +54,53 @@ documentos_governanca:
 
 documentos_analise:
   - "docs/MAPA_MUSICAL_PRELIMINAR.md"
+  - "docs/MAPA_MUSICAL.json"
+  - "docs/BLOCOS_LETRA_REF.md"
   - "docs/INVENTARIO_VISUAL.md"
   - "docs/RELATORIO_ETAPA_01_CHATGPT.md"
+  - "docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md"
+
+scripts:
+  - "scripts/analise_audio.py"
+  - "scripts/analise_musical_avancada.py"
+  - "scripts/analisa_transcricao_whisper.py"
+  - "scripts/gerar_mapa_musical.py"
 
 pendencias:
-  - "Confirmação auditiva humana (ou transcrição assistida por IA local) das
-     variações de letra: 'Do' vs 'No sepulcro'; 'nosso Deus' vs 'o nosso Deus'."
-  - "Mapeamento preciso de timecodes de cada trecho da letra na gravação
-     (atualmente apenas regiões de energia medidas, sem correspondência
-     lírica confirmada)."
-  - "BPM estimado (120 BPM) tem confiança algorítmica baixa (~0.20) e precisa
-     de validação."
-  - "Identificação nominal dos músicos não foi concluída (evidência visual
-     insuficiente para essa etapa, e fora do escopo aprovado)."
-  - "Decisão sobre uso do filtro whisper do FFmpeg (requer download de
-     modelo) para apoiar verificação de letra."
-  - "Decisão sobre instalação do Blender, condicionada à definição futura da
-     pipeline de animação."
+  - "Confirmação auditiva humana das variações de letra ('Do' vs 'No
+     sepulcro'; 'nosso Deus' vs 'o nosso Deus') — a transcrição Whisper NÃO
+     teve fidelidade suficiente para resolver nenhuma das duas."
+  - "Mapeamento fino de timecodes nos trechos de prioridade alta de
+     audição: 140–169s, 221–249s (confirmar nº de repetições da ponte) e
+     249–265s."
+  - "BPM: dois métodos algorítmicos convergem na ambiguidade ~58/~117-120
+     BPM; nenhum confirmado por audição humana."
+  - "Confirmar se os dois intervalos candidatos a interlúdio instrumental
+     (95,1–104,4s e 169,3–184,3s) são de fato passagens sem canto, e qual
+     instrumento predomina."
+  - "Identificação nominal dos músicos não foi concluída (fora do escopo
+     aprovado)."
   - "Teste de traço do estilo anime 2D semirrealista (REI-D-007) ainda não
      realizado."
+  - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
+     autorização expressa separada."
+
+pendencias_resolvidas_nesta_complementacao:
+  - "Uso do filtro whisper do FFmpeg — autorizado e executado."
+  - "Instalação do Blender — decidido: não autorizado nesta etapa."
+  - "Inconsistência entre PROJECT_STATE.yaml e
+     docs/RELATORIO_ETAPA_01_CHATGPT.md sobre o estado do commit —
+     corrigida."
 
 bloqueios: []
 
-commit:
-  realizado: true
-  hash: "c1f4387"
-  mensagem: "Inicializa estrutura do projeto e auditoria tecnica da Etapa 01"
-  branch: "main"
-  observacao: >
-    Commit e push realizados conforme autorização explícita do escopo
-    desta etapa (apenas documentação, estrutura de diretórios e script de
-    análise — sem materiais originais, derivados pesados ou dados
-    sensíveis).
+commits:
+  - hash: "c1f4387"
+    mensagem: "Inicializa estrutura do projeto e auditoria tecnica da Etapa 01"
+    branch: "main"
+  - hash: "225502a"
+    mensagem: "Atualiza PROJECT_STATE com confirmacao do commit/push da Etapa 01"
+    branch: "main"
+  - hash: "PENDENTE_PREENCHER_APOS_COMMIT"
+    mensagem: "Complementacao da Etapa 01: transcricao Whisper, mapa musical estruturado, correcao documental"
+    branch: "main"

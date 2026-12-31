@@ -1,0 +1,555 @@
+{
+  "fonte": "Ele é Rei - Filipe Marques (videoclipe original, uso como referencia local de producao)",
+  "duracao_total_s": 267.633,
+  "bpm_candidatos_algoritmicos": [
+    {
+      "bpm": 58.1,
+      "confianca_relativa": 0.6366
+    },
+    {
+      "bpm": 172.3,
+      "confianca_relativa": 0.5973
+    },
+    {
+      "bpm": 117.5,
+      "confianca_relativa": 0.5672
+    },
+    {
+      "bpm": 87.6,
+      "confianca_relativa": 0.5584
+    },
+    {
+      "bpm": 69.8,
+      "confianca_relativa": 0.5381
+    }
+  ],
+  "bpm_nota": "Multiplos candidatos refletem ambiguidade de tempo simples/dobrado, comum em baladas. Maior confianca relativa: ~58 BPM (fundamental) e ~117-120 BPM (dobro) - ambos consistentes entre os dois metodos de estimativa aplicados nesta etapa. PENDENTE de confirmacao auditiva.",
+  "segmentos": [
+    {
+      "id": "S01",
+      "inicio_s": 0.0,
+      "fim_s": 0.99,
+      "secao_musical_hipotese": "silencio_inicial",
+      "blocos_letra_hipotese": [],
+      "intensidade_relativa": "silencio_medido",
+      "metodo_identificacao": [
+        "ffmpeg_silencedetect"
+      ],
+      "nivel_confianca": "alta",
+      "validacao_humana_necessaria": false,
+      "observacao": "Silencio medido (abertura/contagem).",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 0,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 1,
+        "com_voz_reconhecida": 0,
+        "apenas_tag_musica": 1,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S02",
+      "inicio_s": 0.99,
+      "fim_s": 28.3,
+      "secao_musical_hipotese": "introducao_e_primeira_estrofe",
+      "blocos_letra_hipotese": [
+        "L-ABERTURA"
+      ],
+      "intensidade_relativa": "crescente_abaixo_do_limiar_alto",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nivel_confianca": "baixa",
+      "validacao_humana_necessaria": true,
+      "observacao": "Energia abaixo do limiar alto; densidade de cortes 0,40/s.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 0,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 10,
+        "com_voz_reconhecida": 5,
+        "apenas_tag_musica": 5,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S03",
+      "inicio_s": 28.3,
+      "fim_s": 96.5,
+      "secao_musical_hipotese": "estrofes_2_3_e_primeiro_refrao",
+      "blocos_letra_hipotese": [
+        "L-VEU-1",
+        "L-PEDRA-1",
+        "L-REFRAO-1",
+        "L-REFRAO-2"
+      ],
+      "intensidade_relativa": "alta_bloco_1",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nivel_confianca": "baixa",
+      "validacao_humana_necessaria": true,
+      "observacao": "Bloco sustentado de alta energia; densidade de cortes 0,54/s.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 119,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 25,
+        "com_voz_reconhecida": 21,
+        "apenas_tag_musica": 4,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S04",
+      "inicio_s": 96.5,
+      "fim_s": 104.4,
+      "secao_musical_hipotese": "transicao_curta",
+      "blocos_letra_hipotese": [],
+      "intensidade_relativa": "dip_curto",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nivel_confianca": "baixa",
+      "validacao_humana_necessaria": true,
+      "observacao": "Queda breve de energia sonora; edicao permanece rapida (0,63 cortes/s).",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 0,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 4,
+        "com_voz_reconhecida": 0,
+        "apenas_tag_musica": 4,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S05",
+      "inicio_s": 104.4,
+      "fim_s": 170.3,
+      "secao_musical_hipotese": "retorno_estrofes_e_segundo_refrao",
+      "blocos_letra_hipotese": [
+        "L-VEU-2",
+        "L-PEDRA-2",
+        "L-REFRAO-3",
+        "L-REFRAO-4"
+      ],
+      "intensidade_relativa": "alta_bloco_2",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nivel_confianca": "baixa",
+      "validacao_humana_necessaria": true,
+      "observacao": "Bloco sustentado de alta energia; densidade de cortes 0,58/s.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 114,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 23,
+        "com_voz_reconhecida": 18,
+        "apenas_tag_musica": 5,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S06",
+      "inicio_s": 170.3,
+      "fim_s": 202.7,
+      "secao_musical_hipotese": "possivel_ponte_ou_respiro",
+      "blocos_letra_hipotese": [],
+      "intensidade_relativa": "dip_longo",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nivel_confianca": "media",
+      "validacao_humana_necessaria": true,
+      "observacao": "Unica regiao com queda simultanea de energia sonora E de ritmo de corte (0,31 cortes/s) - indicio mais forte de secao contrastante, ainda nao confirmado por conteudo lirico.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 0,
+        "crescendo_candidato": [
+          {
+            "inicio_s": 200.0,
+            "fim_s": 204.9,
+            "inclinacao_normalizada": 0.0119
+          }
+        ]
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 12,
+        "com_voz_reconhecida": 7,
+        "apenas_tag_musica": 5,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S07",
+      "inicio_s": 202.7,
+      "fim_s": 265.2,
+      "secao_musical_hipotese": "ponte_e_refrao_final",
+      "blocos_letra_hipotese": [
+        "L-PONTE-1",
+        "L-PONTE-2",
+        "L-PONTE-3",
+        "L-REFRAO-5",
+        "L-REFRAO-6"
+      ],
+      "intensidade_relativa": "alta_bloco_3_climax",
+      "metodo_identificacao": [
+        "envelope_rms",
+        "densidade_de_cortes",
+        "deteccao_de_crescendo"
+      ],
+      "nivel_confianca": "baixa",
+      "validacao_humana_necessaria": true,
+      "observacao": "Bloco de maior duracao acima do limiar; crescendo detectado imediatamente antes (200,0-204,9s), consistente com transicao para climax.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 97,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 22,
+        "com_voz_reconhecida": 18,
+        "apenas_tag_musica": 4,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    },
+    {
+      "id": "S08",
+      "inicio_s": 265.2,
+      "fim_s": 267.63,
+      "secao_musical_hipotese": "encerramento",
+      "blocos_letra_hipotese": [],
+      "intensidade_relativa": "silencio_medido",
+      "metodo_identificacao": [
+        "ffmpeg_silencedetect"
+      ],
+      "nivel_confianca": "alta",
+      "validacao_humana_necessaria": false,
+      "observacao": "Fade-out medido.",
+      "eventos_sonoros_relevantes": {
+        "n_transientes_espectrais": 0,
+        "crescendo_candidato": []
+      },
+      "instrumentacao_identificada": {
+        "metodo": "inspecao_visual_de_quadros_amostrados",
+        "observado": [
+          "piano_de_cauda",
+          "guitarra_eletrica_semi_acustica",
+          "violao"
+        ],
+        "confianca": "media_visual_nao_auditiva"
+      },
+      "sinal_presenca_vocal_whisper": {
+        "segmentos_whisper_sobrepostos": 2,
+        "com_voz_reconhecida": 1,
+        "apenas_tag_musica": 1,
+        "aviso": "Sinal de presenca vocal, NAO conteudo lirico confiavel."
+      }
+    }
+  ],
+  "metodologia": {
+    "ferramentas": [
+      "FFprobe",
+      "FFmpeg (scene, silencedetect, whisper filter)",
+      "numpy (STFT, fluxo espectral, autocorrelacao)"
+    ],
+    "separacao_de_fontes_de_audio": false,
+    "transcricao_automatica_usada": true
+  },
+  "aviso_geral": "Documento gerado por analise automatizada. Todos os campos de hipotese/secao musical/bloco de letra sao estimativas sujeitas a validacao auditiva humana, conforme docs/MAPA_MUSICAL_PRELIMINAR.md.",
+  "subsegmentos_liricos_hipotese": [
+    {
+      "bloco_letra": "L-ABERTURA",
+      "inicio_s": 11.9,
+      "fim_s": 29.7,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "Tres trechos reconhecidos com correspondencia fonetica plausivel as linhas 1-3 (fogo nos olhos; cura nas maos; coroa de um rei). Primeira entrada vocal medida em ~11.9s."
+    },
+    {
+      "bloco_letra": "L-VEU-1",
+      "inicio_s": 29.7,
+      "fim_s": 47.5,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "limite_de_energia_medido"
+      ],
+      "nota": "Inicio coincide com o limite medido de energia em 28.30s (S02/S03). Conteudo textual reconhecido e fragmentado, sem confirmacao clara de 'terra tremeu' ou 'tumulo vazio'."
+    },
+    {
+      "bloco_letra": "L-PEDRA-1",
+      "inicio_s": 47.5,
+      "fim_s": 68.0,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "'pedra removida' e 'porque procura' reconhecidos com boa correspondencia fonetica. Variante 'Do/No sepulcro' NAO decidivel pela transcricao nesta janela (ruido excessivo). Prioridade de audicao: 50-54s."
+    },
+    {
+      "bloco_letra": "L-REFRAO-1",
+      "inicio_s": 68.0,
+      "fim_s": 83.0,
+      "confianca": "baixa",
+      "metodo": [
+        "whisper_timing"
+      ],
+      "nota": "Conteudo textual muito fragmentado nesta janela."
+    },
+    {
+      "bloco_letra": "L-REFRAO-2",
+      "inicio_s": 83.0,
+      "fim_s": 95.1,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "Palavra 'deus' reconhecida isoladamente (~89.1s), compativel com 'Poderoso e nosso Deus'."
+    },
+    {
+      "bloco_letra": "INTERLUDIO-INSTRUMENTAL-1",
+      "inicio_s": 95.1,
+      "fim_s": 104.4,
+      "confianca": "media_alta",
+      "metodo": [
+        "whisper_tag_musica",
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nota": "4 de 4 segmentos Whisper nesta janela marcados apenas como musica/instrumental; coincide quase exatamente com o dip de energia medido (S04, 96.50-104.40s). Indicio cruzado de passagem instrumental nao descrita explicitamente na estrutura de 8 blocos do briefing original - possivel solo ou interludio instrumental."
+    },
+    {
+      "bloco_letra": "L-VEU-2",
+      "inicio_s": 107.0,
+      "fim_s": 122.0,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "'a terra', 'terra tremendo', 'tumulo vazio esta' reconhecidos com boa correspondencia."
+    },
+    {
+      "bloco_letra": "L-PEDRA-2",
+      "inicio_s": 122.0,
+      "fim_s": 140.0,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "'pedra removida' e 'procura' reconhecidos novamente. Variante 'Do/No sepulcro' tambem NAO decidivel aqui. Prioridade de audicao: 124-128s."
+    },
+    {
+      "bloco_letra": "L-REFRAO-3_L-REFRAO-4",
+      "inicio_s": 140.0,
+      "fim_s": 169.3,
+      "confianca": "baixa",
+      "metodo": [
+        "whisper_timing"
+      ],
+      "nota": "Conteudo muito fragmentado; nenhuma palavra-chave 'deus' reconhecida com clareza. PRIORIDADE ALTA de audicao humana (140-169s)."
+    },
+    {
+      "bloco_letra": "INTERLUDIO-INSTRUMENTAL-2",
+      "inicio_s": 169.3,
+      "fim_s": 184.3,
+      "confianca": "media",
+      "metodo": [
+        "whisper_tag_musica",
+        "envelope_rms",
+        "densidade_de_cortes"
+      ],
+      "nota": "Maioria dos segmentos Whisper neste intervalo marcados como musica/instrumental; sobreposto a primeira metade do dip medido S06 (170.30-202.70s). Candidato a solo ou interludio instrumental, nao confirmado."
+    },
+    {
+      "bloco_letra": "L-PONTE-1",
+      "inicio_s": 184.3,
+      "fim_s": 202.1,
+      "confianca": "media_alta",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "'vejo fogo em mim', 'suas maos', 'coroado como rei' reconhecidos com correspondencia clara as linhas 42-45. CORRECAO em relacao a primeira passagem do mapa musical: a ponte comeca DENTRO do segmento medido S06 (170.30-202.70s), nao apenas em S07 como hipotetizado anteriormente."
+    },
+    {
+      "bloco_letra": "L-PONTE-2",
+      "inicio_s": 202.1,
+      "fim_s": 221.0,
+      "confianca": "media",
+      "metodo": [
+        "whisper_timing",
+        "correlacao_fonetica_manual"
+      ],
+      "nota": "Repeticao de 'vejo fogo em seus olhos'/'suas maos'/'coroado' reconhecida (~209-215s), confirmando ao menos uma repeticao da ponte."
+    },
+    {
+      "bloco_letra": "L-PONTE-3",
+      "inicio_s": 221.0,
+      "fim_s": 249.0,
+      "confianca": "baixa",
+      "metodo": [
+        "whisper_timing"
+      ],
+      "nota": "Terceira repeticao esperada pela letra (ponte x3), mas conteudo reconhecido neste intervalo e fragmentado demais para confirmar com seguranca. PRIORIDADE ALTA de audicao humana (221-249s) para confirmar presenca/numero exato de repeticoes."
+    },
+    {
+      "bloco_letra": "L-REFRAO-5_L-REFRAO-6",
+      "inicio_s": 249.0,
+      "fim_s": 265.2,
+      "confianca": "baixa",
+      "metodo": [
+        "whisper_timing"
+      ],
+      "nota": "Conteudo fragmentado; nenhuma palavra-chave reconhecida com clareza. PRIORIDADE ALTA de audicao humana (249-265s)."
+    }
+  ],
+  "janelas_recomendadas_audicao_humana": [
+    {
+      "janela_s": [
+        50,
+        54
+      ],
+      "motivo": "Confirmar variante 'Do sepulcro' (linha 12)",
+      "prioridade": "media"
+    },
+    {
+      "janela_s": [
+        124,
+        128
+      ],
+      "motivo": "Confirmar variante 'No sepulcro' (linha 30)",
+      "prioridade": "media"
+    },
+    {
+      "janela_s": [
+        68,
+        95
+      ],
+      "motivo": "Confirmar 'nosso Deus' nos refroes 1 e 2",
+      "prioridade": "media"
+    },
+    {
+      "janela_s": [
+        140,
+        169
+      ],
+      "motivo": "Trecho sem nenhuma palavra-chave reconhecida; confirmar refroes 3 e 4 ('o nosso Deus')",
+      "prioridade": "alta"
+    },
+    {
+      "janela_s": [
+        95,
+        105
+      ],
+      "motivo": "Confirmar se e de fato interludio instrumental e identificar instrumento predominante",
+      "prioridade": "media"
+    },
+    {
+      "janela_s": [
+        169,
+        184
+      ],
+      "motivo": "Confirmar se e de fato interludio instrumental e identificar instrumento predominante",
+      "prioridade": "media"
+    },
+    {
+      "janela_s": [
+        221,
+        249
+      ],
+      "motivo": "Confirmar presenca e numero exato de repeticoes da ponte (esperado 3x)",
+      "prioridade": "alta"
+    },
+    {
+      "janela_s": [
+        249,
+        265
+      ],
+      "motivo": "Confirmar 'o nosso Deus' nos refroes finais 5 e 6",
+      "prioridade": "alta"
+    }
+  ],
+  "aviso_subsegmentos": "Os subsegmentos liricos acima foram estimados por correlacao fonetica MANUAL entre a transcricao automatica Whisper (conhecidamente imprecisa para canto) e a letra original fornecida pelo usuario. Nenhum deles substitui validacao auditiva humana. Os timecodes de transicao instrumental/vocal (campo 'tag_apenas_musica' do Whisper) sao mais confiaveis que o conteudo textual reconhecido, pois nao dependem de o modelo acertar as palavras cantadas."
+}

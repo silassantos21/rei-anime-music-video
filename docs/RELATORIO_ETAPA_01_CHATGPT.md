@@ -22,14 +22,25 @@ Detalhamento de cada diretório em `README.md`.
 
 ## 2. Estado do Git
 
+> **Nota de correção (complementação da Etapa 01, 2026-12-31):** o texto
+> original desta seção, escrito antes do commit, descrevia o repositório
+> local como ainda não inicializado e o commit como pendente de
+> confirmação. Essa confirmação foi obtida e a ação foi executada na
+> sequência da mesma conversa. O texto abaixo foi atualizado para refletir
+> o estado real. Ver também `PROJECT_STATE.yaml` (campo `commit`).
+
 O repositório remoto (`https://github.com/silassantos21/rei-anime-music-video.git`)
-foi verificado via `git ls-remote` e está **vazio** (sem refs), confirmando a
-informação fornecida. O diretório de trabalho local **ainda não é um
-repositório Git** (`git status` retornou "not a git repository"). Nenhum
-commit foi realizado nesta execução — **aguardando confirmação explícita do
-usuário** antes de inicializar o Git, adicionar o remoto e commitar/push,
-conforme a diretriz de não realizar ações cujo impacto seja difícil de
-reverter sem confirmação.
+foi verificado via `git ls-remote` e estava **vazio** (sem refs) antes desta
+execução. O diretório de trabalho local foi inicializado como repositório
+Git (`git init`), o remoto `origin` foi configurado para a URL oficial, e a
+estrutura e documentação da Etapa 01 foram commitadas e enviadas (`git
+push`) à branch `main`. Commits realizados nesta etapa:
+
+- `c1f4387` — Inicializa estrutura do projeto e auditoria técnica da Etapa 01.
+- `225502a` — Atualiza PROJECT_STATE com confirmação do commit/push da Etapa 01.
+
+Nenhum material original, derivado pesado ou dado sensível foi incluído —
+verificado via `git status --short` antes do commit.
 
 ## 3. Inventário do ambiente local
 
@@ -130,24 +141,26 @@ escopo e evidência insuficiente na amostragem.
 
 Nenhuma ferramenta paga ou API comercial foi considerada ou utilizada.
 
-## 10. Próximas ações propostas (aguardando aprovação)
+## 10. Próximas ações propostas nesta primeira passagem (já resolvidas na complementação)
 
-1. Silas/ChatGPT revisarem este relatório e `docs/MAPA_MUSICAL_PRELIMINAR.md`
-   / `docs/INVENTARIO_VISUAL.md`.
-2. Decidir se o Git deve ser inicializado agora e se o commit/push desta
-   estrutura documental deve ser realizado (nenhum material pesado ou
-   protegido seria incluído — apenas documentação e scripts).
-3. Decidir se o filtro `whisper` do FFmpeg deve ser usado (com download de
-   modelo) para apoiar a validação da letra.
-4. Avaliar com o ChatGPT as fronteiras hipotéticas do mapa musical antes de
-   qualquer trabalho de storyboard.
-5. **Não iniciar** design de personagens, storyboard completo ou animação
-   até aprovação expressa de Silas — conforme instrução de parar ao final
-   desta etapa.
+As ações abaixo foram registradas na primeira execução desta etapa e já
+foram decididas e executadas na complementação (ver
+`docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`):
+
+1. ~~Silas/ChatGPT revisarem este relatório~~ — revisado; ChatGPT retornou
+   autorizações e apontamentos na complementação.
+2. ~~Decidir sobre inicialização do Git e commit/push~~ — **executado**:
+   commits `c1f4387` e `225502a`, push para `origin/main`.
+3. ~~Decidir sobre uso do filtro `whisper`~~ — **autorizado e executado** na
+   complementação (ver relatório complementar).
+4. Avaliação das fronteiras hipotéticas do mapa musical com o ChatGPT —
+   **em andamento** na complementação.
+5. Design de personagens, storyboard e animação **continuam não
+   iniciados**, conforme instrução de não avançar sem aprovação expressa.
 
 ---
 
-### Resumo objetivo final
+### Resumo objetivo final (desta primeira passagem da Etapa 01)
 
 - **Feito:** estrutura de diretórios e documentação de governança criadas;
   ambiente local auditado; vídeo e áudio originais analisados com
@@ -160,7 +173,14 @@ Nenhuma ferramenta paga ou API comercial foi considerada ou utilizada.
 - **Precisa de validação:** BPM (confiança baixa), fronteiras letra↔timecode,
   variações de letra contra a gravação, identidade dos músicos.
 - **Arquivos criados:** listados na seção 1.
-- **Commit:** nenhum realizado — aguardando autorização.
-- **Decisões que precisam de aprovação:** uso do filtro `whisper` (download
-  de modelo); inicialização do Git e commit/push; eventual instalação do
-  Blender.
+- **Commit:** realizado — hashes `c1f4387` e `225502a`, enviados para
+  `origin/main`.
+- **Decisões que precisavam de aprovação, já respondidas pelo ChatGPT/Silas
+  na complementação:** uso do filtro `whisper` (autorizado e executado);
+  inicialização do Git e commit/push (executado); instalação do Blender
+  (**não autorizada** nesta etapa).
+
+> Esta primeira passagem foi complementada conforme solicitação do ChatGPT.
+> Para a análise musical refinada, a transcrição Whisper, o mapa musical
+> estruturado e a prova de conceito planejada (não iniciada), ver
+> `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`.

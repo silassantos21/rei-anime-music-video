@@ -38,15 +38,32 @@ REI-D-009).
 ## Estrutura musical — o que é medido vs. o que é hipótese
 
 **Medido:** há uma única seção (170,3s–202,7s) onde a energia sonora E o
-ritmo de corte caem simultaneamente — é o indício mais forte (ainda assim
-não confirmado por letra) de uma seção contrastante, possivelmente a ponte
-ou um respiro antes dela.
+ritmo de corte caem simultaneamente. A transcrição Whisper (complementação
+desta etapa) acrescentou um dado novo: dentro dessa mesma janela, o canto
+retorna por volta de 184,3s com conteúdo foneticamente compatível com a
+ponte ("vejo fogo", "suas mãos", "coroado como rei"). **Isso corrige a
+hipótese anterior:** a ponte parece começar dentro do segmento S06
+(170,3–202,7s), não apenas em S07 como havia sido sugerido na primeira
+passagem.
 
-**Hipótese não confirmada:** o mapeamento exato de cada trecho da letra a um
-timecode específico. Ver tabela completa em
-`docs/MAPA_MUSICAL_PRELIMINAR.md`. BPM estimado algoritmicamente em 120,
-com confiança baixa — não usar como referência firme para sincronização
-ainda.
+**Novo achado (complementação):** dois intervalos — 95,1–104,4s e
+169,3–184,3s — têm sinal cruzado (energia medida + ausência de voz
+reconhecida pelo Whisper) de serem **interlúdios instrumentais** não
+descritos explicitamente na estrutura de 8 blocos do briefing original.
+Pendente de confirmação auditiva sobre qual instrumento predomina neles.
+
+**Hipótese não confirmada:** o mapeamento fino de cada trecho da letra a um
+timecode específico (ver tabela completa e janelas priorizadas de audição
+em `docs/MAPA_MUSICAL_PRELIMINAR.md` e `docs/MAPA_MUSICAL.json`). BPM:
+dois métodos algorítmicos independentes convergem para a mesma ambiguidade
+~58 BPM (fundamental) / ~117–120 BPM (dobro) — ainda sem confirmação
+auditiva, não usar como referência firme para sincronização.
+
+**As duas variações de letra ("Do"/"No sepulcro"; "nosso Deus"/"o nosso
+Deus") permanecem NÃO resolvidas** — a transcrição automática não teve
+fidelidade suficiente nesses trechos específicos. Janelas recomendadas
+para audição: 50–54s, 124–128s, 68–95s, 140–169s (prioridade alta) e
+249–265s (prioridade alta).
 
 ## O que ainda NÃO existe (não assumir como pronto)
 
@@ -54,13 +71,22 @@ ainda.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
-- Nenhuma validação auditiva humana da letra contra a gravação foi feita.
+- Nenhuma validação auditiva humana da letra contra a gravação foi feita —
+  a transcrição automática é apoio, não substitui essa validação.
+- Nenhuma prova de conceito foi iniciada (planejamento registrado, execução
+  não autorizada nesta etapa — ver `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`).
 
 ## Pontas em aberto que a direção artística pode ajudar a resolver
 
-1. Confirmar fronteiras estrofe/refrão/ponte ouvindo a gravação, para
-   validar/corrigir o mapa musical preliminar.
+1. Confirmar fronteiras estrofe/refrão/ponte ouvindo a gravação nas janelas
+   priorizadas, para validar/corrigir o mapa musical.
 2. Validar as duas variações já presentes na transcrição ("Do"/"No sepulcro";
    "nosso Deus"/"o nosso Deus") contra o que é efetivamente cantado.
-3. Confirmar quais dos elementos simbólicos (REI-D-003) fazem mais sentido
+3. Confirmar se os dois intervalos candidatos a interlúdio instrumental
+   são de fato passagens sem canto e qual instrumento predomina — pode ser
+   um momento interessante para simbolismo visual sem letra.
+4. Confirmar quais dos elementos simbólicos (REI-D-003) fazem mais sentido
    em cada seção, uma vez que as fronteiras estejam validadas.
+5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
+   Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
+   iniciar sua execução.

@@ -53,20 +53,42 @@ Silas aprova decisões.
 Usar exclusivamente `https://github.com/silassantos21/rei-anime-music-video.git`.
 **Status:** aprovada.
 
+## REI-D-010 — Prova de conceito planejada (15–20s)
+Antes da produção integral do videoclipe, será realizada uma prova de
+conceito de aproximadamente 15 a 20 segundos, contemplando: personagem do
+Filipe em anime semirrealista, fidelidade facial, sincronização labial,
+movimentos naturais de cabeça/corpo, execução instrumental, movimentação
+das cortinas do cenário original, movimento cinematográfico de câmera,
+simbolismo cristão moderado, renderização Full HD. O resultado avaliará
+qualidade, desempenho do computador, ferramentas necessárias e eventual
+necessidade de investimento. Não reduzir antecipadamente a qualidade
+artística por causa das limitações da GPU local.
+**Status:** planejamento registrado e aprovado. **Execução não iniciada —
+não iniciar sem nova autorização expressa.**
+
 ---
 
 ## Pendências de decisão (não são decisões — aguardam avaliação)
 
 - Traço final do estilo anime 2D semirrealista (depende de testes de
   mobilidade/consistência — REI-D-007).
-- Mapeamento preciso da letra aos timecodes da gravação (ver
-  `docs/MAPA_MUSICAL_PRELIMINAR.md` — depende de validação auditiva humana ou
-  transcrição assistida).
+- Mapeamento fino da letra aos timecodes da gravação, especialmente nos
+  trechos sinalizados como prioridade alta de audição em
+  `docs/MAPA_MUSICAL_PRELIMINAR.md` (140–169s, 221–249s, 249–265s).
 - Confirmação das variações de letra ("Do"/"No sepulcro",
-  "nosso Deus"/"o nosso Deus") contra a gravação real.
-- Uso ou não do filtro `whisper` do FFmpeg (requer download de modelo
-  ggml) para apoiar a verificação da letra — ferramenta gratuita recomendada,
-  ainda não baixada nem executada.
-- Necessidade ou não de instalar o Blender, dado que a GPU local (MX550,
-  2 GB VRAM) tem capacidade limitada para pipelines de IA generativa mais
-  pesados.
+  "nosso Deus"/"o nosso Deus") contra a gravação real — a transcrição
+  Whisper executada na complementação não teve fidelidade suficiente para
+  resolver essas variações.
+- Confirmação de dois intervalos candidatos a interlúdio instrumental
+  (95,1–104,4s e 169,3–184,3s) e de qual instrumento predomina em cada um.
+- Qual interpretação de BPM (~58 ou ~117–120) corresponde à pulsação
+  sentida da música — dois métodos algorítmicos convergem na ambiguidade,
+  nenhum foi confirmado por audição humana.
+- Momento de iniciar a prova de conceito planejada (REI-D-010) — aguarda
+  autorização expressa separada.
+
+### Pendências já resolvidas nesta complementação
+
+- ~~Uso do filtro `whisper` do FFmpeg~~ — autorizado e executado (modelo
+  `ggml-base`, processamento por CPU).
+- ~~Instalação do Blender~~ — **decidido: não autorizado nesta etapa.**

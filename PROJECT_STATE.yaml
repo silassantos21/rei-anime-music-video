@@ -1,0 +1,66 @@
+projeto: "REI (Ele é Rei) — Videoclipe em Animação Anime"
+repositorio: "https://github.com/silassantos21/rei-anime-music-video.git"
+branch_principal: "main"
+atualizado_em: "2026-12-31"
+
+etapa_atual:
+  numero: 1
+  nome: "Inicialização do repositório e auditoria técnica"
+  status: "concluida_aguardando_aprovacao"
+  observacao: >
+    Execução concluída conforme escopo autorizado. NÃO avançar para design
+    de personagens, storyboard ou animação sem aprovação expressa de Silas
+    e avaliação do ChatGPT.
+
+tarefas_etapa_01:
+  A_inicializacao_estrutura: "concluida"
+  B_auditoria_ambiente: "concluida"
+  C_analise_tecnica_video: "concluida_parcial"
+  D_analise_musical: "concluida_parcial"
+  E_mapa_musical_preliminar: "concluida_com_pendencias"
+  F_referencias_visuais: "concluida_com_pendencias"
+
+arquivos_originais:
+  video:
+    caminho: "references/original/REI (Ele é rei) I Filipe Marques.mp4"
+    status: "verificado_via_ffprobe"
+    versionado_no_git: false
+  letra:
+    caminho: "references/original/Ele é Rei.txt"
+    status: "lida_integralmente"
+    versionado_no_git: false
+
+documentos_governanca:
+  - "README.md"
+  - "CLAUDE.md"
+  - "CHATGPT_CONTEXT.md"
+  - "PROJECT_STATE.yaml"
+  - "DECISIONS.md"
+
+documentos_analise:
+  - "docs/MAPA_MUSICAL_PRELIMINAR.md"
+  - "docs/INVENTARIO_VISUAL.md"
+  - "docs/RELATORIO_ETAPA_01_CHATGPT.md"
+
+pendencias:
+  - "Confirmação auditiva humana (ou transcrição assistida por IA local) das
+     variações de letra: 'Do' vs 'No sepulcro'; 'nosso Deus' vs 'o nosso Deus'."
+  - "Mapeamento preciso de timecodes de cada trecho da letra na gravação
+     (atualmente apenas regiões de energia medidas, sem correspondência
+     lírica confirmada)."
+  - "BPM estimado (120 BPM) tem confiança algorítmica baixa (~0.20) e precisa
+     de validação."
+  - "Identificação nominal dos músicos não foi concluída (evidência visual
+     insuficiente para essa etapa, e fora do escopo aprovado)."
+  - "Decisão sobre uso do filtro whisper do FFmpeg (requer download de
+     modelo) para apoiar verificação de letra."
+  - "Decisão sobre instalação do Blender, condicionada à definição futura da
+     pipeline de animação."
+  - "Teste de traço do estilo anime 2D semirrealista (REI-D-007) ainda não
+     realizado."
+
+bloqueios: []
+
+commit:
+  realizado: false
+  observacao: "Aguardando confirmação do usuário antes de qualquer commit/push."

@@ -1,0 +1,63 @@
+# ============================================================
+# Materiais originais de referencia (protegidos por direitos autorais)
+# Nunca commitar o video/audio/letra originais fornecidos pelo usuario.
+# ============================================================
+/references/original/
+
+# ============================================================
+# Copias de trabalho e derivados de audio/video que reproduzem
+# conteudo original protegido (extracoes, contact sheets, waveforms).
+# ============================================================
+/audio/*
+!/audio/.gitkeep
+!/audio/README.md
+
+/docs/analysis/
+
+# ============================================================
+# Saidas pesadas de producao (renders, animatic, animacao)
+# ============================================================
+/renders/*
+!/renders/.gitkeep
+!/renders/README.md
+
+/animatic/*
+!/animatic/.gitkeep
+!/animatic/README.md
+
+/animation/*
+!/animation/.gitkeep
+!/animation/README.md
+
+# Formatos pesados genericos, onde quer que apareçam
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.flac
+*.aif
+*.aiff
+*.exr
+*.blend1
+*.blend2
+
+# ============================================================
+# Ambientes de desenvolvimento e dependencias
+# ============================================================
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+node_modules/
+*.egg-info/
+
+# ============================================================
+# Sistema operacional e editores
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

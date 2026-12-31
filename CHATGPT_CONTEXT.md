@@ -94,11 +94,11 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 - As imagens estão na produção privada do ChatGPT; exportação para a cópia local do projeto ainda pendente. Nenhuma imagem foi enviada ao GitHub público. Preservar referências e imagens derivadas no diretório protegido por .gitignore.
 - **REI-CH-001-BODY-V01:** primeira figura frontal de corpo inteiro, gerada usando COR-V01 como referência direta de identidade e quadros do clipe (~18s e ~185s) como referência de figurino: jaqueta clara aberta, camisa preta, calça escura, botas pretas, colares discretos. Pose neutra; aprovada expressamente por Silas como referência de corpo e figurino (REI-D-015).
 - **REI-CH-001-MODEL-V01:** prancha de quatro vistas (frontal, três quartos, perfil e traseira), com COR-V01 como referência facial principal, BODY-V01 como referência de corpo/figurino e quadros do clipe como apoio de ângulo. A parte traseira do figurino é uma interpretação conservadora devido à ausência de quadro traseiro claro. Aprovada por Silas (REI-D-016); o perfil facial deve ser refinado na prancha dedicada para evitar queixo excessivamente anguloso.
-- **REI-CH-001-FACE-V01:** prancha dedicada de cabeça/pescoço em cinco vistas (frontal, dois três-quartos e dois perfis), baseada diretamente em COR-V01 e SK-V04, foto real e quadros do clipe (~61,5s e ~148,5s). Priorizar o queixo moderado e arredondado, contorno do bigode, olhos e geometria da referência aprovada. Aprovação visual pendente. Revisar em especial a projeção do queixo nos perfis e o volume capilar; a prancha não substitui COR-V01.
+- **REI-CH-001-FACE-V01:** prancha dedicada de cabeça/pescoço em cinco vistas (frontal, dois três-quartos e dois perfis), baseada diretamente em COR-V01 e SK-V04, foto real e quadros do clipe (~61,5s e ~148,5s). Priorizar o queixo moderado e arredondado, contorno do bigode, olhos e geometria da referência aprovada. Aprovada por Silas (REI-D-017). Observar em próximas derivações a projeção do queixo nos perfis e o volume capilar; a prancha não substitui COR-V01.
 
 ## O que ainda NÃO existe (não assumir como pronto)
 
-- Animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 aprovada; FACE-V01 gerada, aguardando aprovação.
+- Animation sheet, rig e teste de mobilidade de Filipe ainda não foram produzidos; demais músicos pendentes. MODEL-V01 aprovada; FACE-V01 aprovada; prancha de expressões planejada, geração pausada por instrução de Silas.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
@@ -121,4 +121,4 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
    Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
    iniciar sua execução.
-6. Aguardar aprovação de FACE-V01; manter V04, ANIME-V02, COR-V01, BODY-V01 e MODEL-V01 como referências oficiais. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.
+6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como referências oficiais. Aguardar pedido expresso de retomada para gerar a prancha de expressões. Para closes, prevalece COR-V01 e a geometria da V04. Não avançar para as entregas seguintes sem aprovação.

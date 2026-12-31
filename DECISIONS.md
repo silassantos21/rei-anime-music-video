@@ -86,8 +86,12 @@ Em 31/12/2026, Silas aprovou BODY-V01 e autorizou produzir a prancha de quatro v
 **Status:** BODY-V01 e MODEL-V01 aprovadas.
 
 ## REI-D-016 — Model sheet aprovado e prancha facial autorizada
-Em 31/12/2026, Silas aprovou MODEL-V01 e autorizou criar a prancha facial em ângulos diferentes, ressaltando que a identidade das feições é essencial à animação e solicitando atenção específica à geometria do queixo. FACE-V01 gerada em cinco vistas, com COR-V01 como matriz visual e SK-V04 como apoio estrutural, mais foto e quadros do clipe de ambos os lados. Não adotar queixo exageradamente anguloso nem redefinir a identidade entre ângulos. A imagem aguarda aprovação, e a próxima etapa (expressões, visemas e mobilidade) permanece pendente.
-**Status:** MODEL-V01 aprovada; FACE-V01 gerada, aguardando aprovação.
+Em 31/12/2026, Silas aprovou MODEL-V01 e autorizou criar a prancha facial em ângulos diferentes, ressaltando que a identidade das feições é essencial à animação e solicitando atenção específica à geometria do queixo. FACE-V01 gerada em cinco vistas, com COR-V01 como matriz visual e SK-V04 como apoio estrutural, mais foto e quadros do clipe de ambos os lados. Não adotar queixo exageradamente anguloso nem redefinir a identidade entre ângulos. A aprovação da imagem foi registrada em REI-D-017.
+**Status:** MODEL-V01 e FACE-V01 aprovadas.
+
+## REI-D-017 — Prancha facial aprovada; geração de expressões pausada
+Silas aprovou FACE-V01 e indicou a prancha de expressões como próximo passo, mas solicitou explicitamente não criar novas referências ainda. Retomar somente após novo pedido. A identidade aprovada deve permanecer fixa, enquanto acabamento e técnica de movimento poderão ser experimentados no teste de estilo, sem alterar as feições. Nenhuma prancha nova criada nesta atualização.
+**Status:** FACE-V01 aprovada; próxima geração pausada.
 
 ---
 

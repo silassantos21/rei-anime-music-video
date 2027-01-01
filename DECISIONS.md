@@ -134,14 +134,17 @@ Silas e ChatGPT avaliaram o resultado do Teste A V01 (viabilidade computacional 
 
 ## REI-D-028 — Mudança para produção híbrida cinematográfica e primeiro teste Google Flow gratuito
 Em 01/01/2027, após avaliar testes A V01/V02, Silas aprovou a mudança estratégica proposta pelo ChatGPT: preservar todas as referências aprovadas e o código experimental, suspender A V03 e reavaliar B/C após uma prova cinematográfica de 15–20s. Primeiro experimento no Google Flow sem custo adicional; preparação de quadros-chave pelo ChatGPT, seleção/revisão por Silas e montagem/correções locais pelo Claude. V02 resolveu a dobra da íris por fechamento local e registrou 0 falhas de Jacobiano em 84 quadros, mas o crossfade e a contração das sobrancelhas ainda parecem artificiais; não aprovada artisticamente. A referência EYE-V01 permanece aprovada. Três planos propostos (apresentação, instrumentação, interpretação) e primeiro teste individual antes dos demais. Preservar fidelidade, narrativa híbrida, cenário e áudio original fornecido; nenhuma apropriação de música/arte de outras obras. Custo R$ 0, sem assinatura ou instalação. Antes de enviar material privado ao serviço, confirmar consentimento específico para o arquivo selecionado; apenas arte derivada necessária, sem fotos reais, letra ou clipe/áudio original. Nenhuma publicação de material privado. A prova não autoriza produção integral nem garante sincronização/qualidade profissional.
-**Status:** estratégia e teste gratuito aprovados; acesso, quadros-chave, envio e geração ainda pendentes. Plano em `docs/PLANO_PROVA_CONCEITO_FLOW.md`.
+**Status:** estratégia e teste gratuito aprovados; execução P03-A concluída e aprovada em REI-D-029. Plano em `docs/PLANO_PROVA_CONCEITO_FLOW.md`.
+
+## REI-D-029 — KF01-V03 e P03-A aprovados; prosseguir com planejamento P03-B
+Em 01/01/2027, Silas aprovou a alternativa B de direção anime cinematográfica (cel shading de alto contraste), a revisão KF01-V03 (brilho ocular sutil, redução de volume capilar, bigode e sombras refinados) e o primeiro teste contemplativo Flow P03-A (Veo 3.1 Lite, Frames, 8s, 720p/24fps). Primeira tentativa falhou no áudio, reembolso anunciado; segunda gerou vídeo. Parecer de ChatGPT: 8,2/10 qualitativo, boa continuidade facial nas amostras, piscada mais contemplativa, movimento corporal limitado, sombras rígidas, partículas e pequenas variações. Silas aprovou o teste e solicitou o planejamento P03-B com intensidade maior preservando identidade e estilo. Não é aprovação de canto, mãos, sincronização, produção integral ou ferramenta definitiva. Orçamento R$ 0, apenas arte derivada selecionada e aprovada ao Flow, arquivos privados fora do Git. Relatório e proposta: `docs/RELATORIO_P03A_PLANO_P03B_FLOW.md`.
+**Status:** P03-A aprovado; planejamento P03-B autorizado, proposta de cena e quadro KF02-V01 aguardam aprovação específica; sem nova geração.
 
 ---
 
 ## Pendências de decisão (não são decisões — aguardam avaliação)
 
-- Traço final do estilo anime 2D semirrealista (depende de testes de
-  mobilidade/consistência — REI-D-007).
+- Estilo B cinematográfico aprovado e validado preliminarmente no P03-A; consistência em movimentos intensos, canto e outros planos ainda pendente.
 - Mapeamento fino da letra aos timecodes da gravação, especialmente nos
   trechos sinalizados como prioridade alta de audição em
   `docs/MAPA_MUSICAL_PRELIMINAR.md` (140–169s, 221–249s, 249–265s).
@@ -154,7 +157,7 @@ Em 01/01/2027, após avaliar testes A V01/V02, Silas aprovou a mudança estraté
 - Qual interpretação de BPM (~58 ou ~117–120) corresponde à pulsação
   sentida da música — dois métodos algorítmicos convergem na ambiguidade,
   nenhum foi confirmado por audição humana.
-- Confirmar conta e limites gratuitos, quadro-chave e autorização específica para envio da arte derivada; avaliar resultados Flow antes de contratar ou expandir.
+- Confirmar saldo gratuito antes de cada tentativa; P03-A aprovado, ratificar cena P03-B e quadro KF02-V01 antes de envio específico; avaliar antes de expandir.
 - Reavaliar necessidade dos Testes A V03/B/C após a prova híbrida.
 - Recuperação do ZIP original da auditoria V04 (`PROMPT_AUDITORIA_ESTRUTURAL_V04.md`
   e manifesto de 8 itens) não encontrado no diretório do projeto — Silas pode

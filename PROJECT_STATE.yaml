@@ -5,17 +5,32 @@ atualizado_em: "2027-01-01"
 
 etapa_atual:
   numero: 3
-  nome: "Design de personagens — Filipe Marques"
-  status: "planejamento_mobilidade_aprovado_auditoria_tecnica_concluida"
+  nome: "Transição de design de personagens para prova de conceito cinematográfica"
+  status: "estrategia_hibrida_aprovada_flow_gratuito_pendente_teste"
   observacao: >
-    Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
-    sincronização preservadas para validação antes do storyboard definitivo e animatic.
-    Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md); Teste A V01 de mobilidade (incluindo etapa A0) executado e documentado em
-    docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md (REI-D-026) — viabilidade computacional aprovada, aprovação artística negada (piscada com dobra comprovada por Jacobiano; sorriso lido como deformação digital). Teste A V02, com a prancha complementar EYE-V01 (mobilidade ocular) e fechamento total por sobreposição de arte local em vez de warp, executado e documentado em
-    docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md (REI-D-027). Aprovação artística
-    do Teste A V02 ainda pendente. Não iniciar Teste B, prova de conceito integral
-    ou produção definitiva sem autorização específica de Silas.
+    Referências estáticas de Filipe aprovadas e preservadas. Testes A V01/V02
+    tecnicamente viáveis, artisticamente não aprovados. REI-D-028 suspende
+    V03/B/C e prioriza prova de conceito de 15–20s (três planos), com quadros-chave
+    controlados, Google Flow gratuito como primeiro teste e montagem local.
+    Nenhuma geração Flow nesta atualização; acesso, quadro-chave e autorização
+    para transferência de arte selecionada pendentes. Produção integral não autorizada.
+  decisao_vigente: "REI-D-028"
+  plano: "docs/PLANO_PROVA_CONCEITO_FLOW.md"
+
+prova_conceito_hibrida:
+  duracao_alvo_s: [15, 20]
+  proposta_planos: 3
+  proposta_duracao_por_plano_s: 6
+  ferramenta_teste: "Google Flow (modelo gratuito disponível na conta; preferencia Veo 3.1 Lite)"
+  custo_adicional_max_brl: 0
+  status: "planejada_sem_geracao"
+  acesso_creditos: "pendente_confirmacao_conta_Silas"
+  quadro_chave: "pendente_preparacao_e_aprovacao"
+  transferencia_externa: "pendente_autorizacao_especifica_do_material"
+  sincronizacao: "pendente_validacao_auditiva_e_tecnica; audio original local"
+  resolucao_previa: "720p_se_disponivel; Full HD meta posterior"
+  teste_A_V03_B_C: "suspensos_reavaliar_apos_prova"
+  producao_integral: "nao_autorizada"
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
@@ -27,11 +42,12 @@ tarefas_etapa_01:
   G_transcricao_whisper: "concluida"
   H_correcao_documental: "concluida"
   I_mapa_musical_estruturado_json: "concluida"
-  J_planejamento_prova_de_conceito: "registrado_nao_iniciado"
+  J_planejamento_prova_de_conceito: "atualizado_REI-D-028_sem_geracao"
   K_auditoria_facial_filipe: "concluida"
   L_prompt_sketch_v04: "concluida_sketch_aprovado"
-  M_teste_a_mobilidade_facial: "concluido_aguardando_avaliacao_artistica"
-  N_teste_a_v02_mobilidade_ocular: "concluido_aguardando_avaliacao_artistica"
+  M_teste_a_mobilidade_facial: "viabilidade_aprovada_artistico_nao_aprovado"
+  N_teste_a_v02_mobilidade_ocular: "viabilidade_aprovada_artistico_nao_aprovado"
+  O_estrategia_hibrida_flow: "aprovada_pendente_teste"
 
 arquivos_originais:
   video:
@@ -88,6 +104,7 @@ documentos_analise:
   - "docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md"
   - "docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md"
   - "docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md"
+  - "docs/PLANO_PROVA_CONCEITO_FLOW.md"
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
@@ -158,14 +175,12 @@ pendencias:
      aprovado)."
   - "Teste de traço do estilo anime 2D semirrealista (REI-D-007) ainda não
      realizado."
-  - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
-     autorização expressa separada."
+  - "Prova de conceito híbrida REI-D-028: verificar conta gratuita Flow, preparar quadro-chave aprovado, autorizar transferência específica e testar um plano antes dos demais."
   - "Instalacao de scipy (gratuita) seria considerada somente se o Teste B/C
      mostrar necessidade apos a rota sem scipy ser insuficiente — nao
      instalada; Teste A concluido sem necessidade dela."
   - "Confirmar ou substituir, apos audicao humana, o trecho hipotetico proposto para o Teste C (bloco L-ABERTURA, ~11,9-19s)."
-  - "Avaliacao artistica do Teste A V02 por ChatGPT e aprovacao/reprovacao de
-     Silas antes de iniciar o Teste B."
+  - "Teste A V03/B/C suspensos; reavaliar necessidade após amostra cinematográfica."
   - "Recuperacao do ZIP original da auditoria V04 (prompt + manifesto de 8
      itens) nao encontrado no diretorio do projeto; nao bloqueia os testes."
 
@@ -207,8 +222,9 @@ personagens:
     prancha_facial: "FACE-V01_aprovada"
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
+    prancha_mobilidade_ocular: "EYE-V01_aprovada"
     animation_sheet: "nao_iniciado"
-    teste_mobilidade: "teste_A_V02_executado_ver_RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL_aprovacao_artistica_pendente"
+    teste_mobilidade: "testes_A_V01_V02_viabilidade_aprovada_artistico_nao_aprovado_REI-D-028"
   demais_musicos: "pendentes"
 
 bloqueios: []
@@ -282,4 +298,7 @@ commits:
     branch: "main"
   - hash: "36e0ab7"
     mensagem: "Executa Teste A V02 de mobilidade facial (correcao da piscada e sorriso)"
+    branch: "main"
+  - hash: "d650eba"
+    mensagem: "Registra hash do commit do Teste A V02 no PROJECT_STATE"
     branch: "main"

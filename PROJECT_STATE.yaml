@@ -6,14 +6,14 @@ atualizado_em: "2027-01-01"
 etapa_atual:
   numero: 3
   nome: "Transição de design de personagens para prova de conceito cinematográfica"
-  status: "P03A_aprovado_P03B_planejamento"
+  status: "P03A_P03B_aprovados_P04A_pre_planejamento"
   observacao: >
     Referências estáticas de Filipe preservadas; rig A V01/V02 tecnicamente
     viável, artisticamente não aprovado e suspenso. KF01-V03 e P03-A Flow
     aprovados; viabilidade preliminar de mobilidade contemplativa.
-    P03-B planejamento expressivo pendente de aprovação específica do plano e
-    quadro-chave. Sincronização e produção integral não autorizadas.
-  decisao_vigente: "REI-D-029"
+    P03-B aprovado com ressalvas por Silas; estudo preparatório privado.
+    P04-A aguarda planejamento e validação auditiva. Sincronização e produção integral não autorizadas.
+  decisao_vigente: "REI-D-030"
   plano: "docs/PLANO_PROVA_CONCEITO_FLOW.md"
 
 prova_conceito_hibrida:
@@ -22,10 +22,10 @@ prova_conceito_hibrida:
   proposta_duracao_por_plano_s: 6
   ferramenta_teste: "Google Flow; Veo 3.1 Lite, Frames"
   custo_adicional_max_brl: 0
-  status: "P03A_aprovado_P03B_planejado"
+  status: "P03A_P03B_aprovados"
   acesso_creditos: "50 creditos informados antes do teste; 10 por geracao; reembolso anunciado na falha de audio, saldo atual nao confirmado"
-  quadro_chave: "KF01-V03_aprovado; KF02-V01_pendente"
-  transferencia_externa: "somente_KF01-V03_autorizado_e_enviado; KF02_pendente_consentimento"
+  quadro_chave: "KF01-V03_aprovado; KF02-V01_aprovado"
+  transferencia_externa: "somente_quadros_de_cena_especificos_autorizados_por_Silas"
   sincronizacao: "pendente_validacao_auditiva_e_tecnica; audio original local"
   resolucao_previa: "1280x720_24fps_16:9_8s; Full HD meta posterior"
   teste_A_V03_B_C: "rig_historico_suspenso_reavaliar_apos_prova"
@@ -41,12 +41,12 @@ prova_conceito_hibrida:
     faixa_audio: "presente_conteudo_nao_avaliado_descartar"
     transferencia_ao_Claude: "pendente"
   P03B:
-    status: "proposta_aguarda_aprovacao"
+    status: "aprovado_com_ressalvas_por_Silas"
     alvo: "plano medio gesto de mao e expressividade corporal sem canto"
-    quadro_chave: "KF02-V01_proposto"
-    geracao: "nao_iniciada"
+    quadro_chave: "KF02-V01_aprovado"
+    geracao: "concluida"
     relatorio: "docs/RELATORIO_P03A_PLANO_P03B_FLOW.md"
-  P04_canto: "pendente"
+  P04_canto: "P04A_pre_planejamento; P04B_posterior; sincronizacao_pendente"
   P02_instrumentacao: "pendente"
   P01_cenario: "pendente"
   P05_montagem: "pendente"
@@ -61,13 +61,13 @@ tarefas_etapa_01:
   G_transcricao_whisper: "concluida"
   H_correcao_documental: "concluida"
   I_mapa_musical_estruturado_json: "concluida"
-  J_planejamento_prova_de_conceito: "atualizado_REI-D-029_P03A_aprovado"
+  J_planejamento_prova_de_conceito: "atualizado_REI-D-030_P03A_P03B_aprovados"
   K_auditoria_facial_filipe: "concluida"
   L_prompt_sketch_v04: "concluida_sketch_aprovado"
   M_teste_a_mobilidade_facial: "viabilidade_aprovada_artistico_nao_aprovado"
   N_teste_a_v02_mobilidade_ocular: "viabilidade_aprovada_artistico_nao_aprovado"
-  O_estrategia_hibrida_flow: "aprovada_P03A_executado"
-  P_P03B_mobilidade_expressiva: "planejamento_proposto"
+  O_estrategia_hibrida_flow: "aprovada_P03A_P03B_executados"
+  P_P03B_mobilidade_expressiva: "aprovado_com_ressalvas"
 
 arquivos_originais:
   video:

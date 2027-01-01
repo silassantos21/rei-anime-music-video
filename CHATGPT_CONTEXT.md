@@ -1,11 +1,23 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a execução do Teste A V02 de mobilidade facial de Filipe (01/01/2027).
+Este documento consolida a auditoria técnica inicial, os testes A V01/V02 e a mudança estratégica aprovada em 01/01/2027.
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`,
 `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`,
 `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`,
 `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md` (relatórios completos) e
-`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-027).
+`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-028).
+
+## Estratégia vigente — produção híbrida cinematográfica (01/01/2027)
+
+**REI-D-028 — aprovada expressamente por Silas.** A prioridade deixa de ser desenvolver um rig facial próprio e passa a ser produzir uma prova de conceito cinematográfica de 15–20s, com direção artística e quadros-chave controlados, animação por planos no Google Flow como primeiro experimento gratuito e montagem/correções locais pelo Claude. Ver `docs/PLANO_PROVA_CONCEITO_FLOW.md`. A animação integral, serviços pagos e novas instalações não estão autorizados.
+
+- Testes A V01/V02: viabilidade computacional comprovada (R$ 0), mas sem aprovação artística. Na V02, 0 falhas de Jacobiano nos 84 quadros e fechamento real, porém a transição por crossfade produz aparência fantasmagórica/contração indevida das sobrancelhas; sorriso ainda artificial. Preservar código, resultados e relatórios como histórico, não repetir V03 automaticamente.
+- Testes B/C suspensos para reavaliação após a amostra cinematográfica. Sincronização labial e instrumental permanecem critérios obrigatórios, não resolvidos.
+- Referências aprovadas de Filipe (SK-V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01, FACE-V01, EXPR-V02, VIS-V02, EYE-V01) continuam válidas; nenhum novo desenho foi aprovado. Cenário original, figurino e narrativa híbrida permanecem.
+- Próximo passo: verificar acesso/limites gratuitos da conta Flow de Silas e preparar/aprovar primeiro quadro-chave de Filipe em contexto de cena; testar um plano de 6s antes de gerar os demais.
+- Não enviar fotos reais, clipe, áudio, letra, pranchas privadas ou derivados ao serviço sem autorização específica de Silas para os arquivos selecionados. Upload de arte derivada aprovada será feito de forma consciente; não publicar material privado em GitHub. Não criar/reproduzir música com o modelo; geração visual muda ou descarte de toda faixa gerada, montagem local com áudio original fornecido.
+- Meta inicial: 3 planos de aproximadamente 6s (18s total), em 720p para avaliar o modelo gratuito; Full HD é meta posterior, sem confundir upscale com melhoria de detalhe. Custo adicional R$ 0; validar saldo e custo antes de cada geração, interromper se exigir pagamento.
+- Referências externas Dandadan, Super Crooks, Cowboy Bebop e Berserk são parâmetros de qualidade/dinamismo, não modelos de reprodução de arte, músicas ou cenas. Não copiar elementos distintivos. Nenhuma geração Flow executada nesta atualização.
 
 ## O que já está decidido (não reabrir sem aprovação de Silas)
 
@@ -120,7 +132,7 @@ após avaliação conjunta com ChatGPT da auditoria técnica prévia
   ambiente).
 - `scipy` segue não instalado — a rota sem ele se mostrou suficiente para o
   Teste A.
-- Nenhum avanço para o Teste B foi feito. Aguardando avaliação artística.
+- Nenhum avanço para o Teste B foi feito. V01 reprovada artisticamente; ver V02 e decisão REI-D-028.
 
 ## Teste A V02 de mobilidade facial — executado (01/01/2027)
 
@@ -156,8 +168,7 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
 - Mesma duração/resolução/fps da V01 (3,5s, 1280×720, 24fps) para
   comparação direta. Custo adicional R$ 0; nenhuma instalação nova
   (`scipy` segue não instalado).
-- Nenhum avanço para o Teste B ou C foi feito. Aguardando avaliação
-  artística de ChatGPT/Silas antes de qualquer novo estágio.
+- Nenhum avanço para B ou C. Parecer artístico posterior: a V02 não foi aprovada; ver REI-D-028. A rota foi suspensa, não descartada.
 
 ## Design do personagem Filipe — estado atual (31/12/2026)
 
@@ -171,21 +182,20 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
 - **REI-CH-001-MODEL-V01:** prancha de quatro vistas (frontal, três quartos, perfil e traseira), com COR-V01 como referência facial principal, BODY-V01 como referência de corpo/figurino e quadros do clipe como apoio de ângulo. A parte traseira do figurino é uma interpretação conservadora devido à ausência de quadro traseiro claro. Aprovada por Silas (REI-D-016); o perfil facial deve ser refinado na prancha dedicada para evitar queixo excessivamente anguloso.
 - **REI-CH-001-FACE-V01:** prancha dedicada de cabeça/pescoço em cinco vistas (frontal, dois três-quartos e dois perfis), baseada diretamente em COR-V01 e SK-V04, foto real e quadros do clipe (~61,5s e ~148,5s). Priorizar o queixo moderado e arredondado, contorno do bigode, olhos e geometria da referência aprovada. Aprovada por Silas (REI-D-017). Observar em próximas derivações a projeção do queixo nos perfis e o volume capilar; a prancha não substitui COR-V01.
 
-## O que ainda NÃO existe (não assumir como pronto)
+## Estudos de expressão e visemas aprovados; pendências de produção
 
 - **REI-CH-001-EXPR-V01:** primeira prancha de seis expressões frontais: neutra, sorriso discreto, sorriso aberto, contemplação, canto suave e canto intenso. Referências diretas COR-V01 e FACE-V01; foto real sorrindo e quadros do clipe como apoio expressivo (close do sorriso ~22,5s). Preservar o sorriso próprio do Filipe, especialmente elevação das bochechas, olhos, contorno do bigode e boca/dentes naturais. Gerada após retomada autorizada (REI-D-018); revisão pontual autorizada em REI-D-019.
 - **REI-CH-001-EXPR-V02:** revisão localizada solicitada para naturalizar discretamente os dentes do sorriso aberto e suavizar a contração interna das sobrancelhas no canto intenso, usando EXPR-V01 como base, COR-V01 e fotografias/quadros reais como apoio. Preservar as demais expressões e a identidade; aprovada por Silas em REI-D-020. A comparação quantitativa de pixels e visual indicou pequenas diferenças de renderização também nos quatro painéis não editados; se necessária preservação literal, os quatro originais permanecem na EXPR-V01, sem substituição.
 - **REI-CH-001-VIS-V01:** primeira prancha técnica de 12 formas visuais de boca para canto em português brasileiro, com COR-V01, FACE-V01 e EXPR-V02 como referências e apoio de quadros reais. Enquadramento do nariz ao queixo para permitir leitura de lábios, dentes, língua, mandíbula e bigode. Agrupamento visual inicial, não é um mapeamento fonético completo ou padrão universal. Ver `docs/GUIA_VISEMAS_FILIPE.md`. Revisão localizada autorizada em REI-D-021: distinguir M/B/P de repouso e evidenciar a ponta da língua elevada para L.
 - **REI-CH-001-VIS-V02:** revisão pontual de duas células de VIS-V01, usando COR-V01, FACE-V01 e EXPR-V02 como referências de identidade. As dez outras configurações devem ser preservadas. Após uma segunda edição localizada, o fechamento M/B/P ficou mais evidente e a língua elevada para L tornou-se legível. Comparação de pixels detectou pequenas diferenças também nos dez painéis não solicitados; preservar os dez originais de VIS-V01 para uso técnico se necessária igualdade literal e utilizar apenas os dois refinados de VIS-V02. Aprovada por Silas (REI-D-022); ainda não é rig nem alinhamento temporal. Usar os dez painéis originais de VIS-V01 e os dois refinados de VIS-V02 como base de produção.
 - **Mapa de interpretação emocional:** proposta aprovada por Silas (REI-D-023): escala de intensidade 1–5 independente da emoção, cruzando letra, dinâmica vocal, instrumentação e observação do clipe. O mapa será preenchido e validado junto ao storyboard; nenhum timecode emocional foi aprovado ainda. Ver `docs/MAPA_INTERPRETACAO_EMOCIONAL.md`.
-- **Teste de mobilidade facial:** planejamento registrado em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`; testes A (rosto), B (visemas) e C (canto original) com planejamento aprovado por Silas (REI-D-025), execução não iniciada nem autorizada. Auditoria técnica prévia do Claude **concluída** (`docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`) — pipeline proposto, ambiente medido, ponto de parada no Teste A aguardando avaliação do ChatGPT e autorização de Silas. Animation sheet, rig e demais músicos pendentes. MODEL-V01 e FACE-V01 aprovadas.
+- **Teste de mobilidade facial:** auditoria prévia concluída; A V01/V02 executados e preservados. Ambos sem aprovação artística; V03, B e C suspensos pela REI-D-028. Rig experimental existe, não é pipeline definitivo. Animation sheet e demais músicos pendentes.
 - Nenhum storyboard foi criado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
 - Nenhuma validação auditiva humana da letra contra a gravação foi feita —
   a transcrição automática é apoio, não substitui essa validação.
-- Nenhuma prova de conceito foi iniciada (planejamento registrado, execução
-  não autorizada nesta etapa — ver `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`).
+- Prova de conceito híbrida autorizada como experimento gratuito (REI-D-028); planejamento preliminar registrado, quadros e gerações ainda não iniciados.
 
 ## Pontas em aberto que a direção artística pode ajudar a resolver
 
@@ -198,9 +208,7 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
    um momento interessante para simbolismo visual sem letra.
 4. Confirmar quais dos elementos simbólicos (REI-D-003) fazem mais sentido
    em cada seção, uma vez que as fronteiras estejam validadas.
-5. Avaliar o planejamento da prova de conceito de 15–20s (personagem do
-   Filipe) registrado em `docs/RELATORIO_COMPLEMENTAR_ETAPA_01.md`, sem
-   iniciar sua execução.
+5. Preparar a prova de conceito híbrida de 15–20s (REI-D-028), seguindo o plano Flow; verificar conta gratuita e aprovar quadro-chave antes de gerar.
 6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como
    referências oficiais. VIS-V02 aprovada. Para closes, prevalece COR-V01 e
    a geometria da V04.
@@ -216,9 +224,7 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
 11. ~~Decidir sobre piscada "quase fechada" vs. camada artística dedicada~~ —
     decidido: prancha EYE-V01 aprovada e usada no Teste A V02; fechamento
     agora é real (REI-D-027).
-12. Avaliar o resultado do Teste A **V02** (vídeo, comparativos A0, métricas
-    A2 em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`) e
-    aprovar/reprovar antes do Teste B.
+12. Teste A V02 avaliado: viabilidade técnica aprovada, resultado artístico não aprovado. REI-D-028 suspende V03/B/C e prioriza a amostra cinematográfica.
 
 ## Auditoria técnica prévia de mobilidade facial — concluída (31/12/2026)
 

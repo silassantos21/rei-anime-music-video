@@ -6,31 +6,50 @@ atualizado_em: "2027-01-01"
 etapa_atual:
   numero: 3
   nome: "Transição de design de personagens para prova de conceito cinematográfica"
-  status: "estrategia_hibrida_aprovada_flow_gratuito_pendente_teste"
+  status: "P03A_aprovado_P03B_planejamento"
   observacao: >
-    Referências estáticas de Filipe aprovadas e preservadas. Testes A V01/V02
-    tecnicamente viáveis, artisticamente não aprovados. REI-D-028 suspende
-    V03/B/C e prioriza prova de conceito de 15–20s (três planos), com quadros-chave
-    controlados, Google Flow gratuito como primeiro teste e montagem local.
-    Nenhuma geração Flow nesta atualização; acesso, quadro-chave e autorização
-    para transferência de arte selecionada pendentes. Produção integral não autorizada.
-  decisao_vigente: "REI-D-028"
+    Referências estáticas de Filipe preservadas; rig A V01/V02 tecnicamente
+    viável, artisticamente não aprovado e suspenso. KF01-V03 e P03-A Flow
+    aprovados; viabilidade preliminar de mobilidade contemplativa.
+    P03-B planejamento expressivo pendente de aprovação específica do plano e
+    quadro-chave. Sincronização e produção integral não autorizadas.
+  decisao_vigente: "REI-D-029"
   plano: "docs/PLANO_PROVA_CONCEITO_FLOW.md"
 
 prova_conceito_hibrida:
   duracao_alvo_s: [15, 20]
   proposta_planos: 3
   proposta_duracao_por_plano_s: 6
-  ferramenta_teste: "Google Flow (modelo gratuito disponível na conta; preferencia Veo 3.1 Lite)"
+  ferramenta_teste: "Google Flow; Veo 3.1 Lite, Frames"
   custo_adicional_max_brl: 0
-  status: "planejada_sem_geracao"
-  acesso_creditos: "pendente_confirmacao_conta_Silas"
-  quadro_chave: "pendente_preparacao_e_aprovacao"
-  transferencia_externa: "pendente_autorizacao_especifica_do_material"
+  status: "P03A_aprovado_P03B_planejado"
+  acesso_creditos: "50 creditos informados antes do teste; 10 por geracao; reembolso anunciado na falha de audio, saldo atual nao confirmado"
+  quadro_chave: "KF01-V03_aprovado; KF02-V01_pendente"
+  transferencia_externa: "somente_KF01-V03_autorizado_e_enviado; KF02_pendente_consentimento"
   sincronizacao: "pendente_validacao_auditiva_e_tecnica; audio original local"
-  resolucao_previa: "720p_se_disponivel; Full HD meta posterior"
-  teste_A_V03_B_C: "suspensos_reavaliar_apos_prova"
+  resolucao_previa: "1280x720_24fps_16:9_8s; Full HD meta posterior"
+  teste_A_V03_B_C: "rig_historico_suspenso_reavaliar_apos_prova"
   producao_integral: "nao_autorizada"
+  P03A:
+    status: "aprovado_por_Silas"
+    nota_qualitativa: 8.2
+    amostras_inspecionadas: 20
+    limitacoes: ["movimento corporal limitado", "sombras rigidas", "pequenas variacoes faciais", "particulas nao solicitadas"]
+    primeira_tentativa: "falha_audio_reembolso_anunciado"
+    segunda_tentativa: "sucesso"
+    arquivo_privado: "Animate_character_in_anime_style_244b424c.mp4"
+    faixa_audio: "presente_conteudo_nao_avaliado_descartar"
+    transferencia_ao_Claude: "pendente"
+  P03B:
+    status: "proposta_aguarda_aprovacao"
+    alvo: "plano medio gesto de mao e expressividade corporal sem canto"
+    quadro_chave: "KF02-V01_proposto"
+    geracao: "nao_iniciada"
+    relatorio: "docs/RELATORIO_P03A_PLANO_P03B_FLOW.md"
+  P04_canto: "pendente"
+  P02_instrumentacao: "pendente"
+  P01_cenario: "pendente"
+  P05_montagem: "pendente"
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
@@ -42,12 +61,13 @@ tarefas_etapa_01:
   G_transcricao_whisper: "concluida"
   H_correcao_documental: "concluida"
   I_mapa_musical_estruturado_json: "concluida"
-  J_planejamento_prova_de_conceito: "atualizado_REI-D-028_sem_geracao"
+  J_planejamento_prova_de_conceito: "atualizado_REI-D-029_P03A_aprovado"
   K_auditoria_facial_filipe: "concluida"
   L_prompt_sketch_v04: "concluida_sketch_aprovado"
   M_teste_a_mobilidade_facial: "viabilidade_aprovada_artistico_nao_aprovado"
   N_teste_a_v02_mobilidade_ocular: "viabilidade_aprovada_artistico_nao_aprovado"
-  O_estrategia_hibrida_flow: "aprovada_pendente_teste"
+  O_estrategia_hibrida_flow: "aprovada_P03A_executado"
+  P_P03B_mobilidade_expressiva: "planejamento_proposto"
 
 arquivos_originais:
   video:
@@ -105,6 +125,7 @@ documentos_analise:
   - "docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md"
   - "docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md"
   - "docs/PLANO_PROVA_CONCEITO_FLOW.md"
+  - "docs/RELATORIO_P03A_PLANO_P03B_FLOW.md"
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
@@ -175,7 +196,7 @@ pendencias:
      aprovado)."
   - "Teste de traço do estilo anime 2D semirrealista (REI-D-007) ainda não
      realizado."
-  - "Prova de conceito híbrida REI-D-028: verificar conta gratuita Flow, preparar quadro-chave aprovado, autorizar transferência específica e testar um plano antes dos demais."
+  - "Prova de conceito REI-D-029: P03-A aprovado; ratificar planejamento P03-B, quadro KF02-V01 e envio específico antes de gerar; demais planos e validação musical pendentes."
   - "Instalacao de scipy (gratuita) seria considerada somente se o Teste B/C
      mostrar necessidade apos a rota sem scipy ser insuficiente — nao
      instalada; Teste A concluido sem necessidade dela."
@@ -223,6 +244,7 @@ personagens:
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
     prancha_mobilidade_ocular: "EYE-V01_aprovada"
+    quadro_cinematografico: "KF01-V03_aprovado; nao_substitui_referencias_oficiais"
     animation_sheet: "nao_iniciado"
     teste_mobilidade: "testes_A_V01_V02_viabilidade_aprovada_artistico_nao_aprovado_REI-D-028"
   demais_musicos: "pendentes"

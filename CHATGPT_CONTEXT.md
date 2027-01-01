@@ -1,10 +1,11 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a execução do Teste A de mobilidade facial de Filipe (01/01/2027).
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a execução do Teste A V02 de mobilidade facial de Filipe (01/01/2027).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`,
 `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`,
-`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md` (relatórios completos) e
-`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-026).
+`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`,
+`docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md` (relatórios completos) e
+`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-027).
 
 ## O que já está decidido (não reabrir sem aprovação de Silas)
 
@@ -100,13 +101,14 @@ após avaliação conjunta com ChatGPT da auditoria técnica prévia
 - **A0:** poses estáticas (piscada, sorriso discreto, sobrancelhas) geradas
   e comparadas lado a lado com COR-V01. Identidade preservada fora da
   máscara (medido: diferença máxima 4/255 em todos os casos).
-- **Achado técnico relevante:** piscada 100% fechada causa dobra/duplicação
-  da malha de deformação (limitação conhecida de warp de textura única,
-  antecipada na auditoria). Corrigido limitando a amplitude ao ponto seguro
-  (~20-22px) — o resultado é uma piscada "quase fechada", não totalmente
-  fechada. Fechamento total exigiria uma nova camada artística de pálpebra,
-  **não criada nesta etapa** — fica para avaliação de ChatGPT/Silas se é
-  necessária.
+- **Achado técnico relevante (corrigido na V02 — ver abaixo):** a piscada
+  "quase fechada" da V01 (~20-22px de deslocamento da pálpebra superior) foi
+  inicialmente relatada como o "limite técnico seguro". Uma auditoria
+  independente do ChatGPT sobre o próprio campo de deformação mostrou que
+  essa amplitude **na verdade dobra a malha** (determinante Jacobiano ≤ 0 em
+  463 amostras, mínimo -4,92) — reproduzido exatamente pelo Claude na V02.
+  Essa conclusão de "quase fechada é segura" **não deve mais ser repetida**;
+  foi corrigida no Teste A V02.
 - **A1:** vídeo mudo de 3,5s/1280×720/24fps produzido localmente (repouso,
   piscada, olhar sutil, sobrancelhas, sorriso discreto, pequeno movimento
   rígido de cabeça). Não publicado — apenas local, protegido por
@@ -119,6 +121,43 @@ após avaliação conjunta com ChatGPT da auditoria técnica prévia
 - `scipy` segue não instalado — a rota sem ele se mostrou suficiente para o
   Teste A.
 - Nenhum avanço para o Teste B foi feito. Aguardando avaliação artística.
+
+## Teste A V02 de mobilidade facial — executado (01/01/2027)
+
+Após avaliação de ChatGPT/Silas sobre a V01 (viabilidade computacional
+aprovada; **aprovação artística negada** — piscada com dobra visível em um
+olho, sorriso lido como deformação digital), Silas aprovou a prancha
+complementar **REI-CH-001-EYE-V01** (quatro estados oculares: abertos,
+parciais, quase fechados, fechados) e autorizou o Teste A V02 (REI-D-027).
+Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
+
+- **Diagnóstico confirmado:** uma auditoria de Jacobiano do campo de
+  deformação (reproduzindo exatamente o achado do ChatGPT) provou que a
+  piscada "quase fechada" da V01 dobrava a malha (463 amostras com
+  determinante ≤ 0, mínimo -4,92). Varredura de amplitude mostrou que esse
+  Jacobiano é sensível e não monótono, e que **não existe, nesta topologia
+  de pontos de controle, um warp seguro mais fechado que o já usado em
+  `blink_partial`** — o espaço de warp seguro é mais estreito do que a V01
+  presumia.
+- **Correção:** o fechamento total agora usa um recorte **local** da
+  pálpebra fechada de EYE-V01 (só a prega/cílio, nunca o olho ou o rosto
+  inteiro), alinhado a COR-V01 por correspondência de 2 pontos-âncora por
+  olho e composto com `cv2.seamlessClone` (`NORMAL_CLONE`, escolhido após
+  comparação visual — único modo sem halo de cor nem vazamento da íris).
+  Validado por máscara (0 vazamento fora da área real do remendo); o teste
+  de Jacobiano não se aplica a essa composição por alpha (sem warp).
+  Resultado: fechamento **real**, não mais "quase fechado".
+- Sorriso recalibrado com EXPR-V02 como guia: elevação mais vertical dos
+  cantos, nova resposta de bochechas, bigode com metade da amplitude
+  anterior ("amortecido").
+- Jacobiano verificado em **todos os 84 quadros** do vídeo (não só nas
+  poses-chave) e em poses interpoladas em A0: 0 falhas em toda a V02.
+  Isolamento do warp fora da máscara: máx. 4/255 (igual à V01).
+- Mesma duração/resolução/fps da V01 (3,5s, 1280×720, 24fps) para
+  comparação direta. Custo adicional R$ 0; nenhuma instalação nova
+  (`scipy` segue não instalado).
+- Nenhum avanço para o Teste B ou C foi feito. Aguardando avaliação
+  artística de ChatGPT/Silas antes de qualquer novo estágio.
 
 ## Design do personagem Filipe — estado atual (31/12/2026)
 
@@ -172,11 +211,14 @@ após avaliação conjunta com ChatGPT da auditoria técnica prévia
    L-ABERTURA, ~11,9–19s) é adequado após audição humana, ou indicar outro.
 9. ~~Decidir sobre a autorização do Teste A~~ — **autorizado e executado**
    (REI-D-026); resultado em `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`.
-10. Avaliar o resultado do Teste A (vídeo, comparativos A0, métricas A2) e
+10. ~~Avaliar o resultado do Teste A V01~~ — avaliado; aprovação artística
+    negada (piscada com dobra, sorriso digital); motivou o Teste A V02.
+11. ~~Decidir sobre piscada "quase fechada" vs. camada artística dedicada~~ —
+    decidido: prancha EYE-V01 aprovada e usada no Teste A V02; fechamento
+    agora é real (REI-D-027).
+12. Avaliar o resultado do Teste A **V02** (vídeo, comparativos A0, métricas
+    A2 em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`) e
     aprovar/reprovar antes do Teste B.
-11. Decidir se a piscada "quase fechada" (limite técnico do warp sem nova
-    arte) é suficiente, ou se vale autorizar uma camada artística dedicada
-    de pálpebra fechada para fechamento 100%.
 
 ## Auditoria técnica prévia de mobilidade facial — concluída (31/12/2026)
 
@@ -207,5 +249,8 @@ Resumo para decisão:
 - Trecho de 6–8s para o Teste C ainda é hipótese (bloco L-ABERTURA,
   ~11,9–19s) — Claude não tem capacidade de ouvir áudio; aguarda validação
   humana de Silas/ChatGPT antes de confirmar.
-- Nenhum rig, máscara, deformação ou quadro foi gerado. Execução do Teste A
-  aguarda avaliação do ChatGPT e autorização expressa de Silas.
+- **Atualização (01/01/2027):** esta auditoria é histórica — o rig foi
+  desde então implementado e o Teste A (V01 e V02) executado. Ver as seções
+  "Teste A de mobilidade facial — executado" e "Teste A V02 de mobilidade
+  facial — executado" acima para o estado atual; não tratar este parágrafo
+  como descrição do estado presente.

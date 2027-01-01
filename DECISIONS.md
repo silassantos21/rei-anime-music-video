@@ -129,6 +129,10 @@ Silas aprovou o plano de mobilidade facial A/B/C e solicitou o ZIP de referênci
 Silas e ChatGPT avaliaram a auditoria técnica prévia (`docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`) e autorizaram a execução exclusiva do Teste A (incluindo a etapa preliminar A0), com o pipeline recomendado (campo de deformação por RBF em numpy, sem scipy, aplicado com `cv2.remap`/`cv2.seamlessClone`), COR-V01 como única base de textura facial e os painéis de expressão/visema (EXPR-V01/V02, VIS-V01/V02) usados apenas como referência geométrica. Instalação de `scipy` permanece condicional, não autorizada nesta etapa. Resultado em `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`; nenhum arquivo privado publicado. Teste B, Teste C, animação dos demais personagens, storyboard definitivo e prova de conceito continuam fora do escopo autorizado.
 **Status:** aprovada; Teste A executado; aprovação artística final ainda pendente de avaliação de ChatGPT e Silas.
 
+## REI-D-027 — Execução do Teste A V02 de mobilidade facial autorizada (prancha EYE-V01)
+Silas e ChatGPT avaliaram o resultado do Teste A V01 (viabilidade computacional aprovada; aprovação artística negada — piscada com dobra visível comprovada por Jacobiano em um olho, sorriso lido como deformação digital), aprovaram a prancha complementar REI-CH-001-EYE-V01 (quatro estados oculares: abertos, parciais, quase fechados, fechados) e autorizaram a execução exclusiva do Teste A V02 (A0/A1/A2), preservando as restrições já registradas (sem Teste B/C, sem instalação de scipy/Blender, sem custo adicional, sem material privado publicado). A reimplementação manteve `rig.py` (V01) intocado e reproduzível, introduziu `rig_v02.py` (bochechas, sorriso recalibrado) e substituiu a piscada completa por warp (causa da dobra) por uma sobreposição local da pálpebra fechada de EYE-V01 com `cv2.seamlessClone`, validada por máscara (sem vazamento) já que o teste de Jacobiano não se aplica a composição por alpha sem warp. Auditoria de Jacobiano (`scripts/mobilidade_facial/jacobian_audit.py`) reproduziu exatamente o diagnóstico do ChatGPT sobre a V01 (463 amostras não positivas, determinante mínimo -4,92) e confirmou 0 falhas em todas as poses/quadros da V02. Resultado em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
+**Status:** aprovada; Teste A V02 executado; aprovação artística final ainda pendente de avaliação de ChatGPT e Silas.
+
 ---
 
 ## Pendências de decisão (não são decisões — aguardam avaliação)
@@ -149,10 +153,8 @@ Silas e ChatGPT avaliaram a auditoria técnica prévia (`docs/AUDITORIA_TECNICA_
   nenhum foi confirmado por audição humana.
 - Momento de iniciar a prova de conceito planejada (REI-D-010) — aguarda
   autorização expressa separada.
-- Avaliação artística do Teste A (`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`)
+- Avaliação artística do Teste A V02 (`docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`)
   por ChatGPT e aprovação/reprovação de Silas antes do Teste B.
-- Piscada 100% fechada (vs. a "quase fechada" obtida por limitação técnica do
-  warp) exigiria uma nova camada artística de pálpebra — avaliar necessidade.
 - Recuperação do ZIP original da auditoria V04 (`PROMPT_AUDITORIA_ESTRUTURAL_V04.md`
   e manifesto de 8 itens) não encontrado no diretório do projeto — Silas pode
   reenviar se ainda tiver o arquivo; não bloqueia os testes em andamento.
@@ -162,3 +164,7 @@ Silas e ChatGPT avaliaram a auditoria técnica prévia (`docs/AUDITORIA_TECNICA_
 - ~~Uso do filtro `whisper` do FFmpeg~~ — autorizado e executado (modelo
   `ggml-base`, processamento por CPU).
 - ~~Instalação do Blender~~ — **decidido: não autorizado nesta etapa.**
+- ~~Piscada 100% fechada exigiria nova camada artística de pálpebra~~ —
+  resolvida no Teste A V02: usada a prancha aprovada EYE-V01 (recorte local
+  da pálpebra fechada, sem warp); fechamento total agora é real, não mais
+  "quase fechado" (REI-D-027).

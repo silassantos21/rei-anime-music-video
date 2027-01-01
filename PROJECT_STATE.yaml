@@ -11,9 +11,10 @@ etapa_atual:
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md); Teste A de mobilidade (incluindo etapa A0) executado e documentado em
-    docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md (REI-D-026). Aprovação artística
-    do Teste A ainda pendente. Não iniciar Teste B, prova de conceito integral
+    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md); Teste A V01 de mobilidade (incluindo etapa A0) executado e documentado em
+    docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md (REI-D-026) — viabilidade computacional aprovada, aprovação artística negada (piscada com dobra comprovada por Jacobiano; sorriso lido como deformação digital). Teste A V02, com a prancha complementar EYE-V01 (mobilidade ocular) e fechamento total por sobreposição de arte local em vez de warp, executado e documentado em
+    docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md (REI-D-027). Aprovação artística
+    do Teste A V02 ainda pendente. Não iniciar Teste B, prova de conceito integral
     ou produção definitiva sem autorização específica de Silas.
 
 tarefas_etapa_01:
@@ -30,6 +31,7 @@ tarefas_etapa_01:
   K_auditoria_facial_filipe: "concluida"
   L_prompt_sketch_v04: "concluida_sketch_aprovado"
   M_teste_a_mobilidade_facial: "concluido_aguardando_avaliacao_artistica"
+  N_teste_a_v02_mobilidade_ocular: "concluido_aguardando_avaliacao_artistica"
 
 arquivos_originais:
   video:
@@ -85,6 +87,7 @@ documentos_analise:
   - "docs/PLANO_TESTE_MOBILIDADE_FACIAL.md"
   - "docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md"
   - "docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md"
+  - "docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md"
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
@@ -110,6 +113,14 @@ referencias_locais_nao_versionadas:
       sobrescritos pela extracao do ZIP privado (mesmo nome de arquivo),
       antes desta sessao; as imagens daquela auditoria continuam intactas em
       references/original/filipe/photos/ e rejected/.
+  - caminho: "references/private/filipe/updates/teste_a_v02/ (pacote incremental: REI-CH-001-EYE-V01.png + documentacao propria), references/private/filipe/INDICE_SUPLEMENTAR_V02.json"
+    status: >
+      Pacote incremental do Teste A V02 (prancha EYE-V01, mobilidade ocular)
+      importado e conferido: 4/4 hashes do MANIFESTO_SHA256_TESTE_A_V02.txt
+      batem tanto no ZIP original (Downloads) quanto na copia extraida no
+      repositorio. Pacote original de 21 itens NAO alterado; nova referencia
+      registrada apenas no indice suplementar (novo arquivo). Protegido pelo
+      .gitignore (regra /references/private/).
 
 mapa_interpretacao_emocional:
   metodologia: "aprovada_REI-D-023"
@@ -125,6 +136,11 @@ scripts:
   - "scripts/mobilidade_facial/run_teste_A0.py"
   - "scripts/mobilidade_facial/run_teste_A1.py"
   - "scripts/mobilidade_facial/run_teste_A2.py"
+  - "scripts/mobilidade_facial/jacobian_audit.py"
+  - "scripts/mobilidade_facial/rig_v02.py"
+  - "scripts/mobilidade_facial/run_teste_A0_v02.py"
+  - "scripts/mobilidade_facial/run_teste_A1_v02.py"
+  - "scripts/mobilidade_facial/run_teste_A2_v02.py"
 
 pendencias:
   - "Confirmação auditiva humana das variações de letra ('Do' vs 'No
@@ -148,11 +164,8 @@ pendencias:
      mostrar necessidade apos a rota sem scipy ser insuficiente — nao
      instalada; Teste A concluido sem necessidade dela."
   - "Confirmar ou substituir, apos audicao humana, o trecho hipotetico proposto para o Teste C (bloco L-ABERTURA, ~11,9-19s)."
-  - "Avaliacao artistica do Teste A por ChatGPT e aprovacao/reprovacao de
+  - "Avaliacao artistica do Teste A V02 por ChatGPT e aprovacao/reprovacao de
      Silas antes de iniciar o Teste B."
-  - "Piscada 100% fechada exigiria nova camada artistica de palpebra (nao
-     autorizada); a 'quase fechada' obtida por warp e o limite tecnico
-     seguro encontrado - avaliar se e suficiente."
   - "Recuperacao do ZIP original da auditoria V04 (prompt + manifesto de 8
      itens) nao encontrado no diretorio do projeto; nao bloqueia os testes."
 
@@ -171,6 +184,12 @@ pendencias_resolvidas_nesta_complementacao:
   - "Autorizacao expressa de Silas para iniciar o Teste A — concedida
      (REI-D-026); Teste A executado e documentado em
      docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md."
+  - "Piscada 100% fechada exigiria nova camada artistica de palpebra —
+     resolvida no Teste A V02 (REI-D-027) com a prancha aprovada EYE-V01
+     (recorte local da palpebra fechada, sem warp); fechamento agora e real."
+  - "Autorizacao expressa de Silas para o Teste A V02 (prancha EYE-V01) —
+     concedida (REI-D-027); executado e documentado em
+     docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md."
 
 personagens:
   REI-CH-001:
@@ -189,7 +208,7 @@ personagens:
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
     animation_sheet: "nao_iniciado"
-    teste_mobilidade: "teste_A_executado_ver_RELATORIO_TESTE_A_MOBILIDADE_FACIAL_aprovacao_artistica_pendente"
+    teste_mobilidade: "teste_A_V02_executado_ver_RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL_aprovacao_artistica_pendente"
   demais_musicos: "pendentes"
 
 bloqueios: []

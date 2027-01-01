@@ -1,11 +1,11 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial, os testes A V01/V02 e a mudança estratégica aprovada em 01/01/2027.
+Este documento consolida a auditoria técnica inicial, os testes A V01/V02 e a mudança estratégica e a aprovação do primeiro teste Flow P03-A em 01/01/2027.
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`,
 `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`,
 `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`,
 `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md` (relatórios completos) e
-`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-028).
+`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-029).
 
 ## Estratégia vigente — produção híbrida cinematográfica (01/01/2027)
 
@@ -13,17 +13,16 @@ Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`,
 
 - Testes A V01/V02: viabilidade computacional comprovada (R$ 0), mas sem aprovação artística. Na V02, 0 falhas de Jacobiano nos 84 quadros e fechamento real, porém a transição por crossfade produz aparência fantasmagórica/contração indevida das sobrancelhas; sorriso ainda artificial. Preservar código, resultados e relatórios como histórico, não repetir V03 automaticamente.
 - Testes B/C suspensos para reavaliação após a amostra cinematográfica. Sincronização labial e instrumental permanecem critérios obrigatórios, não resolvidos.
-- Referências aprovadas de Filipe (SK-V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01, FACE-V01, EXPR-V02, VIS-V02, EYE-V01) continuam válidas; nenhum novo desenho foi aprovado. Cenário original, figurino e narrativa híbrida permanecem.
-- Próximo passo: verificar acesso/limites gratuitos da conta Flow de Silas e preparar/aprovar primeiro quadro-chave de Filipe em contexto de cena; testar um plano de 6s antes de gerar os demais.
+- Referências aprovadas de Filipe (SK-V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01, FACE-V01, EXPR-V02, VIS-V02, EYE-V01) continuam válidas; KF01-V03 foi aprovada como quadro-chave cinematográfico, não substitui as pranchas oficiais. Cenário original, figurino e narrativa híbrida permanecem.
+- **REI-D-029:** KF01-V03 e P03-A aprovados por Silas. Flow Veo 3.1 Lite, Frames, 8s, 720p, 24 fps, 16:9, x1; 10 créditos indicados, sem custo financeiro adicional informado. Primeira tentativa falhou no áudio (reembolso anunciado, não confirmado); segunda bem-sucedida após ajuste. Avaliação artística qualitativa 8,2/10; movimento corporal limitado e sombra rígida, pequenas variações faciais, partículas. Próximo: planejar P03-B expressivo, aprovar KF02-V01 e envio antes de gerar. Relatório e proposta: `docs/RELATORIO_P03A_PLANO_P03B_FLOW.md`. P03-B não valida canto.
 - Não enviar fotos reais, clipe, áudio, letra, pranchas privadas ou derivados ao serviço sem autorização específica de Silas para os arquivos selecionados. Upload de arte derivada aprovada será feito de forma consciente; não publicar material privado em GitHub. Não criar/reproduzir música com o modelo; geração visual muda ou descarte de toda faixa gerada, montagem local com áudio original fornecido.
 - Meta inicial: 3 planos de aproximadamente 6s (18s total), em 720p para avaliar o modelo gratuito; Full HD é meta posterior, sem confundir upscale com melhoria de detalhe. Custo adicional R$ 0; validar saldo e custo antes de cada geração, interromper se exigir pagamento.
-- Referências externas Dandadan, Super Crooks, Cowboy Bebop e Berserk são parâmetros de qualidade/dinamismo, não modelos de reprodução de arte, músicas ou cenas. Não copiar elementos distintivos. Nenhuma geração Flow executada nesta atualização.
+- Referências externas Dandadan, Super Crooks, Cowboy Bebop e Berserk são parâmetros de qualidade/dinamismo, não modelos de reprodução de arte, músicas ou cenas. Não copiar elementos distintivos. P03-A executado e aprovado; P03-B ainda não executado.
 
 ## O que já está decidido (não reabrir sem aprovação de Silas)
 
 - Estilo: anime 2D semirrealista, personagens adultos reconhecíveis,
-  proporções naturais, acabamento cinematográfico (traço final ainda não
-  testado — REI-D-007).
+  proporções naturais, acabamento cinematográfico (alternativa B de alto contraste aprovada no quadro e testada em P03-A; consistência sob intensidade ainda pendente).
 - Narrativa híbrida: performance musical (~75% preliminar) + narrativa
   simbólica (~25% preliminar, não rígida) — REI-D-001/006.
 - Conceito: "o invisível se torna visível" — REI-D-005.
@@ -190,12 +189,12 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
 - **REI-CH-001-VIS-V02:** revisão pontual de duas células de VIS-V01, usando COR-V01, FACE-V01 e EXPR-V02 como referências de identidade. As dez outras configurações devem ser preservadas. Após uma segunda edição localizada, o fechamento M/B/P ficou mais evidente e a língua elevada para L tornou-se legível. Comparação de pixels detectou pequenas diferenças também nos dez painéis não solicitados; preservar os dez originais de VIS-V01 para uso técnico se necessária igualdade literal e utilizar apenas os dois refinados de VIS-V02. Aprovada por Silas (REI-D-022); ainda não é rig nem alinhamento temporal. Usar os dez painéis originais de VIS-V01 e os dois refinados de VIS-V02 como base de produção.
 - **Mapa de interpretação emocional:** proposta aprovada por Silas (REI-D-023): escala de intensidade 1–5 independente da emoção, cruzando letra, dinâmica vocal, instrumentação e observação do clipe. O mapa será preenchido e validado junto ao storyboard; nenhum timecode emocional foi aprovado ainda. Ver `docs/MAPA_INTERPRETACAO_EMOCIONAL.md`.
 - **Teste de mobilidade facial:** auditoria prévia concluída; A V01/V02 executados e preservados. Ambos sem aprovação artística; V03, B e C suspensos pela REI-D-028. Rig experimental existe, não é pipeline definitivo. Animation sheet e demais músicos pendentes.
-- Nenhum storyboard foi criado.
+- Storyboard completo não iniciado; plano preliminar de teste P03-B documentado.
 - Nenhuma identidade nominal dos músicos foi concluída (não é objetivo desta
   etapa).
 - Nenhuma validação auditiva humana da letra contra a gravação foi feita —
   a transcrição automática é apoio, não substitui essa validação.
-- Prova de conceito híbrida autorizada como experimento gratuito (REI-D-028); planejamento preliminar registrado, quadros e gerações ainda não iniciados.
+- Prova de conceito híbrida autorizada como experimento gratuito (REI-D-028); P03-A aprovado (REI-D-029); P03-B em planejamento, sem nova geração.
 
 ## Pontas em aberto que a direção artística pode ajudar a resolver
 
@@ -208,7 +207,7 @@ Relatório completo em `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`.
    um momento interessante para simbolismo visual sem letra.
 4. Confirmar quais dos elementos simbólicos (REI-D-003) fazem mais sentido
    em cada seção, uma vez que as fronteiras estejam validadas.
-5. Preparar a prova de conceito híbrida de 15–20s (REI-D-028), seguindo o plano Flow; verificar conta gratuita e aprovar quadro-chave antes de gerar.
+5. Preparar a prova de conceito híbrida de 15–20s (REI-D-028), seguindo o plano Flow atualizado; P03-A aprovado, P03-B aguarda aprovação de cena e quadro-chave, demais planos e montagem pendentes.
 6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como
    referências oficiais. VIS-V02 aprovada. Para closes, prevalece COR-V01 e
    a geometria da V04.

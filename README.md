@@ -22,9 +22,7 @@ Ver [CLAUDE.md](CLAUDE.md) para instruções permanentes de trabalho e
 
 ## Estado do projeto
 
-Projeto em **Etapa 03 — Design de personagens e planejamento de mobilidade facial**. As referências estáticas de Filipe foram aprovadas até VIS-V02 e o plano de mobilidade foi aprovado; auditoria técnica prévia **concluída** (ver `docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`). Teste A V01 **executado** (`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`) teve viabilidade computacional aprovada mas aprovação artística negada; Teste A V02, com a prancha complementar EYE-V01 e fechamento ocular total corrigido, **executado** (ver `docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md`), aprovação artística pendente; Teste B, demais personagens, storyboard e animação definitiva ainda não produzidos. Mapa de interpretação emocional aprovado como método, ainda não preenchido. Ver [PROJECT_STATE.yaml](PROJECT_STATE.yaml)
-para o estado detalhado e [docs/RELATORIO_ETAPA_01_CHATGPT.md](docs/RELATORIO_ETAPA_01_CHATGPT.md)
-para o relatório histórico da auditoria. Ver [plano de mobilidade facial](docs/PLANO_TESTE_MOBILIDADE_FACIAL.md) e [mapa de interpretação emocional](docs/MAPA_INTERPRETACAO_EMOCIONAL.md).
+**Etapa 03 — transição para prova de conceito cinematográfica híbrida (REI-D-028).** As referências estáticas de Filipe, incluindo EYE-V01, continuam aprovadas. Testes A V01 e V02 concluídos e tecnicamente viáveis, mas não aprovados artisticamente; V03/B/C suspensos. Próxima etapa: verificar acesso gratuito ao Google Flow, aprovar quadros-chave e testar primeiro plano de uma amostra de 15–20s. Claude auxilia na montagem/correções locais; nenhuma geração ainda executada, nenhum custo autorizado. Ver [plano Flow](docs/PLANO_PROVA_CONCEITO_FLOW.md), [PROJECT_STATE.yaml](PROJECT_STATE.yaml), [DECISIONS.md](DECISIONS.md) e [relatório V02](docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md). Mapa emocional permanece como método aprovado, ainda não preenchido.
 
 ## Estrutura de diretórios
 
@@ -64,7 +62,7 @@ docs/            Documentação de análise, auditoria e governança do projeto.
 ## Restrições vigentes
 
 - Orçamento adicional: **R$ 0**. Sem serviços pagos, sem APIs comerciais.
-- Nenhuma execução de animação, rig ou prova de conceito integral sem autorização expressa. Referências estáticas de Filipe aprovadas.
+- Prova híbrida limitada autorizada (REI-D-028); produção integral, novos rigs e serviços pagos sem autorização. Referências privadas não devem ser enviadas a serviços externos sem consentimento específico de Silas.
 - Nenhuma modificação destrutiva nos materiais originais.
 - Nenhuma distribuição pública de material protegido por direitos autorais
   sem autorização.

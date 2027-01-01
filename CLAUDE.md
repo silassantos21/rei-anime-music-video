@@ -46,6 +46,13 @@ gratuitas.
     relevante: `PROJECT_STATE.yaml`, `DECISIONS.md` e, quando aplicável,
     `CHATGPT_CONTEXT.md`.
 
+## Estratégia vigente (REI-D-028)
+- Produção híbrida por planos; Google Flow gratuito é o primeiro experimento, não uma ferramenta definitiva. Ler `docs/PLANO_PROVA_CONCEITO_FLOW.md`.
+- ChatGPT cria/direciona quadros-chave, Silas aprova e opera o serviço após conferir acesso e custo, Claude recebe resultados por canal privado e faz montagem, sincronização, composição e auditoria local.
+- Não repetir rig A V03 nem iniciar B/C sem nova decisão. Preservar relatórios, código e referências V01/V02.
+- Não enviar dados privados a terceiros sem aprovação específica do arquivo, nem publicar referências ou outputs em Git. Não enviar áudio/clipe original, letra ou fotos reais ao Flow. Gerar apenas visual, sem usar faixas geradas; montagem musical local com o original fornecido.
+- Sem assinaturas, cobranças, downloads de modelos ou novas instalações; não expandir para produção integral.
+
 ## Fluxo de trabalho recomendado
 
 1. Verificar estado do repositório e do ambiente antes de modificar algo.

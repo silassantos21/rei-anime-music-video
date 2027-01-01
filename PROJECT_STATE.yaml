@@ -1,7 +1,7 @@
 projeto: "REI (Ele é Rei) — Videoclipe em Animação Anime"
 repositorio: "https://github.com/silassantos21/rei-anime-music-video.git"
 branch_principal: "main"
-atualizado_em: "2026-12-31"
+atualizado_em: "2027-01-01"
 
 etapa_atual:
   numero: 3
@@ -11,8 +11,10 @@ etapa_atual:
     Auditoria técnica inicial avaliada com ressalvas musicais; pendências de
     sincronização preservadas para validação antes do storyboard definitivo e animatic.
     Conceito narrativo aprovado. Referência facial e versão anime monocromática aprovadas;
-    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md), sem executar animação, rig ou instalação. Não iniciar produção integral,
-    prova de conceito ou Teste A sem autorização específica de Silas.
+    colorização frontal e corpo inteiro aprovados por Silas; model sheet de quatro vistas aprovado; prancha facial multiângulo aprovada; geração de expressões retomada a pedido de Silas; EXPR-V02 aprovada; VIS-V02 aprovada; mapa de interpretação emocional aprovado como metodologia; planejamento do teste de mobilidade facial aprovado; auditoria técnica prévia concluída (ver docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md); Teste A de mobilidade (incluindo etapa A0) executado e documentado em
+    docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md (REI-D-026). Aprovação artística
+    do Teste A ainda pendente. Não iniciar Teste B, prova de conceito integral
+    ou produção definitiva sem autorização específica de Silas.
 
 tarefas_etapa_01:
   A_inicializacao_estrutura: "concluida"
@@ -27,6 +29,7 @@ tarefas_etapa_01:
   J_planejamento_prova_de_conceito: "registrado_nao_iniciado"
   K_auditoria_facial_filipe: "concluida"
   L_prompt_sketch_v04: "concluida_sketch_aprovado"
+  M_teste_a_mobilidade_facial: "concluido_aguardando_avaliacao_artistica"
 
 arquivos_originais:
   video:
@@ -81,6 +84,7 @@ documentos_analise:
   - "docs/MAPA_INTERPRETACAO_EMOCIONAL.md"
   - "docs/PLANO_TESTE_MOBILIDADE_FACIAL.md"
   - "docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md"
+  - "docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md"
 
 referencias_locais_nao_versionadas:
   - caminho: "references/original/filipe/photos/ref_01.webp a ref_05.webp"
@@ -117,6 +121,10 @@ scripts:
   - "scripts/analise_musical_avancada.py"
   - "scripts/analisa_transcricao_whisper.py"
   - "scripts/gerar_mapa_musical.py"
+  - "scripts/mobilidade_facial/rig.py"
+  - "scripts/mobilidade_facial/run_teste_A0.py"
+  - "scripts/mobilidade_facial/run_teste_A1.py"
+  - "scripts/mobilidade_facial/run_teste_A2.py"
 
 pendencias:
   - "Confirmação auditiva humana das variações de letra ('Do' vs 'No
@@ -136,10 +144,17 @@ pendencias:
      realizado."
   - "Momento de iniciar a prova de conceito planejada (REI-D-010) aguarda
      autorização expressa separada."
-  - "Avaliar e autorizar (ou nao) a rota de pipeline tecnico recomendada em docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md antes do Teste A."
-  - "Instalacao de scipy (gratuita) seria considerada somente se o Teste A mostrar necessidade apos a rota sem scipy ser insuficiente — nao instalada."
+  - "Instalacao de scipy (gratuita) seria considerada somente se o Teste B/C
+     mostrar necessidade apos a rota sem scipy ser insuficiente — nao
+     instalada; Teste A concluido sem necessidade dela."
   - "Confirmar ou substituir, apos audicao humana, o trecho hipotetico proposto para o Teste C (bloco L-ABERTURA, ~11,9-19s)."
-  - "Autorizacao expressa de Silas para iniciar o Teste A, apos avaliacao do ChatGPT."
+  - "Avaliacao artistica do Teste A por ChatGPT e aprovacao/reprovacao de
+     Silas antes de iniciar o Teste B."
+  - "Piscada 100% fechada exigiria nova camada artistica de palpebra (nao
+     autorizada); a 'quase fechada' obtida por warp e o limite tecnico
+     seguro encontrado - avaliar se e suficiente."
+  - "Recuperacao do ZIP original da auditoria V04 (prompt + manifesto de 8
+     itens) nao encontrado no diretorio do projeto; nao bloqueia os testes."
 
 pendencias_resolvidas_nesta_complementacao:
   - "Uso do filtro whisper do FFmpeg — autorizado e executado."
@@ -150,6 +165,12 @@ pendencias_resolvidas_nesta_complementacao:
   - "Divergencia de caminho do pacote privado de Filipe — corrigida: movido
      de references/original/filipe/ para references/private/filipe/;
      integridade reconferida (21/21)."
+  - "Avaliacao e autorizacao da rota de pipeline tecnico (RBF numpy + remap/
+     seamlessClone, sem scipy) — autorizada e executada no Teste A
+     (REI-D-026)."
+  - "Autorizacao expressa de Silas para iniciar o Teste A — concedida
+     (REI-D-026); Teste A executado e documentado em
+     docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md."
 
 personagens:
   REI-CH-001:
@@ -168,7 +189,7 @@ personagens:
     prancha_expressoes: "EXPR-V02_aprovada"
     prancha_visemas: "VIS-V02_aprovada"
     animation_sheet: "nao_iniciado"
-    teste_mobilidade: "planejamento_aprovado_auditoria_tecnica_concluida_execucao_nao_autorizada"
+    teste_mobilidade: "teste_A_executado_ver_RELATORIO_TESTE_A_MOBILIDADE_FACIAL_aprovacao_artistica_pendente"
   demais_musicos: "pendentes"
 
 bloqueios: []

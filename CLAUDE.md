@@ -66,4 +66,5 @@ gratuitas.
   a maioria dos modelos de geração de imagem/vídeo por IA em resolução
   prática — não presumir compatibilidade sem verificar os requisitos mínimos
   de cada ferramenta antes de recomendá-la.
-- Blender não está instalado; não instalar sem autorização. Ver planejamento em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`. As referências estáticas aprovadas do Filipe e quaisquer derivados devem permanecer em diretórios locais ignorados; a transferência privada ainda está pendente.
+- Blender não está instalado; não instalar sem autorização. Ver planejamento em `docs/PLANO_TESTE_MOBILIDADE_FACIAL.md`. As referências estáticas aprovadas do Filipe e quaisquer derivados (rig, quadros, vídeos de teste) devem permanecer em diretórios locais ignorados (`references/private/filipe/`, `animation/`).
+- `psutil` já está instalado no ambiente (usado para medir desempenho); nenhuma instalação adicional foi feita para o Teste A de mobilidade facial.

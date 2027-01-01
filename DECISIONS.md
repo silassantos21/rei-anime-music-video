@@ -125,6 +125,10 @@ Silas solicitou planejar o teste após aprovar VIS-V02 e o mapa emocional. O pla
 Silas aprovou o plano de mobilidade facial A/B/C e solicitou o ZIP de referências. Pacote privado criado com 18 imagens (10 PNGs de estudos e fontes de painéis, cinco fotos originais e três quadros do vídeo fornecido), índice, instruções, prompt de auditoria e manifesto SHA-256. Os 21 itens do manifesto e a integridade do ZIP foram conferidos localmente. Importação e auditoria no PC de Silas ainda pendentes. Claude deve analisar a viabilidade, sem executar animação/rig/render, sem instalação ou custo sem autorização. Preservação da identidade é critério obrigatório; ratificar execução do Teste A após auditoria. Não publicar imagens, ZIP ou áudio no GitHub.
 **Status:** planejamento aprovado; pacote preparado; auditoria prévia autorizada; execução não autorizada.
 
+## REI-D-026 — Execução do Teste A de mobilidade facial autorizada (com ressalvas técnicas)
+Silas e ChatGPT avaliaram a auditoria técnica prévia (`docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`) e autorizaram a execução exclusiva do Teste A (incluindo a etapa preliminar A0), com o pipeline recomendado (campo de deformação por RBF em numpy, sem scipy, aplicado com `cv2.remap`/`cv2.seamlessClone`), COR-V01 como única base de textura facial e os painéis de expressão/visema (EXPR-V01/V02, VIS-V01/V02) usados apenas como referência geométrica. Instalação de `scipy` permanece condicional, não autorizada nesta etapa. Resultado em `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`; nenhum arquivo privado publicado. Teste B, Teste C, animação dos demais personagens, storyboard definitivo e prova de conceito continuam fora do escopo autorizado.
+**Status:** aprovada; Teste A executado; aprovação artística final ainda pendente de avaliação de ChatGPT e Silas.
+
 ---
 
 ## Pendências de decisão (não são decisões — aguardam avaliação)
@@ -145,6 +149,13 @@ Silas aprovou o plano de mobilidade facial A/B/C e solicitou o ZIP de referênci
   nenhum foi confirmado por audição humana.
 - Momento de iniciar a prova de conceito planejada (REI-D-010) — aguarda
   autorização expressa separada.
+- Avaliação artística do Teste A (`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`)
+  por ChatGPT e aprovação/reprovação de Silas antes do Teste B.
+- Piscada 100% fechada (vs. a "quase fechada" obtida por limitação técnica do
+  warp) exigiria uma nova camada artística de pálpebra — avaliar necessidade.
+- Recuperação do ZIP original da auditoria V04 (`PROMPT_AUDITORIA_ESTRUTURAL_V04.md`
+  e manifesto de 8 itens) não encontrado no diretório do projeto — Silas pode
+  reenviar se ainda tiver o arquivo; não bloqueia os testes em andamento.
 
 ### Pendências já resolvidas nesta complementação
 

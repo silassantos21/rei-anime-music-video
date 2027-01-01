@@ -1,9 +1,10 @@
 # Contexto Consolidado para Direção Artística (ChatGPT)
 
-Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a conclusão da auditoria técnica prévia de mobilidade facial de Filipe (31/12/2026).
+Este documento consolida a auditoria técnica inicial e o andamento da direção artística até a execução do Teste A de mobilidade facial de Filipe (01/01/2027).
 Leitura recomendada em conjunto com `docs/RELATORIO_ETAPA_01_CHATGPT.md`,
-`docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md` (relatórios completos) e
-`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-025).
+`docs/AUDITORIA_TECNICA_MOBILIDADE_FACIAL.md`,
+`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md` (relatórios completos) e
+`DECISIONS.md` (decisões aprovadas REI-D-001 a REI-D-026).
 
 ## O que já está decidido (não reabrir sem aprovação de Silas)
 
@@ -84,6 +85,41 @@ reprovadas por Silas (V01–V03). Detalhe completo em
   usado; as únicas ferramentas foram OpenCV com Haar cascades já incluídas
   no ambiente (sem instalação adicional).
 
+## Teste A de mobilidade facial — executado (01/01/2027)
+
+Silas autorizou a execução do Teste A (incluindo a etapa preliminar A0),
+após avaliação conjunta com ChatGPT da auditoria técnica prévia
+(REI-D-026). Relatório completo em
+`docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`. Resumo para avaliação:
+
+- Rig 2D por pontos de controle implementado (`scripts/mobilidade_facial/`):
+  deformação local por RBF em numpy (sem scipy) + `cv2.remap`, restrita por
+  máscaras a duas regiões (olhos/sobrancelhas e boca/bigode/mustache);
+  COR-V01 como única base de textura; EXPR-V01/V02 e VIS-V01/V02 usadas só
+  como referência geométrica.
+- **A0:** poses estáticas (piscada, sorriso discreto, sobrancelhas) geradas
+  e comparadas lado a lado com COR-V01. Identidade preservada fora da
+  máscara (medido: diferença máxima 4/255 em todos os casos).
+- **Achado técnico relevante:** piscada 100% fechada causa dobra/duplicação
+  da malha de deformação (limitação conhecida de warp de textura única,
+  antecipada na auditoria). Corrigido limitando a amplitude ao ponto seguro
+  (~20-22px) — o resultado é uma piscada "quase fechada", não totalmente
+  fechada. Fechamento total exigiria uma nova camada artística de pálpebra,
+  **não criada nesta etapa** — fica para avaliação de ChatGPT/Silas se é
+  necessária.
+- **A1:** vídeo mudo de 3,5s/1280×720/24fps produzido localmente (repouso,
+  piscada, olhar sutil, sobrancelhas, sorriso discreto, pequeno movimento
+  rígido de cabeça). Não publicado — apenas local, protegido por
+  `.gitignore`.
+- **A2:** confirmado por medição (não opinião) que a deformação nunca vaza
+  para fora da máscara de ativação (máx. 4/255 em todos os 84 quadros);
+  tempo total de renderização 72s; custo adicional R$ 0; nenhuma instalação
+  nova (`psutil`, usado para medir desempenho, já estava presente no
+  ambiente).
+- `scipy` segue não instalado — a rota sem ele se mostrou suficiente para o
+  Teste A.
+- Nenhum avanço para o Teste B foi feito. Aguardando avaliação artística.
+
 ## Design do personagem Filipe — estado atual (31/12/2026)
 
 - SK-V01, SK-V02 e SK-V03: reprovados, somente referência negativa.
@@ -129,14 +165,18 @@ reprovadas por Silas (V01–V03). Detalhe completo em
 6. Manter V04, ANIME-V02, COR-V01, BODY-V01, MODEL-V01 e FACE-V01 como
    referências oficiais. VIS-V02 aprovada. Para closes, prevalece COR-V01 e
    a geometria da V04.
-7. Avaliar o pipeline técnico recomendado na auditoria (campo de deformação
-   por RBF em numpy + `cv2.remap`/`seamlessClone`, usando COR-V01 como
-   única textura e os painéis de expressão/visema só como referência
-   geométrica) e decidir se pode orientar o Teste A.
+7. ~~Avaliar o pipeline técnico recomendado na auditoria~~ — **avaliado e
+   autorizado (REI-D-026)**; executado no Teste A sem necessidade de
+   `scipy`.
 8. Avaliar se o trecho hipotético proposto para o Teste C (bloco
    L-ABERTURA, ~11,9–19s) é adequado após audição humana, ou indicar outro.
-9. Decidir sobre a autorização do Teste A — nenhum rig, máscara ou quadro
-   foi gerado; a auditoria apenas avaliou viabilidade.
+9. ~~Decidir sobre a autorização do Teste A~~ — **autorizado e executado**
+   (REI-D-026); resultado em `docs/RELATORIO_TESTE_A_MOBILIDADE_FACIAL.md`.
+10. Avaliar o resultado do Teste A (vídeo, comparativos A0, métricas A2) e
+    aprovar/reprovar antes do Teste B.
+11. Decidir se a piscada "quase fechada" (limite técnico do warp sem nova
+    arte) é suficiente, ou se vale autorizar uma camada artística dedicada
+    de pálpebra fechada para fechamento 100%.
 
 ## Auditoria técnica prévia de mobilidade facial — concluída (31/12/2026)
 

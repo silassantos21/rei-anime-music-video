@@ -22,7 +22,7 @@ Ver [CLAUDE.md](CLAUDE.md) para instruções permanentes de trabalho e
 
 ## Estado do projeto
 
-**Etapa 03 — transição para prova de conceito cinematográfica híbrida (REI-D-028).** As referências estáticas de Filipe, incluindo EYE-V01, continuam aprovadas. Testes A V01 e V02 concluídos e tecnicamente viáveis, mas não aprovados artisticamente; V03/B/C suspensos. Próxima etapa: verificar acesso gratuito ao Google Flow, aprovar quadros-chave e testar primeiro plano de uma amostra de 15–20s. Claude auxilia na montagem/correções locais; nenhuma geração ainda executada, nenhum custo autorizado. Ver [plano Flow](docs/PLANO_PROVA_CONCEITO_FLOW.md), [PROJECT_STATE.yaml](PROJECT_STATE.yaml), [DECISIONS.md](DECISIONS.md) e [relatório V02](docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md). Mapa emocional permanece como método aprovado, ainda não preenchido.
+**Etapa 03 — transição para prova de conceito cinematográfica híbrida (REI-D-028).** As referências estáticas de Filipe, incluindo EYE-V01, continuam aprovadas. Testes A V01 e V02 concluídos e tecnicamente viáveis, mas não aprovados artisticamente; V03/B/C suspensos. KF01-V03 e P03-A no Flow aprovados (REI-D-029), nota artística preliminar 8,2/10. Próxima etapa: planejar e aprovar P03-B (mobilidade corporal expressiva), quadro-chave e envio específico antes de gerar. Claude auxilia na montagem/correções locais; nenhum custo financeiro autorizado. Ver [relatório P03-A e plano P03-B](docs/RELATORIO_P03A_PLANO_P03B_FLOW.md). Ver [plano Flow](docs/PLANO_PROVA_CONCEITO_FLOW.md), [PROJECT_STATE.yaml](PROJECT_STATE.yaml), [DECISIONS.md](DECISIONS.md) e [relatório V02](docs/RELATORIO_TESTE_A_V02_MOBILIDADE_FACIAL.md). Mapa emocional permanece como método aprovado, ainda não preenchido.
 
 ## Estrutura de diretórios
 
